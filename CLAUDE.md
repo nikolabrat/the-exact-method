@@ -16,6 +16,11 @@ does not: IDs, file locations, tools and step-by-step workflows.
    `npx -y skills find <query>` (works from the cloud chat), check installs/source per the skill, and show the user
    the options before installing. Install with `npx -y skills add <owner/repo@skill> -g -y`, then add it to setup.sh
    per the project's new-skill rule (licence check, copy or clone, OK line, a line here).
+   **rea-video** (juneyaooo/rea-video): reverse-engineers a reference video shot by shot (code render / live
+   action / AI / screen recording, subtitles, SFX timing, remake plan). Use it on outlier Reels in idea mining and
+   on reference videos before building from them: `rea-video decompose <file.mp4> -o out/<name> --lang en --ocr-lang en`,
+   then `rea-video review` + `apply-review` (Claude looks at the frames itself; no VLM key is set). First run
+   downloads ~216 MB of models (~5 min for a 24 s video). Face model download is blocked here (403): it falls back.
    For anything made for the audience (scripts, captions, pins, DMs, emails, offers, topic plans), apply the
    **growth-system** skill (`skills/growth-system/SKILL.md`, installed by setup.sh). Update it after every email
    of the Short Form Growth System course the user sends, and log the email in its source table.

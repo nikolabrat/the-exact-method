@@ -76,6 +76,11 @@ python3 -c "import pymupdf" 2>/dev/null || pip install -q --break-system-package
 python3 -c "import faster_whisper" 2>/dev/null || pip install -q --break-system-packages faster-whisper >/dev/null 2>&1
 python3 -c "import faster_whisper" 2>/dev/null && ok "faster-whisper (caption check)" || warn "faster-whisper not installed"
 
+# rea-video (juneyaooo/rea-video, Apache-2.0): skill kept in the repo, CLI pip-installed from a pinned commit.
+[ -d "$SK/rea-video" ] || cp -R "$REPO/skills/rea-video" "$SK/"
+command -v rea-video >/dev/null || pip install -q --break-system-packages "rea-video[ocr] @ git+https://github.com/juneyaooo/rea-video@557b1ee" >/dev/null 2>&1
+command -v rea-video >/dev/null && [ -d "$SK/rea-video" ] && ok "rea-video (skill + CLI)" || warn "rea-video not installed"
+
 ok "ElevenLabs: through Composio (no key needed in the chat)"
 
 rm -rf "$TMP"
