@@ -9,8 +9,9 @@ does not: IDs, file locations, tools and step-by-step workflows.
 
 1. This repo is cloned with `-b references` and registered (see the project instructions).
 2. Run `bash setup.sh` once per chat (skips what is already there). It installs the skills, the sound
-   libraries, the plugins and the Remotion project.
+   libraries, the Caveman and AgentOne skills and the Remotion project.
 3. Use the Caveman skill (terse voice) and AgentOne Token Compression (compress large pastes) before output.
+   Both are plain skills installed by setup.sh (no plugins, no hooks).
    For anything made for the audience (scripts, captions, pins, DMs, emails, offers, topic plans), apply the
    **growth-system** skill (`skills/growth-system/SKILL.md`, installed by setup.sh). Update it after every email
    of the Short Form Growth System course the user sends, and log the email in its source table.

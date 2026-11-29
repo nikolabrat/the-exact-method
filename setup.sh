@@ -54,24 +54,14 @@ if [ -d "$SK/real-sfx" ]; then
   ok "real-sfx + libraries in ~/sfx-library"
 fi
 
-# 2. Plugins: Caveman on, AgentOne installed but off (its hook hides code bodies).
-if command -v claude >/dev/null; then
-  claude plugin marketplace add JuliusBrussee/caveman >/dev/null 2>&1
-  claude plugin install caveman@caveman >/dev/null 2>&1
-  claude plugin marketplace add IterateAI/compression >/dev/null 2>&1
-  claude plugin install agentone-token-compression@iterate-ai >/dev/null 2>&1
-  claude plugin disable agentone-token-compression@iterate-ai >/dev/null 2>&1
-  AO=$(ls -d "$HOME"/.claude/plugins/cache/iterate-ai/agentone-token-compression/*/ 2>/dev/null | tail -1)
-  if [ -n "$AO" ]; then
-    mkdir -p "$HOME/.claude/plugins/agentone-token-compression"
-    ln -sfn "${AO}dist" "$HOME/.claude/plugins/agentone-token-compression/dist"
-    [ -d "$SK/agentone-token-compression" ] || { S=$(find "$AO" -name SKILL.md | head -1); [ -n "$S" ] && mkdir -p "$SK/agentone-token-compression" && cp "$S" "$SK/agentone-token-compression/"; }
-  fi
-  mkdir -p "$HOME/.config/caveman" && [ -f "$HOME/.config/caveman/config.json" ] || echo '{"defaultMode": "caveman"}' > "$HOME/.config/caveman/config.json"
-  ok "plugins (Caveman hooks start working in the next chat; the skills work now)"
-else
-  warn "claude CLI not found: plugins skipped"
-fi
+# 2. Caveman + AgentOne Token Compression: skills only (no plugins, no hooks).
+# Caveman (Apache-2.0) is kept in the repo. AgentOne's licence is "all rights reserved",
+# so it is not redistributed here: its SKILL.md is fetched from upstream, like real-sfx.
+[ -d "$SK/caveman" ] || cp -R "$REPO/skills/caveman" "$SK/"; [ -d "$SK/caveman" ] && ok "caveman (skill)"
+if [ ! -d "$SK/agentone-token-compression" ]; then
+  clone https://github.com/IterateAI/compression.git "$TMP/ao" && [ -f "$TMP/ao/skills/agentone-token-compression/SKILL.md" ] && \
+    mkdir -p "$SK/agentone-token-compression" && cp "$TMP/ao/skills/agentone-token-compression/SKILL.md" "$SK/agentone-token-compression/"
+fi; [ -f "$SK/agentone-token-compression/SKILL.md" ] && ok "agentone-token-compression (skill)" || warn "agentone-token-compression not installed"
 
 # 3. Remotion project -------------------------------------------------------
 RM="$REPO/workspace/remotion"
