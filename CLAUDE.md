@@ -12,6 +12,10 @@ does not: IDs, file locations, tools and step-by-step workflows.
    libraries, the Caveman and AgentOne skills and the Remotion project.
 3. Use the Caveman skill (terse voice) and AgentOne Token Compression (compress large pastes) before output.
    Both are plain skills installed by setup.sh (no plugins, no hooks).
+   **find-skills** (from vercel-labs/skills): when a task could use a skill we don't have, search with
+   `npx -y skills find <query>` (works from the cloud chat), check installs/source per the skill, and show the user
+   the options before installing. Install with `npx -y skills add <owner/repo@skill> -g -y`, then add it to setup.sh
+   per the project's new-skill rule (licence check, copy or clone, OK line, a line here).
    For anything made for the audience (scripts, captions, pins, DMs, emails, offers, topic plans), apply the
    **growth-system** skill (`skills/growth-system/SKILL.md`, installed by setup.sh). Update it after every email
    of the Short Form Growth System course the user sends, and log the email in its source table.
