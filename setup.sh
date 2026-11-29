@@ -81,6 +81,11 @@ python3 -c "import faster_whisper" 2>/dev/null && ok "faster-whisper (caption ch
 command -v rea-video >/dev/null || pip install -q --break-system-packages "rea-video[ocr] @ git+https://github.com/juneyaooo/rea-video@557b1ee" >/dev/null 2>&1
 command -v rea-video >/dev/null && [ -d "$SK/rea-video" ] && ok "rea-video (skill + CLI)" || warn "rea-video not installed"
 
+# apify-instagram-niche-mapper (apify/awesome-skills @7618fce, Apache-2.0): idea mining on Instagram Reels. Needs pandas.
+[ -d "$SK/apify-instagram-niche-mapper" ] || cp -R "$REPO/skills/apify-instagram-niche-mapper" "$SK/"
+python3 -c "import pandas" 2>/dev/null || pip install -q --break-system-packages pandas >/dev/null 2>&1
+[ -f "$SK/apify-instagram-niche-mapper/scripts/step1_reels.py" ] && python3 -c "import pandas" 2>/dev/null && ok "apify-instagram-niche-mapper" || warn "apify-instagram-niche-mapper not installed"
+
 ok "ElevenLabs: through Composio (no key needed in the chat)"
 
 rm -rf "$TMP"
