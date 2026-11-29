@@ -26,6 +26,11 @@ does not: IDs, file locations, tools and step-by-step workflows.
    user's own Apify account in Composio (toolkit `apify`, account alias `own`; never Composio's instant account),
    save each dataset to a JSON file, then run the skill's `scripts/step*.py`. Say the cost before every run.
    Add rea-video on the top winners for visual / on-screen-text hooks (transcripts miss them).
+   Apify account: nikolalazarov, Free plan ($5/month credit, no rollover, 5 concurrent runs, data kept 7 days).
+   **outlier-post-finder** (ScrapeCreators): backup when Apify credit runs out. Works from a list of handles (no niche
+   discovery): reels vs the creator's median, 5x+/2-5x/1.5-2x tiers, hooks, ideas. Data through Composio toolkit
+   `scrapecreators` (Composio instant account, ~$0.001 per request from the Composio wallet:
+   SCRAPECREATORS_LIST_INSTAGRAM_USER_POSTS, _GET_INSTAGRAM_POST, _GET_INSTAGRAM_MEDIA_TRANSCRIPT). Say the cost first.
    For anything made for the audience (scripts, captions, pins, DMs, emails, offers, topic plans), apply the
    **growth-system** skill (`skills/growth-system/SKILL.md`, installed by setup.sh). Update it after every email
    of the Short Form Growth System course the user sends, and log the email in its source table.

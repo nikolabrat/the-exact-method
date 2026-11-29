@@ -86,6 +86,9 @@ command -v rea-video >/dev/null && [ -d "$SK/rea-video" ] && ok "rea-video (skil
 python3 -c "import pandas" 2>/dev/null || pip install -q --break-system-packages pandas >/dev/null 2>&1
 [ -f "$SK/apify-instagram-niche-mapper/scripts/step1_reels.py" ] && python3 -c "import pandas" 2>/dev/null && ok "apify-instagram-niche-mapper" || warn "apify-instagram-niche-mapper not installed"
 
+# outlier-post-finder (ScrapeCreators/social-media-research-skills @64ba7b4, MIT): backup idea-mining skill.
+[ -d "$SK/outlier-post-finder" ] || cp -R "$REPO/skills/outlier-post-finder" "$SK/"; [ -d "$SK/outlier-post-finder" ] && ok "outlier-post-finder"
+
 ok "ElevenLabs: through Composio (no key needed in the chat)"
 
 rm -rf "$TMP"
