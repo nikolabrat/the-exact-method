@@ -1,0 +1,520 @@
+{
+"video": "/home/claude/the-exact-method/workspace/remotion/out/P7-tt-raw.mp4",
+"keep_audio": "yes",
+"cues": [
+{
+"t": 0.033,
+"label": "frame 0",
+"file": "/root/sfx-library/openverse-cc0/pop/pop_brush-wav_875a45e0.mp3",
+"role": "foley",
+"gain_db": -14,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 1.633,
+"label": "camera push",
+"file": "/root/sfx-library/openverse-cc0/whoosh/whoosh_digital-whoosh-soft-wav_70ebf580.mp3",
+"role": "foley",
+"gain_db": -15,
+"slice": [
+0,
+0.5
+]
+},
+{
+"t": 2.333,
+"label": "9 pill pop",
+"file": "/root/sfx-library/elevenlabs/stamp.wav",
+"role": "hit",
+"gain_db": -11,
+"highpass": 160
+},
+{
+"t": 3.533,
+"label": "scan A into C",
+"file": "/root/sfx-library/elevenlabs/scan.wav",
+"role": "foley",
+"gain_db": -12
+},
+{
+"t": 4.133,
+"label": "0 pill",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/bonus.mp3",
+"role": "ui",
+"gain_db": -22
+},
+{
+"t": 4.167,
+"label": "0 GIVEAWAYS stamp",
+"file": "/root/sfx-library/openverse-cc0/stamp/stamp_thump-mp3_f65de1b6.mp3",
+"role": "hit",
+"gain_db": -12,
+"slice": [
+0,
+0.3
+],
+"highpass": 160
+},
+{
+"t": 4.833,
+"label": "whip out of frame 0",
+"file": "/root/sfx-library/openverse-cc0/whoosh/whoosh_swing-1-9_84da624a.mp3",
+"role": "foley",
+"gain_db": -13,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 5.033,
+"label": "chip THE REQUEST",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/badge.mp3",
+"role": "ui",
+"gain_db": -24
+},
+{
+"t": 5.1,
+"label": "typing request",
+"file": "/root/sfx-library/openverse-cc0/keyboard/keyboard_keyboard-typing-001-wav_4e2f59d9.mp3",
+"role": "foley",
+"gain_db": -13,
+"slice": [
+0.0,
+0.9
+]
+},
+{
+"t": 6.367,
+"label": "send request",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/mechanical/press.mp3",
+"role": "ui",
+"gain_db": -12
+},
+{
+"t": 6.467,
+"label": "reply slides in",
+"file": "/root/sfx-library/openverse-cc0/paper_slide/paper_slide_paper-slide_7092906e.mp3",
+"role": "foley",
+"gain_db": -13,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 7.9,
+"label": "whip to run A",
+"file": "/root/sfx-library/openverse-cc0/whoosh/whoosh_digital-whoosh-soft-wav_70ebf580.mp3",
+"role": "foley",
+"gain_db": -21,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 7.967,
+"label": "chip 9",
+"file": "/root/sfx-library/elevenlabs/tick.wav",
+"role": "foley",
+"gain_db": -12
+},
+{
+"t": 8.167,
+"label": "marks cascade 1",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/select.mp3",
+"role": "ui",
+"gain_db": -14
+},
+{
+"t": 8.3,
+"label": "marks cascade 2",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/check.mp3",
+"role": "ui",
+"gain_db": -14
+},
+{
+"t": 8.433,
+"label": "marks cascade 3",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/copy.mp3",
+"role": "ui",
+"gain_db": -14
+},
+{
+"t": 8.567,
+"label": "marks cascade 4",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/connect.mp3",
+"role": "ui",
+"gain_db": -14
+},
+{
+"t": 8.7,
+"label": "marks cascade 5",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/complete.mp3",
+"role": "foley",
+"gain_db": -27
+},
+{
+"t": 8.7,
+"label": "9 shake",
+"file": "/root/sfx-library/openverse-cc0/drop/drop_thud-pint-glass-beer-down-on-table-wood-_d7cb42d3.mp3",
+"role": "foley",
+"gain_db": -27,
+"slice": [
+0,
+0.3
+],
+"highpass": 160
+},
+{
+"t": 9.6,
+"label": "EMOJI label",
+"file": "/root/sfx-library/openverse-cc0/pen_tick/pen_tick_sharpie-marker-drawing-circle-01-wav_48169ecd.mp3",
+"role": "foley",
+"gain_db": -12,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 9.967,
+"label": "BOLD label",
+"file": "/root/sfx-library/openverse-cc0/pen_tick/pen_tick_sharpie-marker-drawing-circle-01-wav_48169ecd.mp3",
+"role": "foley",
+"gain_db": -12,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 11.367,
+"label": "EXCL label",
+"file": "/root/sfx-library/openverse-cc0/paper_slide/paper_slide_underlining-stroke-on-paper_72fc49c9.mp3",
+"role": "foley",
+"gain_db": -11,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 13.5,
+"label": "page turn to B",
+"file": "/root/sfx-library/openverse-cc0/paper_flip/paper_flip_page-turn-04-wav_9837be9e.mp3",
+"role": "foley",
+"gain_db": -10,
+"slice": [
+0,
+0.5
+]
+},
+{
+"t": 14.633,
+"label": "rules label",
+"file": "/root/sfx-library/openverse-cc0/pencil_scratch/pencil_scratch_scribbling-1-2-aif_4f0d6117.mp3",
+"role": "foley",
+"gain_db": -13,
+"slice": [
+0,
+0.35
+]
+},
+{
+"t": 16.0,
+"label": "same request label",
+"file": "/root/sfx-library/openverse-cc0/drop/drop_wood-knock-clean-close-wav_47aa1d50.mp3",
+"role": "foley",
+"gain_db": -18,
+"slice": [
+0,
+0.25
+]
+},
+{
+"t": 17.067,
+"label": "7 marks",
+"file": "/root/sfx-library/openverse-cc0/pencil_scratch/pencil_scratch_scribbling-1-2-aif_4f0d6117.mp3",
+"role": "foley",
+"gain_db": -14,
+"slice": [
+0.5,
+1.0
+]
+},
+{
+"t": 17.2,
+"label": "chip still 7",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/blocked.mp3",
+"role": "foley",
+"gain_db": -20
+},
+{
+"t": 17.467,
+"label": "STILL 7 stamp",
+"file": "/root/sfx-library/elevenlabs/impact.wav",
+"role": "hit",
+"gain_db": -14,
+"highpass": 160
+},
+{
+"t": 18.467,
+"label": "crash into the catch",
+"file": "/root/sfx-library/openverse-cc0/whoosh/whoosh_swing-1-5_2242127b.mp3",
+"role": "foley",
+"gain_db": -13,
+"slice": [
+0,
+0.5
+]
+},
+{
+"t": 18.733,
+"label": "quote in",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/check.mp3",
+"role": "ui",
+"gain_db": -16
+},
+{
+"t": 20.467,
+"label": "email view slides",
+"file": "/root/sfx-library/openverse-cc0/paper_slide/paper_slide_sliding-envelope-wav_224c60fe.mp3",
+"role": "foley",
+"gain_db": -18,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 21.967,
+"label": "IGNORED stamp",
+"file": "/root/sfx-library/openverse-cc0/stamp/stamp_thump-mp3_f65de1b6.mp3",
+"role": "hit",
+"gain_db": -12,
+"slice": [
+0,
+0.3
+],
+"highpass": 160
+},
+{
+"t": 23.8,
+"label": "whip to one line",
+"file": "/root/sfx-library/openverse-cc0/whoosh/whoosh_swing-1-9_84da624a.mp3",
+"role": "foley",
+"gain_db": -13,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 24.533,
+"label": "typing fix",
+"file": "/root/sfx-library/openverse-cc0/keyboard/keyboard_keyboard-typing-001-wav_4e2f59d9.mp3",
+"role": "foley",
+"gain_db": -13,
+"slice": [
+0.0,
+0.9
+]
+},
+{
+"t": 25.333,
+"label": "underline mistakes",
+"file": "/root/sfx-library/openverse-cc0/pen_tick/pen_tick_sharpie-marker-drawing-circle-01-wav_48169ecd.mp3",
+"role": "foley",
+"gain_db": -12,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 26.967,
+"label": "send fix",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/press.mp3",
+"role": "ui",
+"gain_db": -12
+},
+{
+"t": 27.1,
+"label": "B crumples",
+"file": "/root/sfx-library/elevenlabs/crumple.wav",
+"role": "foley",
+"gain_db": -11
+},
+{
+"t": 27.367,
+"label": "B tossed",
+"file": "/root/sfx-library/openverse-cc0/swish/swish_swish-5_45227812.mp3",
+"role": "foley",
+"gain_db": -14
+},
+{
+"t": 27.533,
+"label": "riser",
+"file": "/root/sfx-library/elevenlabs/riser.wav",
+"role": "foley",
+"gain_db": -19
+},
+{
+"t": 28.0,
+"label": "smash 1",
+"file": "/root/sfx-library/elevenlabs/stamp.wav",
+"role": "foley",
+"gain_db": -19,
+"highpass": 160
+},
+{
+"t": 28.167,
+"label": "smash 2",
+"file": "/root/sfx-library/openverse-cc0/drop/drop_wood-knock_19380888.mp3",
+"role": "foley",
+"gain_db": -19,
+"slice": [
+0,
+0.3
+],
+"highpass": 160
+},
+{
+"t": 28.3,
+"label": "smash 3",
+"file": "/root/sfx-library/openverse-cc0/drop/drop_thud-pint-glass-beer-down-on-table-wood-_d7cb42d3.mp3",
+"role": "foley",
+"gain_db": -20,
+"slice": [
+0,
+0.3
+],
+"highpass": 160
+},
+{
+"t": 28.4,
+"label": "smash 4",
+"file": "/root/sfx-library/elevenlabs/impact.wav",
+"role": "hit",
+"gain_db": -10,
+"highpass": 160
+},
+{
+"t": 28.667,
+"label": "C slides in",
+"file": "/root/sfx-library/elevenlabs/slide.wav",
+"role": "foley",
+"gain_db": -12
+},
+{
+"t": 28.733,
+"label": "0 LEFT stamp",
+"file": "/root/sfx-library/openverse-cc0/stamp/stamp_thump-mp3_f65de1b6.mp3",
+"role": "hit",
+"gain_db": -14,
+"slice": [
+0,
+0.3
+],
+"highpass": 160
+},
+{
+"t": 29.467,
+"label": "whip to CTA",
+"file": "/root/sfx-library/openverse-cc0/whoosh/whoosh_swing-1-9_84da624a.mp3",
+"role": "foley",
+"gain_db": -13,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 30.167,
+"label": "labels",
+"file": "/root/sfx-library/openverse-cc0/paper_slide/paper_slide_paper-slide_7092906e.mp3",
+"role": "foley",
+"gain_db": -13,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 30.933,
+"label": "exact line slides in",
+"file": "/root/sfx-library/elevenlabs/slide.wav",
+"role": "foley",
+"gain_db": -12
+},
+{
+"t": 32.6,
+"label": "keyword",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/mechanical/typing.mp3",
+"role": "ui",
+"gain_db": -13
+},
+{
+"t": 33.033,
+"label": "post",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/mechanical/press.mp3",
+"role": "ui",
+"gain_db": -12
+},
+{
+"t": 33.533,
+"label": "DM arrives",
+"file": "/root/sfx-library/openverse-cc0/notification/notification_ping-ping-wav_aabe1e58.mp3",
+"role": "foley",
+"gain_db": -16,
+"slice": [
+0,
+0.6
+]
+},
+{
+"t": 33.8,
+"label": "tick rules",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/organic/check.mp3",
+"role": "ui",
+"gain_db": -23
+},
+{
+"t": 34.0,
+"label": "tick line",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/check.mp3",
+"role": "ui",
+"gain_db": -16
+},
+{
+"t": 34.133,
+"label": "FREE",
+"file": "/root/sfx-library/openverse-cc0/notification/notification_ui-sound-approval-high-pitched-bell-synt_a0bcc4b8.mp3",
+"role": "foley",
+"gain_db": -18,
+"slice": [
+0,
+0.6
+]
+},
+{
+"t": 34.433,
+"label": "CTA shrinks",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/collapse.mp3",
+"role": "ui",
+"gain_db": -15
+},
+{
+"t": 34.533,
+"label": "pull back to frame 0",
+"file": "/root/sfx-library/openverse-cc0/swish/swish_swish-5_45227812.mp3",
+"role": "foley",
+"gain_db": -13
+}
+]
+}
