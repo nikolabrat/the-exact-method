@@ -25,7 +25,7 @@ Dates are Europe/Sofia. Last updated: 30 Nov 2026.
 
 ## Calendar
 
-Rhythm (from 19 Nov): 5 Reels a week, Mon-Fri. Weekends: no Reels; strategy and content-quality work. Sunday builds Monday's Reel.
+Rhythm (from 19 Nov): 5 Reels a week, Mon-Fri. Plan Nov 30 – Dec 31 from idea mining R1+R2 (schedule page has the notes). Rules: 28-45 s, one spoken CTA at the end, hooks from the small-account patterns. Weekends: no Reels; strategy and content-quality work. Sunday builds Monday's Reel.
 
 | Day | Reel (20:00) | Also that day |
 | --- | --- | --- |
@@ -43,7 +43,32 @@ Rhythm (from 19 Nov): 5 Reels a week, Mon-Fri. Weekends: no Reels; strategy and 
 | Fri 27 Nov | ✅ N-9 · First 100 visitors: 6 places vs 1 (NARROW → section 03 p4), real runs 27 Nov (1-line ask → 6-channel chart "not a guaranteed forecast"; 3 steps, web search on → Facebook groups), 81.6 s, 69 real SFX, −13.9 LUFS. Mono caps labels replaced (user: never small thin caps again) | Scheduled 20:00 (container 18082310030505069, task trig_01MAeQjUtpXKavKsdYRCRMBQ). Bot pointer for "first 100 visitors" deployed. Laptop folder + schedule page done. **User: upload TikTok version.** ig-media/n9tmp still to delete (cleanup was blocked). |
 | Sat 28 Nov | none | |
 | Sun 29 Nov | none | Build Mon's P-4 (create the container after ~20:00) |
-| Mon 30 Nov | P-4 · The number nobody could source (PLAIN), moved from Sun 29 | Last pins day. **Switch off the pins task** and plan the next pin batch (with the cheat-sheet test, see scripts/pin-ideas.md) |
+| Mon 30 Nov | P-7 · The one prompt that makes ChatGPT sound human (PLAIN), Wi-Fi structure | P-4 moved to backlog. Last pins day: **switch off the pins task** |
+| Tue 1 Dec | W-8 · Claude just killed [task] (PROMPT, $17 pack), tiarnan format | Start LIMIT PDF (Claude Limit Saver) |
+| Wed 2 Dec | V-4 · The 13-item list (VIDEO), list that fills | LIMIT PDF done → Gumroad listing (ask user first) + DM bot keyword LIMIT |
+| Thu 3 Dec | L-1 · Your $20 Claude plan dies in two days (LIMIT), Sage + Brick skeptic | |
+| Fri 4 Dec | N-10 · ChatGPT called my worst idea great (NARROW), AI-flaw + fix | |
+| Sat 5 Dec | none | Week 1 review; build CODES PDF; Round 3 hooks-only mining; next pin batch (cheat-sheet test) |
+| Mon 7 Dec | C-1 · ChatGPT secret codes, 10 s still (CODES) | Pins batch starts |
+| Tue 8 Dec | L-2 · Claude doesn't run out because of your messages (LIMIT), Wi-Fi structure | |
+| Wed 9 Dec | V-5 · Claude made this whole Reel (VIDEO) | |
+| Thu 10 Dec | P-8 · It still writes like a robot? (PLAIN), skeptic | |
+| Fri 11 Dec | W-9 · Claude just killed [task] #2 (PROMPT) | |
+| Sat 12 Dec | none | Format verdict; build TRUTH PDF; FIX real runs on laptop |
+| Mon 14 Dec | T-1 · ChatGPT agrees with you too much (TRUTH) | sourced number only |
+| Tue 15 Dec | F-1 · Claude can now fix [X] for free (FIX) | |
+| Wed 16 Dec | L-3 · POV: out of Claude credits, 9 s (LIMIT) | |
+| Thu 17 Dec | C-2 · 5 codes that change how Claude answers (CODES) | |
+| Fri 18 Dec | Winner slot | |
+| Sat 19 Dec | none | Monthly re-mining + Round 4; build SWITCH PDF |
+| Mon 21 Dec | S-1 · ChatGPT → Claude: 3 things first (SWITCH) | |
+| Tue 22 Dec | F-2 · Claude fix #2 (FIX) | |
+| Wed 23 Dec | Winner slot | |
+| Thu 24 – Fri 25 Dec | none (holidays) | |
+| Mon 28 Dec | Winner slot | |
+| Tue 29 Dec | L-4 · Claude limits, year-end (LIMIT) | |
+| Wed 30 Dec | Winner slot · best Claude tricks of 2026 | |
+| Thu 31 Dec | none | Month review, plan January |
 
 The live schedule page (https://claude.ai/artifact/FJ7UGJZBNgN7mehAp4hE9Y) has the same Reels with notes;
 update it too when a date moves. Reels without a script in `scripts/` get their script written on the day,
