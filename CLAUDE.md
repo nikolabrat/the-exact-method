@@ -21,6 +21,8 @@ does not: IDs, file locations, tools and step-by-step workflows.
    on reference videos before building from them: `rea-video decompose <file.mp4> -o out/<name> --lang en --ocr-lang en`,
    then `rea-video review` + `apply-review` (Claude looks at the frames itself; no VLM key is set). First run
    downloads ~216 MB of models (~5 min for a 24 s video). Face model download is blocked here (403): it falls back.
+   Speech transcript (`[asr]` extra, SenseVoice on the vocals stem): `breakdown.json` → `speech.lines` (start/end/text,
+   speaking rate). Brand names come out wrong ("chat G" = ChatGPT) and OCR drops spaces: clean both before using a script.
    **apify-instagram-niche-mapper** (apify/awesome-skills): the idea-mining skill. Reels that won → creators who
    reach people reliably → reels ≥3x their own creator's median → transcribed hooks. Run its Actors through the
    user's own Apify account in Composio (toolkit `apify`, account alias `own`; never Composio's instant account),

@@ -78,7 +78,7 @@ python3 -c "import faster_whisper" 2>/dev/null && ok "faster-whisper (caption ch
 
 # rea-video (juneyaooo/rea-video, Apache-2.0): skill kept in the repo, CLI pip-installed from a pinned commit.
 [ -d "$SK/rea-video" ] || cp -R "$REPO/skills/rea-video" "$SK/"
-command -v rea-video >/dev/null || pip install -q --break-system-packages "rea-video[ocr] @ git+https://github.com/juneyaooo/rea-video@557b1ee" >/dev/null 2>&1
+{ command -v rea-video >/dev/null && python3 -c "import sherpa_onnx" 2>/dev/null; } || pip install -q --break-system-packages "rea-video[ocr,asr] @ git+https://github.com/juneyaooo/rea-video@557b1ee" >/dev/null 2>&1
 command -v rea-video >/dev/null && [ -d "$SK/rea-video" ] && ok "rea-video (skill + CLI)" || warn "rea-video not installed"
 
 # apify-instagram-niche-mapper (apify/awesome-skills @7618fce, Apache-2.0): idea mining on Instagram Reels. Needs pandas.
