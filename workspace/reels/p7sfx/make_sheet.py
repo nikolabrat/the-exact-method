@@ -35,7 +35,7 @@ for p in ['ig','tt']:
         if sl: d['slice']=sl
         if k in ('nine','stamp0','s1','s2','s3','s4','stampC','freeSt','sevenShake','nineShake'): d['role']='hit'; d['highpass']=160
         if k in ('zero','badge','x1','x2','x3','x4','x5','seven','send','kw','post','tick1','tick2','shrink'): d['role']='ui'
-        OV2={'x5':('foley',-27),'nineShake':('foley',-27),'s1':('foley',-19),'s2':('foley',-19),'s3':('foley',-20),'grow':('foley',-21),'seven':('foley',-20),'fix':('foley',-18)}
+        OV2={'x5':('foley',-34),'nineShake':('foley',-34),'s1':('foley',-19),'s2':('foley',-19),'s3':('foley',-20),'grow':('foley',-21),'seven':('foley',-20),'fix':('foley',-18)}
         if k in OV2: d['role'],d['gain_db']=OV2[k]
         C.append(d)
     zeroAt=w(0,10); BACKAT=L[9]-8
