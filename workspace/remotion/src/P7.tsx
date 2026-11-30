@@ -181,15 +181,10 @@ const Sage: React.FC<{f: number; m: MT; words: number[]; mouth: number[]}> = ({f
   return (
     <div style={{position: 'absolute', left, top: top + breathe * 2.5, width: 700, height: H, transformOrigin: `${MOUTH[p][0] * k}px ${H * 0.45}px`, transform: `scale(${1 + pop + breathe * 0.004})`}}>
       {(() => {
-        const lv = mouth[f] ?? 0;
-        const drawn = lv > 0 || p === 's-finger';
-        return (
-          <>
-            <Img src={staticFile(`sage/${p}.png`)} style={{position: 'absolute', left: 0, top: 0, height: H}} />
-            <Img src={staticFile(`sage/${p}-patch.png`)} style={{position: 'absolute', left: PATCH[p][0] * k, top: PATCH[p][1] * k, width: PATCH[p][2] * k, height: PATCH[p][3] * k, opacity: drawn ? 1 : 0}} />
-            {drawn && <Mouth pose={p} lv={lv} k={k} />}
-          </>
-        );
+        // real mouth images (closed / mid / open), same framing as the pose: the N-9 system
+        const lv = f >= T - 3 || f < 2 ? 0 : mouth[f] ?? 0;
+        const src = lv === 0 ? `sage/${p}.png` : lv === 1 ? `sage/${p}-mid.png` : `sage/${p}-open.png`;
+        return <Img src={staticFile(src)} style={{position: 'absolute', left: 0, top: 0, height: H}} />;
       })()}
     </div>
   );

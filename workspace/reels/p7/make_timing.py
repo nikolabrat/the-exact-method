@@ -21,7 +21,7 @@ for p in ['ig','tt']:
     speak=np.zeros(n,bool)
     for l in out:
         for w in l['words']: speak[w['s']:w['e']+1]=True
-    v=rms[speak]; q=np.percentile(v,[30,55,80])
-    lvl=[0 if not speak[f] else int((rms[f]>=q[0])+(rms[f]>=q[1])+(rms[f]>=q[2])) for f in range(n)]
+    v=rms[speak]; lo,hi=np.percentile(v,35),np.percentile(v,70)
+    lvl=[0 if not speak[f] else (2 if rms[f]>=hi else 1 if rms[f]>=lo else 0) for f in range(n)]
     json.dump(lvl,open(R+f'remotion/src/p7mouth_{p}.json','w'))
     print(p,'end',end,'total',total,[(l['id'],l['start']) for l in out])
