@@ -92,6 +92,9 @@ python3 -c "import pandas" 2>/dev/null || pip install -q --break-system-packages
 # ig-competitor-research (criscatalyst/creator-skills @47dcc85, MIT): Chrome backup for idea mining.
 [ -d "$SK/ig-competitor-research" ] || cp -R "$REPO/skills/ig-competitor-research" "$SK/"; [ -f "$SK/ig-competitor-research/SKILL.md" ] && ok "ig-competitor-research (Chrome backup)"
 
+# reddit-automation (flowkit-labs/skills @90c852b, MIT): find high-intent Reddit threads, draft disclosed helpful replies (human posts).
+[ -d "$SK/reddit-automation" ] || cp -R "$REPO/skills/reddit-automation" "$SK/"; [ -f "$SK/reddit-automation/SKILL.md" ] && ok "reddit-automation"
+
 ok "ElevenLabs: through Composio (no key needed in the chat)"
 
 rm -rf "$TMP"

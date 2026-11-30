@@ -40,6 +40,9 @@ does not: IDs, file locations, tools and step-by-step workflows.
    views ÷ its creator's median from the scraped grid; 5x+/2-5x/1.5-2x) before picking winners. Its enrich-reel.sh
    (yt-dlp with Chrome cookies) only works on the laptop: in the cloud, rea-video does the frames + transcript.
    ig-viral stays for quick browser checks.
+   **reddit-automation** (flowkit-labs/skills): direct outreach. Finds Reddit threads (and Facebook group posts, read in
+   Chrome) where someone asks for what our guides solve, ranks the top 3, drafts 2-3 sentence first-person replies with
+   affiliation disclosed. Lead with the free guides; respect each sub's self-promo rules; the user posts by hand.
    For anything made for the audience (scripts, captions, pins, DMs, emails, offers, topic plans), apply the
    **growth-system** skill (`skills/growth-system/SKILL.md`, installed by setup.sh). Update it after every email
    of the Short Form Growth System course the user sends, and log the email in its source table.
