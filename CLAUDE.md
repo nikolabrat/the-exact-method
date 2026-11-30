@@ -33,6 +33,13 @@ does not: IDs, file locations, tools and step-by-step workflows.
    discovery): reels vs the creator's median, 5x+/2-5x/1.5-2x tiers, hooks, ideas. Data through Composio toolkit
    `scrapecreators` (Composio instant account, ~$0.001 per request from the Composio wallet:
    SCRAPECREATORS_LIST_INSTAGRAM_USER_POSTS, _GET_INSTAGRAM_POST, _GET_INSTAGRAM_MEDIA_TRANSCRIPT). Say the cost first.
+   **ig-competitor-research** (criscatalyst/creator-skills): the Chrome backup for idea mining, only when Apify and
+   ScrapeCreators are used up. Runs in a logged-in Chrome tab: **use a second Instagram account, never @theexactmethod**
+   (hours of scrolling risk a Meta "unusual activity" flag). Files on disk per phase, ~45-reel chunks, one tab, grids
+   scrolled for 30-100 reels per account, hashtag discovery. It ranks by raw views: **add a lift step** (each reel's
+   views ÷ its creator's median from the scraped grid; 5x+/2-5x/1.5-2x) before picking winners. Its enrich-reel.sh
+   (yt-dlp with Chrome cookies) only works on the laptop: in the cloud, rea-video does the frames + transcript.
+   ig-viral stays for quick browser checks.
    For anything made for the audience (scripts, captions, pins, DMs, emails, offers, topic plans), apply the
    **growth-system** skill (`skills/growth-system/SKILL.md`, installed by setup.sh). Update it after every email
    of the Short Form Growth System course the user sends, and log the email in its source table.

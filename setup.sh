@@ -89,6 +89,9 @@ python3 -c "import pandas" 2>/dev/null || pip install -q --break-system-packages
 # outlier-post-finder (ScrapeCreators/social-media-research-skills @64ba7b4, MIT): backup idea-mining skill.
 [ -d "$SK/outlier-post-finder" ] || cp -R "$REPO/skills/outlier-post-finder" "$SK/"; [ -d "$SK/outlier-post-finder" ] && ok "outlier-post-finder"
 
+# ig-competitor-research (criscatalyst/creator-skills @47dcc85, MIT): Chrome backup for idea mining.
+[ -d "$SK/ig-competitor-research" ] || cp -R "$REPO/skills/ig-competitor-research" "$SK/"; [ -f "$SK/ig-competitor-research/SKILL.md" ] && ok "ig-competitor-research (Chrome backup)"
+
 ok "ElevenLabs: through Composio (no key needed in the chat)"
 
 rm -rf "$TMP"
