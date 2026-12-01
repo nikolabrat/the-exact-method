@@ -17,7 +17,7 @@ Dates are Europe/Sofia. Last updated: 30 Nov 2026.
 
 - 20:00 the day's Reel goes out (one-shot publish task). The user uploads the TikTok version by hand
   (`<id>-tt` file, "DM me KEYWORD" caption, AI-generated label on).
-- 20:17 the pins task posts 3 pins (16-30 Nov).
+- 20:17 the pins task posts 3 pins (b46, 1-14 Dec; 7 of the 42 are cheat-sheet test pins, compare saves vs standard pins around 21 Dec).
 - Every 2 h (08-22, plus 00:48) the keyword task DMs people who commented NARROW / PLAIN / VIDEO.
   When a new Reel uses a keyword with a new promise, add its pointer line to that task's prompt.
 - Morning check: yesterday's Reel stats (reach, skip rate, avg watch, saves, shares) into the log below.
@@ -48,8 +48,8 @@ Rhythm (from 19 Nov): 5 Reels a week, Mon-Fri. Plan Nov 30 – Dec 31 from idea 
 | Wed 2 Dec | V-4 · The 13-item list (VIDEO), list that fills | LIMIT PDF done → Gumroad listing (ask user first) + DM bot keyword LIMIT |
 | Thu 3 Dec | L-1 · Your $20 Claude plan dies in two days (LIMIT), Sage + Brick skeptic | |
 | Fri 4 Dec | N-10 · ChatGPT called my worst idea great (NARROW), AI-flaw + fix | |
-| Sat 5 Dec | none | Week 1 review; build CODES PDF; Round 3 hooks-only mining; next pin batch (cheat-sheet test) |
-| Mon 7 Dec | C-1 · ChatGPT secret codes, 10 s still (CODES) | Pins batch starts |
+| Sat 5 Dec | none | Week 1 review; build CODES PDF; Round 3 hooks-only mining |
+| Mon 7 Dec | C-1 · ChatGPT secret codes, 10 s still (CODES) | |
 | Tue 8 Dec | L-2 · Claude doesn't run out because of your messages (LIMIT), Wi-Fi structure | |
 | Wed 9 Dec | V-5 · Claude made this whole Reel (VIDEO) | |
 | Thu 10 Dec | P-8 · It still writes like a robot? (PLAIN), skeptic | |
