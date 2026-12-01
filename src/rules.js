@@ -37,9 +37,30 @@ export const PROMPT_TEXT = `Here are both prompts, word for word. Run them in or
 
 Then paste what prompt 2 gives you into a new chat or your coding tool.
 
-If you want more prompts like that, there are 10 in the pack: https://theexactmethod.gumroad.com/l/aoyxea
+If you want more prompts like that, there are 20 in the pack: https://theexactmethod.gumroad.com/l/aoyxea
 
 Follow so you don't miss the next one.`;
+
+// PROMPT on W-8 (caption contains "keep the face"): prompt #11 from the $17 pack, word for word.
+export const PROMPT_11_TEXT = `Here's the prompt from the video, word for word. Attach your photo and send it with this:
+
+"Edit the photo I've attached. The one change: [what you want changed, e.g. swap the plain background for a sunlit café]. Keep the person exactly as they are: same face, features, expression, skin tone, hair, body shape and pose. Change only what I named and nothing else. If the change can't be made without altering the person, tell me instead of doing it."
+
+Keep "the one change" to one thing. If it would need a new pose, it tells you instead of guessing, like in the video.
+
+It's prompt #11 (page 6) of 20 Zero-Ambiguity Prompts, with 19 more like it: https://theexactmethod.gumroad.com/l/aoyxea
+
+Follow so you don't miss the next one.`;
+
+// Which PROMPT text a Reel gets, by its caption. First match wins; the last one is the default (W-7).
+export const PROMPT_SETS = [
+  { contains: "keep the face", name: "Prompt #11", what: "the exact prompt from the video, word for word", text: PROMPT_11_TEXT },
+  { name: "The two prompts", what: "both prompts from the video, word for word", text: PROMPT_TEXT },
+];
+export function promptSet(caption) {
+  const cap = (caption || "").toLowerCase();
+  return PROMPT_SETS.find((r) => !r.contains || cap.includes(r.contains));
+}
 
 export const PUBLIC_REPLIES = ["Sent it to your DMs 📩", "Check your DMs 📩", "Just sent it to you 📩"];
 
@@ -54,7 +75,7 @@ export function findKeyword(text) {
 }
 
 export function buildMessage(kw, caption) {
-  if (kw === "PROMPT") return PROMPT_TEXT;
+  if (kw === "PROMPT") return promptSet(caption).text;
   const g = GUIDES[kw];
   const cap = (caption || "").toLowerCase();
   const p = POINTERS.find((r) => r.kw === kw && (!r.contains || cap.includes(r.contains)));
@@ -75,16 +96,17 @@ export const WHAT = {
 
 export const BTN = { send: "Send it 📩", following: "I'm following ✅", followingAgain: "Done, following ✅", guide: "Get the guide" };
 
-export function introText(kw) {
-  const name = kw === "PROMPT" ? "The two prompts" : GUIDES[kw].name;
-  return `Hey 👋 thanks for commenting ${kw}!\n\n${name}: ${WHAT[kw]}. Free.\n\nTap below and I'll send it over.`;
+export function introText(kw, caption) {
+  const ps = kw === "PROMPT" ? promptSet(caption) : null;
+  const name = ps ? ps.name : GUIDES[kw].name;
+  return `Hey 👋 thanks for commenting ${kw}!\n\n${name}: ${ps ? ps.what : WHAT[kw]}. Free.\n\nTap below and I'll send it over.`;
 }
 
 export const FOLLOW_TEXT = "Before I send it: are you following @theexactmethod?\n\nI post AI workflows like this several times a week, so you won't miss the next one.";
 export const NOT_FOLLOWING_TEXT = "I can't see the follow yet 👀\n\nTap Follow on @theexactmethod, then tap the button again.";
 // Message 4. Returns {text, url} for guides (url goes on a button), or {text} for PROMPT.
 export function finalMessage(kw, caption) {
-  if (kw === "PROMPT") return { text: PROMPT_TEXT };
+  if (kw === "PROMPT") return { text: promptSet(caption).text };
   const g = GUIDES[kw];
   const cap = (caption || "").toLowerCase();
   const p = POINTERS.find((r) => r.kw === kw && (!r.contains || cap.includes(r.contains)));

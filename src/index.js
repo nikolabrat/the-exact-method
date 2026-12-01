@@ -110,7 +110,7 @@ async function handleComment(env, c) {
   const caption = c.mediaId ? await getCaption(env, auth, c.mediaId) : "";
   const dm = await ig(auth, `/${auth.user_id}/messages`, "POST", {
     recipient: { comment_id: c.id },
-    message: buttons(introText(kw), [{ type: "postback", title: BTN.send, payload: `SEND|${kw}|${c.mediaId || ""}` }]),
+    message: buttons(introText(kw, caption), [{ type: "postback", title: BTN.send, payload: `SEND|${kw}|${c.mediaId || ""}` }]),
   });
   if (!dm.ok) {
     await kvPut(env, key, "dm-failed", { expirationTtl: 60 * 60 * 24 * 30 });
