@@ -92,7 +92,7 @@ Gumroad products (id, link):
 | The Narrowing Method (free) | $0+ | `S5OmGHPgdouxIPLxPYv0fg==` | /l/bwydhs (keyword NARROW) |
 | Plain Voice (free) | $0+ | `2jVJsFb8UfMX_1Qb-ywVwQ==` | /l/vxwyul (keyword PLAIN) |
 | The Video Brief (free) | $0+ | `3EeAgeKoA803rEPVr25Ang==` | /l/atnqas (keyword VIDEO) |
-| 10 Zero-Ambiguity Prompts | $17 | `nblbWh4y16vBspFinn95GQ==` | /l/aoyxea |
+| 20 Zero-Ambiguity Prompts (10 until 1 Dec) | $17 | `nblbWh4y16vBspFinn95GQ==` | /l/aoyxea |
 | The Specialist Method | $37 | `wCpn7k4bpOI2plrXtHalgQ==` | /l/wdcsmi |
 | Both Packs bundle | $44 | `krWpfnysUM3aTyhhUELzAQ==` | /l/both-packs |
 | The Exact Method | $127 | `GuzVk7IFFHaNE-EJ0n-2Vg==` | /l/zwxqfq |
