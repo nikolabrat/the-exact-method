@@ -1,0 +1,62 @@
+[
+ {
+  "n": "01",
+  "title": "Turning an Idea Into a Buildable Plan",
+  "prompt": "\"I want to build [what you want to build, in plain language]. Give me a numbered build plan where each number is a single, indivisible task. Anywhere a number would secretly cover two different jobs, break it into two separate numbers instead.\"",
+  "note": "Pair, part 1 of 2 (#02 is part 2). Run this before you ask anything to build the thing. Read the plan back before moving on: if a number still feels like it's doing two jobs, ask it to split that one further."
+ },
+ {
+  "n": "02",
+  "title": "Turning That Plan Into Working Code",
+  "prompt": "\"Rewrite the plan above as direct instructions for an AI coding assistant to carry out, one number at a time, in order. Keep the one-task-per-number structure exactly as it is: nothing merged, nothing skipped, nothing reordered.\"",
+  "note": "Pair, part 2 of 2. Run this right after #01, in the same conversation, so it has the plan in front of it. What comes out is specific enough that the coding tool is following instructions, not improvising."
+ },
+ {
+  "n": "03",
+  "title": "Fixing a Stubborn Bug or Error",
+  "prompt": "\"Here's the exact error: [paste the full error message, not a summary of it]. Here's the relevant code: [paste it]. Here's what I expected to happen, and what happened instead: [both, specifically]. Before suggesting a fix, tell me what you think is causing this and why, based only on what I just gave you.\"",
+  "note": "The \"tell me why first\" line matters. It stops a guessed fix from being handed to you before the actual cause has even been named."
+ },
+ {
+  "n": "04",
+  "title": "Writing an Article That Doesn't Sound Like Everyone Else's",
+  "prompt": "\"I'm writing about [topic] for [who's going to read it]. Before writing anything, interview me, one question at a time, and wait for my answer before asking the next. Cover three things: what I personally think about this topic, what I'd disagree with in the standard take on it, and one specific example or experience of mine you could use. Then draft.\"",
+  "note": "Most AI writing sounds generic because it's built from nothing but the topic. This forces your own opinion and a real example into the draft before a single sentence gets written. One question at a time lets each question build on your last answer."
+ },
+ {
+  "n": "05",
+  "title": "A Cold Email That Isn't Obviously a Template",
+  "prompt": "\"Write a cold email to [who, and their role] about [what you're offering or asking for]. I want it under 90 words. Before writing it, ask me one question about this specific person or company that would make the email feel researched instead of mass-sent, and wait for my answer.\"",
+  "note": "The length limit isn't arbitrary. Without it, the AI pads the email with filler sentences that exist only to hit an unspoken \"this should feel thorough\" instinct."
+ },
+ {
+  "n": "06",
+  "title": "A Week of Social Content That Isn't All the Same Post",
+  "prompt": "\"I post about [your topic or niche] on [platform]. Give me 7 post ideas for next week, each one a different format or angle from the others, not the same post reworded seven times. For each, give me the hook line only, not the full post.\"",
+  "note": "Asking for hooks only, not full posts, keeps the output a usable shortlist instead of seven drafts you now have to read through and fix."
+ },
+ {
+  "n": "07",
+  "title": "Rewriting Something for a Different Audience",
+  "prompt": "\"Here's the original text: [paste it]. Rewrite it for [new audience], who cares most about [the one thing that audience cares about]. Keep every fact the same. Change only the framing and the parts that would make them stop reading.\"",
+  "note": "Naming the one thing that audience cares about does more work than any amount of \"make it more engaging\" ever will."
+ },
+ {
+  "n": "08",
+  "title": "A Design Brief That Won't Come Back Looking Generic",
+  "prompt": "\"I need a [landing page / graphic / social image] for [what it's for]. Before describing a design, interview me, one question at a time, and wait for my answer before asking the next. Cover three things: what someone should feel in the first two seconds of seeing it, the one thing it needs to get across, and one existing design I like and why. Then write the design brief.\"",
+  "note": "Without those three answers, every design brief collapses into the same safe, forgettable defaults."
+ },
+ {
+  "n": "09",
+  "title": "Turning a Messy Brain-Dump Into a Real Plan",
+  "prompt": "\"Here's everything in my head about [the project], unorganized: [paste your rough notes, voice-memo transcript, or stream-of-consciousness]. Group this into: decisions I've made, open questions I still need to answer, and next actions. Don't add anything I didn't say.\"",
+  "note": "The last line matters more than it looks. Without it, the AI quietly fills your gaps with its own assumptions instead of showing you where the gaps are."
+ },
+ {
+  "n": "10",
+  "title": "Tailoring a Resume to One Specific Job",
+  "prompt": "\"Here's the job posting: [paste it in full]. Here's my current resume: [paste it]. Go through my existing bullet points one by one and tell me which are relevant to this posting and which are dead weight for this specific application. Don't suggest anything new yet.\" \"Now list what the posting asks for that my resume doesn't address. Quote the line from the posting for each one, and don't write anything for me yet.\"",
+  "note": "Pair, part 1 of 2. Asking it to sort what you already have, rather than rewrite from scratch, keeps the result honest instead of inflated. Pair, part 2 of 2. Run this in the same conversation, right after part 1. Quoting the posting's own words makes each gap checkable."
+ }
+]
