@@ -43,6 +43,12 @@ does not: IDs, file locations, tools and step-by-step workflows.
    **reddit-automation** (flowkit-labs/skills): direct outreach. Finds Reddit threads (and Facebook group posts, read in
    Chrome) where someone asks for what our guides solve, ranks the top 3, drafts 2-3 sentence first-person replies with
    affiliation disclosed. Lead with the free guides; respect each sub's self-promo rules; the user posts by hand.
+   **hand-raisers** (ToolMonsters/hand-raisers): finds posts from the last 7 days where someone asks for what our guides
+   solve, checks fit, age and how many answers they already have, drafts the reply. Its data step is written for the Bright
+   Data MCP (not connected, needs a token + Pro plan: ask first). Run it instead through the user's own Reddit account in
+   Composio (toolkit `reddit`): REDDIT_SEARCH_ACROSS_SUBREDDITS (sort new, time_filter week) for the sweep,
+   REDDIT_RETRIEVE_POST_COMMENTS for date + comments; the 7-day gate uses `created_utc`. Use with reddit-automation:
+   hand-raisers finds the fresh asks, reddit-automation's sub rules and disclosure shape the reply. The user posts by hand.
    For anything made for the audience (scripts, captions, pins, DMs, emails, offers, topic plans), apply the
    **growth-system** skill (`skills/growth-system/SKILL.md`, installed by setup.sh). Update it after every email
    of the Short Form Growth System course the user sends, and log the email in its source table.

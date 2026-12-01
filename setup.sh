@@ -94,6 +94,8 @@ python3 -c "import pandas" 2>/dev/null || pip install -q --break-system-packages
 
 # reddit-automation (flowkit-labs/skills @90c852b, MIT): find high-intent Reddit threads, draft disclosed helpful replies (human posts).
 [ -d "$SK/reddit-automation" ] || cp -R "$REPO/skills/reddit-automation" "$SK/"; [ -f "$SK/reddit-automation/SKILL.md" ] && ok "reddit-automation"
+# hand-raisers (ToolMonsters/hand-raisers @0d11fe1, MIT): this week's Reddit posts asking for what we sell, qualified, reply drafted (human posts).
+[ -d "$SK/hand-raisers" ] || cp -R "$REPO/skills/hand-raisers" "$SK/"; [ -f "$SK/hand-raisers/SKILL.md" ] && ok "hand-raisers"
 
 ok "ElevenLabs: through Composio (no key needed in the chat)"
 
