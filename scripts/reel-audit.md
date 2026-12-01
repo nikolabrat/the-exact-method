@@ -123,3 +123,16 @@ keyword comments, guide downloads. Diagnose **by brick**, against the baseline a
 Gumroad, Kit); run H1-H11 on the 5x+ winners and the worst; write the pattern; pick ONE brick to change for
 the next 10. A Reel at 10x+ our average → make 3-5 more with the same format, hook structure and look,
 changing only seed or substance (triple down).
+
+## I. Copy check (from 1 Dec, after W-8: 81% skip). Any ⛔ FAIL = rewrite before building
+
+The point of the mining is to copy what the winner does, not only its words. W-8 kept the outlier's hook
+sentence but changed its frame 0 (static before/after pair, no reveal) and its premise was no longer true.
+
+| # | Check | Evidence needed |
+| --- | --- | --- |
+| I1 ⛔ | **The reference's first 3 s are copied beat for beat.** Watch it (rea-video or frames every 0.25 s) and fill a table: what is on screen at 0.0 s, what moves by 0.5 s, when the result/payoff appears, when the first text changes. Ours matches each row; only the subject changes. | Ref vs ours table, 0-3 s |
+| I2 ⛔ | **The change happens on screen in the first second** (a reveal, a wipe, a number flipping, the AI answer landing), as in the reference. A finished before/after shown side by side from frame 0 = FAIL. | Frame 0 + frame 15 stills |
+| I3 ⛔ | **The premise is still true today.** Before writing, our own real run reproduces the reference's problem (the "bad" result) and our fix. If the problem no longer happens, pick another outlier, don't soften the hook. | Real-run log with both results |
+| I4 ⛔ | **The topic is inside our buyer pool by lead rate, not only views** (mining: keyword-CTA comments ÷ views). Views-only topics (e.g. photo edits) don't take a main slot. | Lead rate of the reference topic |
+| I5 | Only the idea/product changes. Format, pacing (cuts per 3 s), hook structure, frame-0 layout, text size and CTA placement stay the reference's. List every difference and why it's needed. | Difference list |
