@@ -1,0 +1,9 @@
+Comment PROMPT and I'll send you the exact prompt from this video.
+
+Edit the photo. Keep the face. Name the one change, list what stays (face, expression, skin tone, hair, body, pose), and give ChatGPT a way out.
+
+Real run, ChatGPT, 1 Dec: kitchen to café, same face. When I asked it to sit him at a café table, it refused, because that would change his pose. (Test photo: a man ChatGPT made, not a real person.)
+
+It's prompt #11 of 20 in the $17 pack.
+
+#chatgptprompts #aiphotoediting #promptengineering

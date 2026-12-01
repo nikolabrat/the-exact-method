@@ -58,3 +58,13 @@ centred, label text intact and readable ("EMBER & OAK", rule, "cedar"), jar shap
 - #11 example -> "e.g. swap the plain background for a sunlit café" (the old one needed a pose change).
 - #15 note -> Claude built the tool inline in the chat (not in a side panel).
 - #20 note -> Claude may hand it back as a doc you can download as a PDF.
+
+## W-8 premise check (1 Dec, ChatGPT free) -> #11's "changes your face" hook NOT supported
+- Sage + plain "Put him in a sunlit café." -> face, glasses, sweater, pose kept (line art is easy to keep).
+- Fictional photoreal man (made by ChatGPT, resembles no one) + plain "Put him in a sunlit café." -> same face.
+- Same man + plain "Now make him sit at a table by the window, laughing, holding a cup of coffee." -> new pose,
+  still clearly the same person. Today's model keeps identity well; the aistuff outlier is about older models.
+- Backup check #16: plain "Write the text for a landing page for my candle shop..." in ChatGPT -> no invented
+  reviews or numbers. So "AI invents fake testimonials" is not provable today either.
+Conclusion: don't claim face drift. #11 stays in the pack (its value = control + the refusal when an edit would
+change the person), but it is a weak W-8 hook.
