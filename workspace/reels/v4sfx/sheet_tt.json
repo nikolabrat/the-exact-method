@@ -1,0 +1,409 @@
+{
+"video": "/home/claude/the-exact-method/workspace/remotion/out/V4-tt-raw.mp4",
+"keep_audio": "yes",
+"cues": [
+{
+"t": 0.033,
+"label": "frame 0",
+"file": "/root/sfx-library/openverse-cc0/pop/pop_brush-wav_875a45e0.mp3",
+"role": "foley",
+"gain_db": -13,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 0.467,
+"label": "marker sweep",
+"file": "/root/sfx-library/openverse-cc0/paper_slide/paper_slide_underlining-stroke-on-paper_72fc49c9.mp3",
+"role": "foley",
+"gain_db": -11,
+"slice": [
+0,
+0.5
+]
+},
+{
+"t": 1.7,
+"label": "strike professional",
+"file": "/root/sfx-library/elevenlabs/scratch.wav",
+"role": "foley",
+"gain_db": -9
+},
+{
+"t": 1.967,
+"label": "card nudge",
+"file": "/root/sfx-library/openverse-cc0/drop/drop_wood-knock_19380888.mp3",
+"role": "hit",
+"gain_db": -14,
+"slice": [
+0,
+0.25
+],
+"highpass": 170
+},
+{
+"t": 2.833,
+"label": "list bounce",
+"file": "/root/sfx-library/openverse-cc0/paper_stack/paper_stack_es-papershuffle-wav_be1e96ac.mp3",
+"role": "foley",
+"gain_db": -11,
+"slice": [
+0.03,
+0.5
+]
+},
+{
+"t": 2.867,
+"label": "chip ban list",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/progress-step.mp3",
+"role": "ui",
+"gain_db": -16
+},
+{
+"t": 3.133,
+"label": "caret",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/mechanical/typing.mp3",
+"role": "ui",
+"gain_db": -19
+},
+{
+"t": 3.5,
+"label": "ring the glow",
+"file": "/root/sfx-library/openverse-cc0/pencil_scratch/pencil_scratch_scribbling-1-2-aif_4f0d6117.mp3",
+"role": "foley",
+"gain_db": -10,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 5.0,
+"label": "cut",
+"file": "/root/sfx-library/openverse-cc0/whoosh/whoosh_swing-1-9_84da624a.mp3",
+"role": "foley",
+"gain_db": -11,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 5.0,
+"label": "item 1",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/mechanical/typing.mp3",
+"role": "ui",
+"gain_db": -12
+},
+{
+"t": 5.033,
+"label": "cut thump",
+"file": "/root/sfx-library/openverse-cc0/drop/drop_wood-knock-clean-close-wav_47aa1d50.mp3",
+"role": "hit",
+"gain_db": -11,
+"slice": [
+0,
+0.25
+],
+"highpass": 170
+},
+{
+"t": 5.1,
+"label": "squiggle redraw",
+"file": "/root/sfx-library/openverse-cc0/pencil_scratch/pencil_scratch_scribbling-1-2-aif_4f0d6117.mp3",
+"role": "foley",
+"gain_db": -13,
+"slice": [
+0.4,
+0.9
+]
+},
+{
+"t": 6.933,
+"label": "item 2",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/press.mp3",
+"role": "ui",
+"gain_db": -13
+},
+{
+"t": 8.667,
+"label": "item 3",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/typing.mp3",
+"role": "ui",
+"gain_db": -12
+},
+{
+"t": 11.0,
+"label": "item 4",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/mechanical/typing.mp3",
+"role": "ui",
+"gain_db": -12
+},
+{
+"t": 13.0,
+"label": "item 5",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/press.mp3",
+"role": "ui",
+"gain_db": -13
+},
+{
+"t": 14.367,
+"label": "item 6",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/typing.mp3",
+"role": "ui",
+"gain_db": -12
+},
+{
+"t": 16.367,
+"label": "item 7",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/mechanical/typing.mp3",
+"role": "ui",
+"gain_db": -12
+},
+{
+"t": 16.433,
+"label": "glitch example",
+"file": "/root/sfx-library/elevenlabs/glitch.wav",
+"role": "foley",
+"gain_db": -15
+},
+{
+"t": 17.633,
+"label": "item 8",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/press.mp3",
+"role": "ui",
+"gain_db": -13
+},
+{
+"t": 19.7,
+"label": "item 9",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/typing.mp3",
+"role": "ui",
+"gain_db": -12
+},
+{
+"t": 21.3,
+"label": "item 10",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/mechanical/typing.mp3",
+"role": "ui",
+"gain_db": -12
+},
+{
+"t": 23.467,
+"label": "item 11",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/press.mp3",
+"role": "ui",
+"gain_db": -13
+},
+{
+"t": 25.6,
+"label": "item 12",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/typing.mp3",
+"role": "ui",
+"gain_db": -12
+},
+{
+"t": 25.767,
+"label": "example whoosh 1",
+"file": "/root/sfx-library/openverse-cc0/whoosh/whoosh_digital-whoosh-soft-wav_70ebf580.mp3",
+"role": "foley",
+"gain_db": -14,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 26.067,
+"label": "example whoosh 2",
+"file": "/root/sfx-library/openverse-cc0/swish/swish_swish-5_45227812.mp3",
+"role": "foley",
+"gain_db": -15,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 26.367,
+"label": "example whoosh 3",
+"file": "/root/sfx-library/openverse-cc0/whoosh/whoosh_swing-1-5_2242127b.mp3",
+"role": "foley",
+"gain_db": -15,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 27.467,
+"label": "item 13",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/mechanical/typing.mp3",
+"role": "ui",
+"gain_db": -12
+},
+{
+"t": 27.733,
+"label": "voice cut line",
+"file": "/root/sfx-library/elevenlabs/scratch.wav",
+"role": "foley",
+"gain_db": -13
+},
+{
+"t": 29.667,
+"label": "proof",
+"file": "/root/sfx-library/openverse-cc0/drop/drop_wood-knock_4f353076.mp3",
+"role": "foley",
+"gain_db": -14,
+"slice": [
+0,
+0.25
+]
+},
+{
+"t": 29.7,
+"label": "chip proof",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/progress-step.mp3",
+"role": "ui",
+"gain_db": -16
+},
+{
+"t": 29.833,
+"label": "prompt typing",
+"file": "/root/sfx-library/openverse-cc0/keyboard/keyboard_keyboard-typing-001-wav_4e2f59d9.mp3",
+"role": "foley",
+"gain_db": -13,
+"slice": [
+0.0,
+1.6
+]
+},
+{
+"t": 32.967,
+"label": "ring glow",
+"file": "/root/sfx-library/openverse-cc0/pen_tick/pen_tick_sharpie-marker-drawing-circle-01-wav_48169ecd.mp3",
+"role": "foley",
+"gain_db": -10,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 33.033,
+"label": "tag glows",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/badge.mp3",
+"role": "ui",
+"gain_db": -21
+},
+{
+"t": 33.967,
+"label": "corner brackets",
+"file": "/root/sfx-library/openverse-cc0/pen_tick/pen_tick_pen-writing-on-paper-mp3_d3889b3e.mp3",
+"role": "foley",
+"gain_db": -11,
+"slice": [
+0,
+0.5
+]
+},
+{
+"t": 35.433,
+"label": "tag zoom",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/badge.mp3",
+"role": "ui",
+"gain_db": -21
+},
+{
+"t": 37.6,
+"label": "wipe to run B",
+"file": "/root/sfx-library/openverse-cc0/swish/swish_knife-swish-1-wav_79e34036.mp3",
+"role": "foley",
+"gain_db": -12
+},
+{
+"t": 37.7,
+"label": "chip list pasted",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/progress-step.mp3",
+"role": "ui",
+"gain_db": -16
+},
+{
+"t": 39.3,
+"label": "tag struck 1",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/check.mp3",
+"role": "ui",
+"gain_db": -14
+},
+{
+"t": 39.567,
+"label": "tag struck 2",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/organic/check.mp3",
+"role": "ui",
+"gain_db": -15
+},
+{
+"t": 39.967,
+"label": "tag struck 3",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/check.mp3",
+"role": "ui",
+"gain_db": -14
+},
+{
+"t": 40.967,
+"label": "CTA card",
+"file": "/root/sfx-library/openverse-cc0/paper_flip/paper_flip_page-turn-04-wav_9837be9e.mp3",
+"role": "foley",
+"gain_db": -9,
+"slice": [
+0,
+0.5
+]
+},
+{
+"t": 41.067,
+"label": "chip CTA",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/progress-step.mp3",
+"role": "ui",
+"gain_db": -16
+},
+{
+"t": 41.7,
+"label": "keyword typed",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/mechanical/typing.mp3",
+"role": "ui",
+"gain_db": -11
+},
+{
+"t": 42.3,
+"label": "send",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/send.mp3",
+"role": "ui",
+"gain_db": -11
+},
+{
+"t": 42.367,
+"label": "lands in DMs",
+"file": "/root/sfx-library/openverse-cc0/notification/notification_ping-ping-wav_aabe1e58.mp3",
+"role": "foley",
+"gain_db": -14,
+"slice": [
+0,
+0.6
+]
+},
+{
+"t": 44.033,
+"label": "fold back to frame 0",
+"file": "/root/sfx-library/openverse-cc0/whoosh/whoosh_wooden-stick-swing-1-3_4a28c24e.mp3",
+"role": "foley",
+"gain_db": -13,
+"slice": [
+0,
+0.5
+]
+}
+]
+}

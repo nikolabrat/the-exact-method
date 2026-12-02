@@ -1,0 +1,9 @@
+Comment VIDEO and I'll send you the 13-item ban list from the video (free PDF: The Video Brief, section 13, page 15).
+
+I asked Claude for a 15-second candle ad and added "make it look professional". It came back with glows, dark edges and a zoom that never changes speed.
+
+Same ad with the ban list pasted into the prompt: all three gone.
+
+Describe the video, paste the list under it, then check the result against the 13 items.
+
+#claudeai #aivideo #aiprompts

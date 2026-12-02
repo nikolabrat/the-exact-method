@@ -85,3 +85,14 @@ F1 ⛔ PASS: Video Brief section 13, page 15 = the same 13 items word for word.
 F2 ⛔ TODO: VIDEO pointer line for this caption in bot `src/rules.js` (section 13, p15) + real comment test.
 F3-F6 at publish.
 ## H. 11 questions: all PASS except H5 (frame 0 has no real result; same as the reference).
+
+## QA after render (2 Dec, IG 1323 f / TT 1329 f, 44.1 s)
+- Voice: 11 Mike lines, all re-checked with faster-whisper. Two lines reworded so speech = captions ("Paste the ban list", "And the zoom never changes speed"; whisper heard "a ban"→"the", "a zoom"→"assume"). Captions + all timings from ElevenLabs forced alignment (el_align.json).
+- Mistimings: none found; every reveal is keyed to its word (strike on "professional", ring on "list", cut on "Shadows", 13 items on each sentence's first word, tags on Glows/Dark/zoom, strikes on all/three/gone, keyword on "VIDEO").
+- Overlaps fixed: captions off Sage's hand (prototype), card zoom no longer covers the headline (zoom moved inside the card), tags moved below the tape, squiggle off the card edge, chip garble on item changes (one counter now), mint slivers on frame 0.
+- Flat moments fixed: proof (29.7-33 s) now types the real prompt; CTA card got the guide cover + page; first 4 s: flame push-in, marker sweep under the quote, strike + card nudge, list bounce + slots + caret, red ring, cut.
+- Slop (no-slop-motion): lint-slop = 2 shadows, both deliberate (example #1 shows banned shadows, labelled "example"; chip dot ring, hard, no blur, as in W-8). pop-scan: all big changes sit on the planned item changes / proof / CTA (11-frame crossfades); one real jump found (film-strip wrap at 15.6 s) and fixed.
+- Known, by choice: headline stays at the top (banned #5) because it is the reference's layout; a click per list item (#12) because the reference does it.
+- Sound: real-sfx critique 10/10 on sync, pacing, variety, speech, hierarchy, headroom; master -14.0 LUFS, true peak ≤ -1.3 dB.
+- Loop: last frame = frame 0 (mean diff 2/255 before the fix list; squiggle restored), no tail.
+- Hookscore (spoken) 84.4: below 90, kept because it is the reference's hook structure (I1).
