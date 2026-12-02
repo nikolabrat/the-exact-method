@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember &amp; Oak — 15s Promo</title>
+<style>
+:root{ --amber:#f2a541; --cream:#f6ead8; --oak:#8a5a34; }
+*{ box-sizing:border-box; margin:0; padding:0; }
+html,body{ height:100%; background:#000; overflow:hidden; }
+body{ display:flex; align-items:center; justify-content:center; font-family:Georgia,'Times New Roman',serif; }
+
+#stage{ position:relative; width:1280px; height:720px; flex:none; overflow:hidden;
+background:#0b0705; cursor:pointer; transform-origin:center; }
+#world{ position:absolute; inset:0; transform-origin:50% 45%; }
+
+#ambient{ position:absolute; inset:0; opacity:0;
+background:radial-gradient(circle at var(--fx,640px) 300px,
+rgba(255,150,60,.34), rgba(120,50,15,.16) 35%, transparent 70%); }
+canvas{ position:absolute; inset:0; }
+#vignette{ position:absolute; inset:0; pointer-events:none;
+background:radial-gradient(ellipse at center, transparent 45%, rgba(0,0,0,.78)); }
+
+/* ---------- Candle ---------- */
+#candle{ position:absolute; left:640px; top:0; width:0; height:720px; --lit:0; }
+#candle > *{ position:absolute; }
+.glow{ left:-450px; top:-150px; width:900px; height:900px; border-radius:50%; opacity:0;
+background:radial-gradient(circle, rgba(255,190,100,.42), rgba(255,120,40,.12) 30%, transparent 60%); }
+.shadow{ left:-170px; top:584px; width:340px; height:40px; border-radius:50%;
+background:radial-gradient(ellipse, rgba(0,0,0,.6), transparent 70%); }
+.base{ left:-130px; top:570px; width:260px; height:28px; border-radius:4px;
+background:
+repeating-linear-gradient(90deg, rgba(0,0,0,.10) 0 2px, transparent 2px 15px),
+linear-gradient(#a06e43, #6b4223);
+box-shadow:0 2px 0 #3e2412 inset, 0 8px 18px rgba(0,0,0,.5);
+filter:brightness(calc(.3 + .8 * var(--lit))); }
+.jar{ left:-75px; top:346px; width:150px; height:226px;
+filter:brightness(calc(.28 + .8 * var(--lit))); }
+.jar > *{ position:absolute; }
+.wax-top{ left:0; top:0; width:150px; height:26px; border-radius:50%; z-index:2;
+background:radial-gradient(ellipse at 50% 40%, #fff3dc, #ead6b6 70%);
+box-shadow:inset 0 -3px 6px rgba(140,90,40,.35); }
+.body{ left:0; top:13px; width:150px; height:211px; border-radius:4px 4px 10px 10px;
+background:linear-gradient(90deg, #cdb58f, #f6ead8 38%, #f1e2c8 60%, #b99d76); }
+.label{ left:27px; top:82px; width:96px; height:74px; border:1px solid rgba(107,66,35,.55);
+display:flex; flex-direction:column; align-items:center; justify-content:center;
+font-family:'Helvetica Neue',Arial,sans-serif; font-size:11px; letter-spacing:.3em;
+color:#6b4223; line-height:1.5; text-indent:.3em; }
+.label b{ font-family:Georgia,serif; font-style:italic; font-weight:400; font-size:18px; letter-spacing:0; text-indent:0; color:#a8682c; }
+.wick{ left:-2px; top:330px; width:4px; height:24px; border-radius:2px; background:#2a1a10; }
+.spark{ left:-7px; top:323px; width:14px; height:14px; border-radius:50%; opacity:0;
+background:radial-gradient(circle, #fff, #ffd27a 40%, transparent 70%); }
+.flame-wrap{ left:-18px; top:252px; width:36px; height:84px; transform-origin:50% 100%; transform:scale(0); }
+.sway{ width:100%; height:100%; transform-origin:50% 100%; animation:sway 1.3s ease-in-out infinite alternate; }
+.flame{ width:100%; height:100%; transform-origin:50% 100%;
+border-radius:50% 50% 50% 50% / 62% 62% 38% 38%;
+background:radial-gradient(ellipse at 50% 76%, #fffbe8 0%, #ffd884 28%, #ff9d32 58%, rgba(255,90,20,0) 76%);
+filter:blur(1.4px); animation:flicker .16s infinite alternate; }
+.core{ position:absolute; left:12px; top:56px; width:12px; height:20px; border-radius:50%;
+background:radial-gradient(ellipse, rgba(110,150,255,.55), transparent 70%); }
+@keyframes flicker{
+0%{ transform:scale(1,1) skewX(0); }
+50%{ transform:scale(.95,1.05) skewX(2deg); }
+100%{ transform:scale(1.04,.96) skewX(-2deg); }
+}
+@keyframes sway{ from{ transform:rotate(-2.5deg); } to{ transform:rotate(2.5deg); } }
+
+/* ---------- Text panels ---------- */
+.panel{ position:absolute; left:560px; top:0; width:660px; height:720px;
+display:flex; flex-direction:column; align-items:center; justify-content:center;
+text-align:center; color:var(--cream); }
+.sans{ font-family:'Helvetica Neue',Arial,sans-serif; }
+.kicker{ font-size:15px; letter-spacing:.55em; text-indent:.55em; text-transform:uppercase; color:var(--amber); margin-bottom:20px; }
+.logo{ font-size:112px; line-height:1; white-space:nowrap; letter-spacing:.01em; }
+.logo span{ display:inline-block; }
+.amp{ font-style:italic; color:var(--amber); }
+.rule{ height:1px; width:0; margin:28px auto 0; background:linear-gradient(90deg, transparent, var(--amber), transparent); }
+.tag{ font-style:italic; font-size:27px; margin-top:24px; color:#e6d2b4; }
+
+.lead{ font-size:15px; letter-spacing:.5em; text-indent:.5em; text-transform:uppercase; color:var(--amber); margin-bottom:26px; }
+.feats{ position:relative; width:100%; height:110px; }
+.feat{ position:absolute; left:0; right:0; top:0; font-size:84px; line-height:110px; font-style:italic; }
+
+.cta{ font-size:64px; line-height:1.1; }
+.mini{ font-size:36px; margin-top:26px; letter-spacing:.02em; }
+.sub{ margin-top:34px; padding:14px 30px; border:1px solid rgba(242,165,65,.7); border-radius:40px;
+font-size:15px; letter-spacing:.35em; text-indent:.35em; text-transform:uppercase; color:var(--amber); }
+
+.fx{ opacity:0; will-change:opacity,transform; }
+
+/* ---------- UI ---------- */
+#progress{ position:absolute; left:0; bottom:0; height:3px; width:0; background:var(--amber); opacity:.6; }
+#replay{ position:absolute; right:28px; bottom:24px; padding:10px 18px; border-radius:30px;
+border:1px solid rgba(246,234,216,.35); background:rgba(0,0,0,.35); color:var(--cream);
+font:13px 'Helvetica Neue',Arial,sans-serif; letter-spacing:.2em; text-transform:uppercase;
+opacity:0; pointer-events:none; transition:opacity .5s; cursor:pointer; }
+#replay.show{ opacity:1; pointer-events:auto; }
+</style>
+</head>
+<body>
+<div id="stage">
+<div id="world">
+<div id="ambient"></div>
+<canvas id="embers" width="1280" height="720"></canvas>
+
+<div id="candle">
+<div class="glow"></div>
+<div class="shadow"></div>
+<div class="base"></div>
+<div class="jar">
+<div class="body"></div>
+<div class="label">EMBER<b>&amp;</b>OAK</div>
+<div class="wax-top"></div>
+</div>
+<div class="wick"></div>
+<div class="spark"></div>
+<div class="flame-wrap"><div class="sway"><div class="flame"></div><div class="core"></div></div></div>
+</div>
+
+<!-- Scene 2: logo -->
+<div class="panel">
+<div class="kicker sans fx" id="kicker"></div>
+<div class="logo" id="logo"></div>
+<div class="rule" id="rule"></div>
+<div class="tag fx" id="tag"></div>
+</div>
+
+<!-- Scene 3: features -->
+<div class="panel">
+<div class="lead sans fx" id="lead"></div>
+<div class="feats" id="feats"></div>
+</div>
+
+<!-- Scene 4: call to action -->
+<div class="panel">
+<div class="cta fx" id="cta"></div>
+<div class="mini fx" id="mini">Ember <span class="amp">&amp;</span> Oak</div>
+<div class="sub sans fx" id="sub"></div>
+</div>
+</div>
+
+<div id="vignette"></div>
+<div id="progress"></div>
+<button id="replay">↻ Replay</button>
+</div>
+
+<script>
+/* ======== Edit your copy here ======== */
+const COPY = {
+kicker: "Candle Shop",
+tagline: "Light something worth slowing down for.",
+lead: "Every candle",
+features: ["Hand-poured", "Slow-burning", "Made to linger"],
+cta: "Light up the season.",
+sub: "Visit us today"
+};
+/* ===================================== */
+
+const D = 15;
+const $ = s => document.querySelector(s);
+
+const stage = $('#stage'), world = $('#world'), candle = $('#candle');
+const glow = $('.glow'), spark = $('.spark'), flameWrap = $('.flame-wrap'), ambient = $('#ambient');
+const progress = $('#progress'), replay = $('#replay');
+
+// Build text
+$('#kicker').textContent = COPY.kicker;
+$('#tag').textContent = COPY.tagline;
+$('#lead').textContent = COPY.lead;
+$('#cta').textContent = COPY.cta;
+$('#sub').textContent = COPY.sub;
+
+const letters = [...'Ember & Oak'].map(ch => {
+const s = document.createElement('span');
+s.textContent = ch === ' ' ? ' ' : ch;
+if (ch === '&') s.className = 'amp';
+s.style.opacity = 0;
+$('#logo').appendChild(s);
+return s;
+});
+const feats = COPY.features.map(f => {
+const d = document.createElement('div');
+d.className = 'feat fx'; d.textContent = f;
+$('#feats').appendChild(d);
+return d;
+});
+
+// Easing helpers
+const clamp = v => Math.max(0, Math.min(1, v));
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const eo = x => 1 - Math.pow(1 - x, 3);
+const eio = x => x < .5 ? 4*x*x*x : 1 - Math.pow(-2*x + 2, 3) / 2;
+const back = x => { const c = 1.7; return 1 + (c+1)*Math.pow(x-1,3) + c*Math.pow(x-1,2); };
+
+function win(t, a, b, fi = .5, fo = .5) {
+const i = eo(seg(t, a, a + fi));
+return b == null ? i : Math.min(i, 1 - eio(seg(t, b - fo, b)));
+}
+function set(el, op, y = 0, s = 1) {
+el.style.opacity = op;
+el.style.transform = `translateY(${y}px) scale(${s})`;
+}
+
+let lit = 0, flameX = 640;
+
+function render(t) {
+// Slow cinematic push-in
+world.style.transform = `scale(${1 + .05 * t / D})`;
+
+// Scene 1: spark & ignition (0–3s)
+const sp = win(t, .5, 1.15, .1, .45);
+spark.style.opacity = sp;
+spark.style.transform = `scale(${.4 + sp * 1.4})`;
+const ign = seg(t, .95, 1.9);
+flameWrap.style.transform = `scale(${ign > 0 ? back(ign) : 0})`;
+lit = eo(ign) * (.93 + .07 * Math.sin(t * 23) * Math.sin(t * 7.3));
+glow.style.opacity = lit;
+ambient.style.opacity = lit;
+candle.style.setProperty('--lit', lit.toFixed(3));
+
+// Candle glides left for the text
+const cx = -320 * eio(seg(t, 3.0, 4.1));
+flameX = 640 + cx;
+candle.style.transform = `translateX(${cx}px)`;
+ambient.style.setProperty('--fx', flameX + 'px');
+
+// Scene 2: logo reveal (3.6–6.7s)
+set($('#kicker'), win(t, 3.6, 6.7, .6), 10 * (1 - eo(seg(t, 3.6, 4.2))));
+letters.forEach((l, i) => {
+const a = 3.8 + i * .07;
+set(l, win(t, a, 6.7, .6), 34 * (1 - eo(seg(t, a, a + .7))) - 10 * eio(seg(t, 6.2, 6.7)));
+});
+const r = $('#rule');
+r.style.width = (240 * eo(seg(t, 4.6, 5.5))) + 'px';
+r.style.opacity = 1 - eio(seg(t, 6.2, 6.7));
+set($('#tag'), win(t, 4.9, 6.7, .7), 12 * (1 - eo(seg(t, 4.9, 5.6))));
+
+// Scene 3: features (6.9–10.9s)
+set($('#lead'), win(t, 6.9, 10.9, .5), 0);
+feats.forEach((f, i) => {
+const a = 7.0 + i * 1.3, b = a + 1.3;
+const y = 26 * (1 - eo(seg(t, a, a + .5))) - 26 * eio(seg(t, b - .35, b));
+set(f, win(t, a, b, .4, .35), y);
+});
+
+// Scene 4: call to action (11.1–15s)
+set($('#cta'), win(t, 11.1, null, .8), 20 * (1 - eo(seg(t, 11.1, 11.9))));
+set($('#mini'), win(t, 11.8, null, .7), 14 * (1 - eo(seg(t, 11.8, 12.5))));
+set($('#sub'), win(t, 12.4, null, .7), 0, .94 + .06 * eo(seg(t, 12.4, 13.1)));
+
+progress.style.width = (t / D * 100) + '%';
+}
+
+/* ---------- Embers ---------- */
+const cv = $('#embers'), ctx = cv.getContext('2d');
+let parts = [], carry = 0;
+const motes = Array.from({ length: 40 }, () => ({
+x: Math.random() * 1280, y: Math.random() * 720,
+vx: (Math.random() - .5) * 6, vy: -2 - Math.random() * 5,
+r: .6 + Math.random() * 1.4, a: .1 + Math.random() * .25
+}));
+
+function embers(dt) {
+carry += 22 * lit * dt;
+while (carry >= 1) {
+carry--;
+parts.push({
+x: flameX + (Math.random() - .5) * 12, y: 262,
+vx: (Math.random() - .5) * 24, vy: -(45 + Math.random() * 70),
+life: 0, max: 1.4 + Math.random() * 2.2,
+r: .8 + Math.random() * 1.8, ph: Math.random() * 6.28
+});
+}
+ctx.clearRect(0, 0, 1280, 720);
+ctx.globalCompositeOperation = 'lighter';
+
+for (const m of motes) {
+m.x += m.vx * dt; m.y += m.vy * dt;
+if (m.y < -5) { m.y = 725; m.x = Math.random() * 1280; }
+ctx.fillStyle = `rgba(255,200,140,${m.a * lit})`;
+ctx.beginPath(); ctx.arc(m.x, m.y, m.r, 0, 6.283); ctx.fill();
+}
+
+parts = parts.filter(p => p.life < p.max);
+for (const p of parts) {
+p.life += dt;
+p.x += (p.vx + Math.sin(p.life * 3 + p.ph) * 18) * dt;
+p.y += p.vy * dt;
+const a = 1 - p.life / p.max;
+ctx.fillStyle = `rgba(255,140,50,${a * .22})`;
+ctx.beginPath(); ctx.arc(p.x, p.y, p.r * 3.2, 0, 6.283); ctx.fill();
+ctx.fillStyle = `rgba(255,205,120,${a})`;
+ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.283); ctx.fill();
+}
+}
+
+/* ---------- Playback ---------- */
+const LOOP = new URLSearchParams(location.search).has('loop');
+let start = 0, last = 0, ended = false;
+
+function play() {
+parts = []; carry = 0; ended = false;
+start = last = performance.now();
+replay.classList.remove('show');
+}
+function frame(now) {
+const dt = Math.min(.05, (now - last) / 1000); last = now;
+const t = Math.min(D, (now - start) / 1000);
+render(t);
+embers(dt);
+if (t >= D && !ended) {
+ended = true;
+if (LOOP) setTimeout(play, 1200); else replay.classList.add('show');
+}
+requestAnimationFrame(frame);
+}
+
+function fit() {
+const s = Math.min(innerWidth / 1280, innerHeight / 720);
+stage.style.transform = `scale(${s})`;
+}
+addEventListener('resize', fit); fit();
+
+stage.addEventListener('click', play);
+addEventListener('keydown', e => { if (e.code === 'Space' || e.key === 'r') { e.preventDefault(); play(); } });
+
+play();
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

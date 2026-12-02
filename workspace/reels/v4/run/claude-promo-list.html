@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ember &amp; Oak · 15s promo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root { --paper:#EFE5D6; --oak:#3B2A1E; --ember:#C4552B; }
+html, body { margin:0; height:100%; background:#FAF7F2; color:var(--oak); font-family:Inter, system-ui, sans-serif; }
+body { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; padding:16px; box-sizing:border-box; }
+.frame { width:min(100%, calc((100vh - 90px) * 16 / 9)); aspect-ratio:16/9; border:1px solid #DDD2C2; }
+svg { display:block; width:100%; height:100%; }
+.serif { font-family:Fraunces, "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
+.sans { font-family:Inter, system-ui, sans-serif; }
+.controls { display:flex; gap:10px; align-items:center; font-size:14px; }
+.controls button { font:inherit; background:transparent; color:var(--oak); border:1px solid #CBBCA6; border-radius:8px; padding:6px 14px; cursor:pointer; }
+.controls span { min-width:48px; font-variant-numeric:tabular-nums; color:#7A6A5A; }
+</style>
+</head>
+<body>
+
+<div class="frame">
+<svg id="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<clipPath id="jarInside"><rect x="1132" y="446" width="336" height="422" rx="28"/></clipPath>
+<clipPath id="labelClip"><rect x="1170" y="650" width="260" height="120" rx="6"/></clipPath>
+<path id="flameO" d="M0 -92 C15 -62 27 -40 23 -19 C20 -4 11 5 0 5 C-11 5 -20 -4 -23 -19 C-27 -40 -15 -62 0 -92 Z"/>
+<path id="flameI" d="M0 -48 C8 -33 13 -21 11 -9 C9 -1 5 3 0 3 C-5 3 -9 -1 -11 -9 C-13 -21 -8 -33 0 -48 Z"/>
+</defs>
+
+<!-- flat paper background -->
+<rect width="1920" height="1080" fill="#EFE5D6"/>
+
+<g id="cam">
+<!-- table -->
+<rect x="-200" y="880" width="2320" height="400" fill="#E2D3BD"/>
+<line x1="-200" y1="880" x2="2120" y2="880" stroke="#3B2A1E" stroke-width="3"/>
+
+<!-- JAR -->
+<rect x="1120" y="446" width="360" height="434" rx="36" fill="#E7DAC6"/>
+<rect x="1108" y="432" width="384" height="22" rx="8" fill="#E7DAC6" stroke="#3B2A1E" stroke-width="4"/>
+<g clip-path="url(#jarInside)">
+<rect id="wax" x="1120" y="872" width="360" height="0" fill="#FFFBF3"/>
+<line id="waxTop" x1="1120" x2="1480" y1="872" y2="872" stroke="#3B2A1E" stroke-width="3"/>
+</g>
+<line id="wick" x1="1300" y1="866" x2="1300" y2="506" stroke="#2A1E15" stroke-width="5" stroke-linecap="round"/>
+<rect id="stream" x="1354" y="380" width="12" height="0" rx="6" fill="#FFFBF3" stroke="#3B2A1E" stroke-width="3"/>
+<g id="flame" style="display:none">
+<use href="#flameO" fill="#E0763A"/>
+<use href="#flameI" fill="#F4C96A"/>
+</g>
+<rect x="1120" y="446" width="360" height="434" rx="36" fill="none" stroke="#3B2A1E" stroke-width="4"/>
+<rect x="1146" y="480" width="12" height="330" rx="6" fill="#FFFFFF" opacity=".5"/>
+
+<!-- label -->
+<g id="label" opacity="0">
+<rect x="1170" y="650" width="260" height="120" rx="6" fill="#3B2A1E"/>
+<g clip-path="url(#labelClip)" class="serif" font-style="italic" font-size="36" fill="#EFE5D6" text-anchor="middle">
+<text class="scent" x="1300" y="722">Smoked Oak</text>
+<text class="scent" x="1300" y="722">Fig &amp; Cedar</text>
+<text class="scent" x="1300" y="722">Winter Pine</text>
+<text class="scent" x="1300" y="722">Ember &amp; Oak</text>
+</g>
+</g>
+
+<!-- PITCHER (spout tip at local origin) -->
+<g id="pitcher" transform="translate(2050 -80)">
+<path d="M190 60 C252 60 254 172 186 178" fill="none" stroke="#3B2A1E" stroke-width="16" stroke-linecap="round"/>
+<path d="M0 0 L40 4 L176 4 Q190 4 190 18 L184 208 Q182 224 166 224 L44 224 Q28 224 26 208 L22 40 Z"
+fill="#7D8566" stroke="#3B2A1E" stroke-width="4" stroke-linejoin="round"/>
+<rect x="32" y="70" width="150" height="16" fill="#6A7256"/>
+</g>
+
+<!-- MATCH -->
+<g id="match" style="display:none">
+<g id="matchStick">
+<rect x="4" y="-5" width="250" height="10" rx="3" fill="#D9B98A" stroke="#3B2A1E" stroke-width="3"/>
+<ellipse cx="0" cy="0" rx="13" ry="10" fill="#7A2E1A" stroke="#3B2A1E" stroke-width="3"/>
+</g>
+<g id="matchFlame">
+<use href="#flameO" fill="#E0763A"/>
+<use href="#flameI" fill="#F4C96A"/>
+</g>
+</g>
+
+<!-- COPY: left, vertically centred beside the jar -->
+<g fill="#3B2A1E">
+<!-- scene 1 -->
+<text id="s1a" class="sans" x="200" y="455" font-size="26" font-weight="600" letter-spacing="6" fill="#8A6E55" opacity="0">THE WORKSHOP</text>
+<text id="s1b" class="serif" x="200" y="560" font-size="88" opacity="0">Poured by hand,</text>
+<text id="s1c" class="serif" x="200" y="660" font-size="88" opacity="0">in small batches.</text>
+<!-- scene 2 -->
+<text id="s2a" class="sans" x="200" y="455" font-size="26" font-weight="600" letter-spacing="6" fill="#8A6E55" opacity="0">THE BURN</text>
+<text id="s2b" class="serif" x="200" y="560" font-size="88" opacity="0">Lit slowly,</text>
+<text id="s2c" class="serif" x="200" y="660" font-size="88" opacity="0">for long evenings.</text>
+<!-- scene 3 -->
+<text id="s3a" class="sans" x="200" y="455" font-size="26" font-weight="600" letter-spacing="6" fill="#8A6E55" opacity="0">THE SCENTS</text>
+<text id="s3b" class="serif" x="200" y="560" font-size="88" opacity="0">Each one smells</text>
+<text id="s3c" class="serif" x="200" y="660" font-size="88" opacity="0">like somewhere.</text>
+<!-- end card -->
+<text id="s4a" class="serif" x="196" y="535" font-size="124" font-weight="600" opacity="0">Ember <tspan font-weight="400" font-style="italic">&amp;</tspan> Oak</text>
+<text id="s4b" class="serif" x="200" y="605" font-size="40" fill="#6E5A48" opacity="0">Hand-poured candles</text>
+<g id="s4c" opacity="0">
+<rect x="200" y="676" width="440" height="88" rx="14" fill="#8E3A1A"/>
+<rect x="200" y="668" width="440" height="88" rx="14" fill="#C4552B"/>
+<text class="sans" x="420" y="723" font-size="32" font-weight="600" fill="#FBF4EA" text-anchor="middle">Shop the winter range</text>
+</g>
+<text id="s4d" class="sans" x="200" y="830" font-size="28" font-weight="500" fill="#6E5A48" opacity="0">emberandoak.com</text>
+</g>
+</g>
+</svg>
+</div>
+
+<div class="controls">
+<button id="replay">Replay</button>
+<button id="pause">Pause</button>
+<span id="time">0.0s</span>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+const lerp = (a, b, k) => a + (b - a) * k;
+const eOut = k => 1 - Math.pow(1 - k, 3);
+const eIn = k => k * k * k;
+const eIO = k => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+const eSine = k => -(Math.cos(Math.PI * k) - 1) / 2;
+
+const DURATION = 15;
+const TIP = { x: 1360, y: 380 }; // pitcher spout tip while pouring
+const WAX_EMPTY = 872, WAX_FULL = 530;
+
+// [id, in, out] (out = null stays on screen)
+const lines = [
+['s1a', .25, 3.55], ['s1b', .40, 3.60], ['s1c', .55, 3.65],
+['s2a', 4.15, 6.75], ['s2b', 4.30, 6.80], ['s2c', 4.45, 6.85],
+['s3a', 7.35, 10.15], ['s3b', 7.50, 10.20], ['s3c', 7.65, 10.25],
+['s4a', 10.75, null], ['s4b', 11.0, null], ['s4c', 11.35, null], ['s4d', 11.6, null]
+].map(([id, i, o]) => ({ el: $(id), i, o }));
+
+const scents = [...document.querySelectorAll('.scent')];
+const scentSwitches = [8.25, 9.35, 10.55];
+
+// Irregular flicker: layered sines, never a constant rate
+function flicker(ft, ph) {
+const a = Math.sin(ft * 11.3 + ph) * .5 + Math.sin(ft * 6.7 + ph * 2.1) * .3 + Math.sin(ft * 19.1 + ph * .7) * .2;
+const b = Math.sin(ft * 8.9 + ph * 1.7) * .6 + Math.sin(ft * 15.7 + ph) * .4;
+return { sy: 1 + .07 * a, sx: 1 - .04 * a, sk: 5 * b };
+}
+
+function render(t, ft) {
+// slow, eased camera push across the whole piece (continuous, no resets)
+const s = 1 + .045 * eSine(clamp(t / DURATION));
+$('cam').setAttribute('transform', `translate(960 540) scale(${s}) translate(-960 -540)`);
+
+// ---- Scene 1: pour ----
+const lvl = eSine(prog(t, 1.2, 3.35));
+const surf = lerp(WAX_EMPTY, WAX_FULL, lvl);
+$('wax').setAttribute('y', surf);
+$('wax').setAttribute('height', Math.max(0, 880 - surf));
+$('waxTop').setAttribute('y1', surf);
+$('waxTop').setAttribute('y2', surf);
+
+let px, py, rot;
+if (t < 3.4) {
+const k = eOut(prog(t, .15, 1.0)), r = eIO(prog(t, .15, 1.0));
+px = lerp(2050, TIP.x, k); py = lerp(-80, TIP.y, k); rot = lerp(-12, -60, r);
+} else {
+const k = eIn(prog(t, 3.4, 4.2)), r = eIO(prog(t, 3.4, 4.2));
+px = lerp(TIP.x, 2050, k); py = lerp(TIP.y, -60, k); rot = lerp(-60, -15, r);
+}
+$('pitcher').setAttribute('transform', `translate(${px} ${py}) rotate(${rot})`);
+
+// stream falls (ease-in, like gravity), then its tail drops into the jar
+const sb = lerp(TIP.y, surf, eIn(prog(t, 1.0, 1.25)));
+const st = lerp(TIP.y, surf, eIn(prog(t, 3.3, 3.6)));
+const h = sb - st;
+const stream = $('stream');
+stream.style.display = (t >= 1.0 && h > .5) ? '' : 'none';
+stream.setAttribute('y', st);
+stream.setAttribute('height', Math.max(0, h));
+
+// ---- Scene 2: match lights the wick ----
+const match = $('match');
+match.style.display = (t > 4.3 && t < 6.65) ? '' : 'none';
+let mx, my;
+if (t < 5.75) { const k = eOut(prog(t, 4.35, 5.2)); mx = lerp(2000, 1312, k); my = lerp(700, 522, k); }
+else { const k = eIn(prog(t, 5.75, 6.6)); mx = lerp(1312, 2000, k); my = lerp(522, 720, k); }
+$('matchStick').setAttribute('transform', `translate(${mx} ${my}) rotate(22)`);
+const mf = flicker(ft, 2.4);
+$('matchFlame').setAttribute('transform', `translate(${mx} ${my - 8}) skewX(${mf.sk}) scale(${.55 * mf.sx} ${.55 * mf.sy})`);
+
+const g = eOut(prog(t, 5.3, 5.95));
+const flame = $('flame');
+flame.style.display = g > 0 ? '' : 'none';
+const f = flicker(ft, 0);
+flame.setAttribute('transform', `translate(1300 506) skewX(${f.sk * g}) scale(${f.sx * g} ${f.sy * g})`);
+
+// ---- Scene 3: label + scents ----
+const la = eOut(prog(t, 6.95, 7.55));
+$('label').setAttribute('opacity', la.toFixed(3));
+$('label').setAttribute('transform', `translate(0 ${14 * (1 - la)})`);
+const pos = scentSwitches.reduce((acc, sw) => acc + eIO(prog(t, sw, sw + .55)), 0);
+scents.forEach((el, i) => el.setAttribute('transform', `translate(0 ${(i - pos) * 120})`));
+
+// ---- Copy ----
+for (const L of lines) {
+const a = eOut(prog(t, L.i, L.i + .7));
+const b = L.o == null ? 0 : eIn(prog(t, L.o, L.o + .5));
+L.el.setAttribute('opacity', (a * (1 - b)).toFixed(3));
+L.el.setAttribute('transform', `translate(0 ${(24 * (1 - a) - 16 * b).toFixed(2)})`);
+}
+}
+
+// ---- Playback ----
+let playing = false, elapsed = 0, last = null;
+function tick(now) {
+if (last != null && playing) elapsed += Math.min(.1, (now - last) / 1000);
+last = now;
+const t = Math.min(elapsed, DURATION);
+render(t, elapsed);
+$('time').textContent = t.toFixed(1) + 's';
+requestAnimationFrame(tick);
+}
+$('replay').onclick = () => { elapsed = 0; playing = true; $('pause').textContent = 'Pause'; };
+$('pause').onclick = () => { playing = !playing; $('pause').textContent = playing ? 'Pause' : 'Play'; };
+document.addEventListener('keydown', e => { if (e.code === 'Space') { e.preventDefault(); $('pause').click(); } });
+
+// For frame-by-frame capture (e.g. Puppeteer): window.renderAt(seconds)
+window.renderAt = sec => { playing = false; elapsed = sec; render(Math.min(sec, DURATION), sec); };
+
+render(0, 0);
+Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 1500))])
+.then(() => { playing = true; requestAnimationFrame(tick); });
+</script>
+</body>
+</html>

@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember &amp; Oak — Promo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root { --gold:#d9b07a; --cream:#f3e6d3; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { height:100%; background:#000; overflow:hidden; }
+body { font-family:'Jost', sans-serif; cursor:pointer; }
+body.clean { cursor:none; }
+
+#stage {
+position:absolute; left:50%; top:50%; width:1920px; height:1080px;
+transform-origin:center; overflow:hidden;
+background:radial-gradient(ellipse at 50% 62%, #24150d 0%, #110a06 55%, #060403 100%);
+}
+#world { position:absolute; inset:0; transform-origin:50% 55%; }
+#warm {
+position:absolute; left:0; top:0; width:1800px; height:1800px; border-radius:50%;
+background:radial-gradient(circle, rgba(255,160,70,.34) 0%, rgba(255,120,40,.12) 30%, rgba(255,100,30,0) 62%);
+opacity:0; pointer-events:none;
+}
+#floorGlow {
+position:absolute; left:0; top:0; width:900px; height:160px; border-radius:50%;
+background:radial-gradient(ellipse, rgba(255,150,60,.22) 0%, rgba(255,120,40,0) 70%);
+opacity:0;
+}
+
+#fx { position:absolute; inset:0; width:1920px; height:1080px; }
+#candleWrap { position:absolute; left:0; top:0; width:300px; height:420px; transform-origin:150px 210px; }
+
+/* Typography */
+.serif { font-family:'Cormorant Garamond', Georgia, serif; }
+.a { opacity:0; will-change:transform, opacity, filter; }
+.kicker {
+font-weight:300; font-size:22px; letter-spacing:.48em; text-transform:uppercase;
+color:var(--gold); margin-bottom:28px;
+}
+.logo {
+font-family:'Cormorant Garamond', Georgia, serif; font-weight:400; font-size:158px;
+line-height:1; color:var(--cream); letter-spacing:.01em; white-space:nowrap;
+text-shadow:0 0 60px rgba(255,170,80,.18);
+}
+.ch { display:inline-block; }
+.amp { color:var(--gold); font-style:italic; padding:0 .04em; }
+.rule { width:130px; height:1px; background:var(--gold); margin:38px 0 34px; transform-origin:left center; }
+.sub { font-weight:300; font-size:25px; letter-spacing:.06em; color:rgba(243,230,211,.72); line-height:1.6; }
+
+#s1 { position:absolute; left:0; right:0; top:900px; text-align:center; }
+#s1 .line { font-family:'Cormorant Garamond', Georgia, serif; font-style:italic; font-size:58px; color:var(--cream); }
+
+#s2, #s3 { position:absolute; left:1010px; width:840px; }
+#s2 { top:340px; }
+#s3 { top:270px; }
+.scent { font-family:'Cormorant Garamond', Georgia, serif; font-size:128px; line-height:1.02; color:var(--cream); }
+.scent.it { font-style:italic; color:var(--gold); }
+#s3 .sub { margin-top:36px; }
+
+#s4 { position:absolute; left:0; right:0; top:150px; text-align:center; }
+#s4 .logo { font-size:140px; }
+#s4 .rule { margin:34px auto 34px; transform-origin:center; }
+.pill {
+display:inline-block; padding:20px 46px; border:1px solid rgba(217,176,122,.75);
+border-radius:999px; font-size:20px; letter-spacing:.38em; text-transform:uppercase;
+color:var(--cream); background:rgba(217,176,122,.08);
+}
+#s4 .small { margin-top:22px; font-weight:300; font-size:19px; letter-spacing:.3em; text-transform:uppercase; color:rgba(243,230,211,.6); }
+
+/* Finishing layers */
+#vignette { position:absolute; inset:0; pointer-events:none;
+background:radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 45%, rgba(0,0,0,.78) 100%); }
+#grain { position:absolute; inset:-50%; pointer-events:none; opacity:.07; mix-blend-mode:screen;
+background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+#black { position:absolute; inset:0; background:#000; pointer-events:none; }
+
+/* Player UI (outside the video frame) */
+#ui { position:fixed; left:0; right:0; bottom:0; padding:14px 22px; display:flex; align-items:center; gap:16px;
+background:linear-gradient(transparent, rgba(0,0,0,.6)); transition:opacity .5s; z-index:10; }
+#ui.hide { opacity:0; }
+#bar { flex:1; height:3px; background:rgba(255,255,255,.18); border-radius:2px; overflow:hidden; }
+#bar i { display:block; height:100%; width:0; background:var(--gold); }
+#hint { color:rgba(255,255,255,.6); font-size:12px; letter-spacing:.12em; text-transform:uppercase; white-space:nowrap; }
+body.clean #ui { display:none; }
+</style>
+</head>
+<body>
+
+<div id="stage">
+<div id="world">
+<div id="warm"></div>
+<div id="floorGlow"></div>
+<canvas id="fx" width="1920" height="1080"></canvas>
+
+<div id="candleWrap">
+<svg viewBox="0 0 300 420" width="300" height="420" overflow="visible">
+<defs>
+<radialGradient id="halo" cx="50%" cy="50%" r="50%">
+<stop offset="0" stop-color="#ffd08c" stop-opacity=".6"/>
+<stop offset=".35" stop-color="#ff9a3c" stop-opacity=".2"/>
+<stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="glass" x1="0" x2="1">
+<stop offset="0" stop-color="#fff" stop-opacity=".24"/>
+<stop offset=".1" stop-color="#fff" stop-opacity=".05"/>
+<stop offset=".5" stop-color="#fff" stop-opacity=".02"/>
+<stop offset=".88" stop-color="#fff" stop-opacity=".09"/>
+<stop offset="1" stop-color="#fff" stop-opacity=".26"/>
+</linearGradient>
+<linearGradient id="wax" x1="0" x2="1">
+<stop offset="0" stop-color="#6e4325"/>
+<stop offset=".35" stop-color="#cf9a64"/>
+<stop offset=".6" stop-color="#e6bb88"/>
+<stop offset="1" stop-color="#633b20"/>
+</linearGradient>
+<radialGradient id="waxTop" cx="50%" cy="40%" r="60%">
+<stop offset="0" stop-color="#ffe0ac"/>
+<stop offset="1" stop-color="#b97f4a"/>
+</radialGradient>
+<linearGradient id="flameG" x1="0" y1="1" x2="0" y2="0">
+<stop offset="0" stop-color="#ff7f22"/>
+<stop offset=".45" stop-color="#ffc25a"/>
+<stop offset="1" stop-color="#fff3cf"/>
+</linearGradient>
+<linearGradient id="coreG" x1="0" y1="1" x2="0" y2="0">
+<stop offset="0" stop-color="#7fb0ff" stop-opacity=".9"/>
+<stop offset=".35" stop-color="#fff6e0"/>
+<stop offset="1" stop-color="#ffffff"/>
+</linearGradient>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+<filter id="bloom" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="9"/></filter>
+<filter id="shadow" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+
+<circle id="halo" cx="151" cy="138" r="150" fill="url(#halo)" opacity="0"/>
+<ellipse cx="150" cy="416" rx="130" ry="9" fill="#000" opacity=".6" filter="url(#shadow)"/>
+
+<!-- wax -->
+<path d="M52,205 L52,388 Q52,402 66,402 L234,402 Q248,402 248,388 L248,205 Z" fill="url(#wax)"/>
+<ellipse cx="150" cy="205" rx="98" ry="14" fill="url(#waxTop)"/>
+<ellipse id="pool" cx="150" cy="205" rx="42" ry="5.5" fill="#fff0cf" opacity="0"/>
+
+<!-- label -->
+<rect x="70" y="270" width="160" height="80" rx="3" fill="#18100a"/>
+<rect x="76" y="276" width="148" height="68" rx="2" fill="none" stroke="#d9b07a" stroke-width="1" opacity=".7"/>
+<text x="150" y="306" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="21" fill="#f3e6d3" letter-spacing="3">EMBER &amp; OAK</text>
+<line x1="128" y1="316" x2="172" y2="316" stroke="#d9b07a" stroke-width=".8" opacity=".7"/>
+<text x="150" y="332" text-anchor="middle" font-family="Jost, sans-serif" font-size="8" fill="#d9b07a" letter-spacing="3">HAND-POURED</text>
+
+<!-- glass -->
+<path d="M40,168 L40,392 Q40,414 62,414 L238,414 Q260,414 260,392 L260,168" fill="url(#glass)" stroke="#fff" stroke-opacity=".18" stroke-width="2"/>
+<ellipse cx="150" cy="168" rx="110" ry="12" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="2"/>
+<rect x="50" y="186" width="8" height="196" rx="4" fill="#fff" opacity=".12"/>
+<rect x="236" y="196" width="4" height="170" rx="2" fill="#fff" opacity=".08"/>
+
+<!-- wick -->
+<path d="M150,206 Q149,192 151,180" stroke="#1b120c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle id="wickTip" cx="151" cy="179" r="2.2" fill="#ff6a1a" opacity="0"/>
+
+<!-- flame -->
+<g id="flame" opacity="0">
+<path d="M151,92 C166,122 175,146 170,164 C166,180 136,180 132,164 C127,146 138,122 151,92 Z" fill="#ff9a3c" filter="url(#bloom)" opacity=".9"/>
+<path d="M151,92 C166,122 175,146 170,164 C166,180 136,180 132,164 C127,146 138,122 151,92 Z" fill="url(#flameG)" filter="url(#soft)"/>
+<path d="M151,128 C158,145 162,156 159,167 C157,175 145,175 143,167 C140,156 144,145 151,128 Z" fill="url(#coreG)" opacity=".95" filter="url(#soft)"/>
+</g>
+</svg>
+</div>
+</div>
+
+<!-- ===== COPY: edit text below. data-in / data-out are seconds. ===== -->
+
+<!-- Scene 1 -->
+<div id="s1">
+<div class="line a" data-in="1.2" data-out="3.3">Some moments deserve a little light.</div>
+</div>
+
+<!-- Scene 2 -->
+<div id="s2">
+<div class="kicker a" data-in="4.1" data-out="7.5">Hand-poured candles</div>
+<div class="logo split" data-in="4.35" data-step="0.055" data-out="7.5">Ember & Oak</div>
+<div class="rule a" data-fx="rule" data-in="5.1" data-out="7.5" data-dur="1.2"></div>
+<div class="sub a" data-in="5.5" data-out="7.5">Small batches. Slow burns.<br>Made to linger.</div>
+</div>
+
+<!-- Scene 3 -->
+<div id="s3">
+<div class="kicker a" data-in="7.9" data-out="11.3">The winter collection</div>
+<div class="scent a" data-in="8.2" data-out="11.3">Cedar.</div>
+<div class="scent a" data-in="8.7" data-out="11.3">Amber.</div>
+<div class="scent it a" data-in="9.2" data-out="11.3">Woodsmoke.</div>
+<div class="sub a" data-in="9.8" data-out="11.3">Scents that feel like coming home.</div>
+</div>
+
+<!-- Scene 4 -->
+<div id="s4">
+<div class="kicker a" data-in="12.4">Light up the season</div>
+<div class="logo split" data-in="12.65" data-step="0.05">Ember & Oak</div>
+<div class="rule a" data-fx="rule" data-in="13.3" data-dur="1.1"></div>
+<div class="a" data-in="13.6"><span class="pill">Shop the collection</span></div>
+<div class="small a" data-in="13.95">In store &amp; online</div>
+</div>
+
+<div id="vignette"></div>
+<div id="grain"></div>
+<div id="black"></div>
+</div>
+
+<div id="ui"><div id="bar"><i></i></div><span id="hint">Click to pause · R to restart</span></div>
+
+<script>
+(() => {
+const DUR = 15;
+const $ = id => document.getElementById(id);
+const stage = $('stage'), world = $('world'), cv = $('fx'), ctx = cv.getContext('2d');
+const candle = $('candleWrap'), flame = $('flame'), halo = $('halo'), pool = $('pool'), wickTip = $('wickTip');
+const warm = $('warm'), floorGlow = $('floorGlow'), black = $('black'), grain = $('grain');
+const barFill = document.querySelector('#bar i'), ui = $('ui');
+
+if (new URLSearchParams(location.search).has('clean')) document.body.classList.add('clean');
+
+// Fit 1920x1080 frame to window
+function fit() {
+const s = Math.min(innerWidth / 1920, innerHeight / 1080);
+stage.style.transform = `translate(-50%,-50%) scale(${s})`;
+}
+addEventListener('resize', fit); fit();
+
+// Easing
+const cl = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - x, 3);
+const ei = x => x * x * x;
+const eio = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const back = x => { const c1 = 1.9, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+
+// Split logos into letters
+document.querySelectorAll('.split').forEach(el => {
+const base = +el.dataset.in, step = +(el.dataset.step || .05), out = el.dataset.out || 99;
+const txt = el.textContent; el.textContent = '';
+[...txt].forEach((ch, i) => {
+const s = document.createElement('span');
+s.className = 'ch a' + (ch === '&' ? ' amp' : '');
+if (ch === ' ') s.innerHTML = '&nbsp;'; else s.textContent = ch;
+s.dataset.in = (base + i * step).toFixed(3);
+s.dataset.out = out; s.dataset.dur = '1.0';
+el.appendChild(s);
+});
+});
+const els = [...document.querySelectorAll('.a')];
+
+function animEl(el, t) {
+const a = +el.dataset.in, b = +(el.dataset.out || 99), d = +(el.dataset.dur || 1.1);
+const pi = eo(cl((t - a) / d)), po = ei(cl((t - (b - .6)) / .6));
+if (el.dataset.fx === 'rule') {
+el.style.opacity = (1 - po).toFixed(3);
+el.style.transform = `scaleX(${pi.toFixed(4)})`;
+return;
+}
+const v = pi * (1 - po);
+el.style.opacity = v.toFixed(3);
+el.style.visibility = v < .001 ? 'hidden' : 'visible';
+el.style.transform = `translateY(${((1 - pi) * 34 - po * 14).toFixed(2)}px)`;
+const bl = (1 - v) * 10;
+el.style.filter = bl > .05 ? `blur(${bl.toFixed(2)}px)` : 'none';
+}
+
+// Candle "camera" path: [time, x, y, scale]
+const K = [[0,960,585,1.3],[3.3,960,585,1.3],[4.5,590,600,1.15],[11.3,590,600,1.15],[12.5,960,770,.78],[99,960,770,.78]];
+function camAt(t) {
+for (let i = 0; i < K.length - 1; i++) {
+const [a, ...p] = K[i], [b, ...q] = K[i + 1];
+if (t <= b) { const u = eio(cl((t - a) / (b - a))); return p.map((v, j) => v + (q[j] - v) * u); }
+}
+return K[K.length - 1].slice(1);
+}
+
+// Particles
+const R = Math.random;
+let embers = [], acc = 0, sparked = false;
+const bokeh = Array.from({ length: 20 }, () => ({
+x: R() * 1920, y: R() * 1080, r: 30 + R() * 120,
+vx: (R() - .5) * 10, vy: -4 - R() * 12, a: .03 + R() * .07, g: 120 + (R() * 80 | 0)
+}));
+function spawnEmber(x, y, s) {
+embers.push({ x: x + (R() - .5) * 10 * s, y: y + R() * 6, vx: (R() - .5) * 30, vy: -(60 + R() * 120),
+age: 0, max: 1.8 + R() * 2.4, s: .8 + R() * 1.8, seed: R() * 6, g: 0 });
+}
+function spawnSpark(x, y) {
+for (let i = 0; i < 46; i++) {
+const ang = R() * Math.PI * 2, sp = 90 + R() * 260;
+embers.push({ x, y, vx: Math.cos(ang) * sp, vy: Math.sin(ang) * sp - 80,
+age: 0, max: .5 + R() * .8, s: .6 + R() * 1.4, seed: R() * 6, g: 260 });
+}
+}
+function reset() { embers = []; acc = 0; sparked = false; }
+
+const IG = 0.55; // ignition time
+
+function render(t, dt) {
+// Fades
+black.style.opacity = (Math.max(1 - eo(cl(t / .7)), ei(cl((t - 14.3) / .7)))).toFixed(3);
+world.style.transform = `scale(${(1 + t * .0035).toFixed(4)})`;
+
+// Flame intensity + flicker
+const F = eo(cl((t - IG) / 1.1));
+const pop = back(cl((t - IG) / .7));
+const fl = 1 + .05 * Math.sin(t * 11.3) + .035 * Math.sin(t * 17.9 + 1) + .025 * Math.sin(t * 5.1 + 2) + (R() - .5) * .02;
+const sk = 2.2 * Math.sin(t * 3.1) + 1.3 * Math.sin(t * 7.7 + .5);
+const sx = (.85 + .15 * pop) * (2 - fl) * pop, sy = pop * fl;
+flame.setAttribute('opacity', cl((t - IG) / .12).toFixed(3));
+flame.setAttribute('transform', `translate(151 178) skewX(${sk.toFixed(2)}) scale(${Math.max(.001, sx).toFixed(3)} ${Math.max(.001, sy).toFixed(3)}) translate(-151 -178)`);
+halo.setAttribute('opacity', (F * (.75 + .25 * fl)).toFixed(3));
+pool.setAttribute('opacity', (F * .5 * fl).toFixed(3));
+wickTip.setAttribute('opacity', F.toFixed(3));
+
+// Candle position
+let [cx, cy, s] = camAt(t);
+cy += Math.sin(t * .8) * 4;
+candle.style.transform = `translate(${(cx - 150).toFixed(2)}px,${(cy - 210).toFixed(2)}px) scale(${s.toFixed(4)})`;
+const fx = cx + 1 * s, fy = cy + (150 - 210) * s; // flame centre
+const tipY = cy + (95 - 210) * s; // flame tip
+warm.style.transform = `translate(${fx - 900}px,${fy - 900}px)`;
+warm.style.opacity = (F * (.82 + .18 * fl)).toFixed(3);
+floorGlow.style.transform = `translate(${cx - 450}px,${cy + 204 * s - 80}px) scale(${s})`;
+floorGlow.style.opacity = (F * .9).toFixed(3);
+
+// Particles
+if (!sparked && t >= IG) { spawnSpark(fx, cy + (178 - 210) * s); sparked = true; }
+acc += dt * 16 * F;
+while (acc > 1) { acc--; spawnEmber(fx, tipY, s); }
+
+ctx.clearRect(0, 0, 1920, 1080);
+ctx.globalCompositeOperation = 'lighter';
+for (const b of bokeh) {
+b.x += b.vx * dt; b.y += b.vy * dt;
+if (b.y < -b.r) { b.y = 1080 + b.r; b.x = R() * 1920; }
+const a = b.a * F;
+if (a < .002) continue;
+const g = ctx.createRadialGradient(b.x, b.y, 0, b.x, b.y, b.r);
+g.addColorStop(0, `rgba(255,${b.g},80,${a})`);
+g.addColorStop(.7, `rgba(255,${b.g},80,${a * .55})`);
+g.addColorStop(1, 'rgba(255,140,50,0)');
+ctx.fillStyle = g; ctx.beginPath(); ctx.arc(b.x, b.y, b.r, 0, 7); ctx.fill();
+}
+for (let i = embers.length - 1; i >= 0; i--) {
+const e = embers[i];
+e.age += dt;
+if (e.age > e.max) { embers.splice(i, 1); continue; }
+e.vy += e.g * dt;
+e.x += (e.vx + Math.sin(e.age * 2.4 + e.seed) * 26) * dt;
+e.y += e.vy * dt;
+const k = e.age / e.max;
+const a = Math.sin(Math.PI * k) * (.7 + .3 * Math.sin(e.age * 22 + e.seed));
+ctx.fillStyle = `rgba(255,${(130 + 70 * (1 - k)) | 0},50,${(a * .22).toFixed(3)})`;
+ctx.beginPath(); ctx.arc(e.x, e.y, e.s * 4.5, 0, 7); ctx.fill();
+ctx.fillStyle = `rgba(255,${(200 + 40 * (1 - k)) | 0},150,${a.toFixed(3)})`;
+ctx.beginPath(); ctx.arc(e.x, e.y, e.s, 0, 7); ctx.fill();
+}
+ctx.globalCompositeOperation = 'source-over';
+
+// Text
+for (const el of els) animEl(el, t);
+
+// Grain + progress
+grain.style.transform = `translate(${(-R() * 110) | 0}px,${(-R() * 110) | 0}px)`;
+barFill.style.width = (t / DUR * 100).toFixed(2) + '%';
+}
+
+// Playback
+let start = performance.now(), last = start, paused = false, pauseT = 0, prevT = 0;
+function frame(now) {
+const dt = Math.min(.05, (now - last) / 1000); last = now;
+const t = paused ? pauseT : ((now - start) / 1000) % DUR;
+if (t < prevT - 1) reset();
+prevT = t;
+render(t, paused ? 0 : dt);
+requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+function togglePause() {
+const now = performance.now();
+if (paused) { start = now - pauseT * 1000; paused = false; }
+else { pauseT = ((now - start) / 1000) % DUR; paused = true; }
+}
+function restart() { start = performance.now(); paused = false; prevT = 0; reset(); }
+addEventListener('click', togglePause);
+addEventListener('keydown', e => {
+if (e.code === 'Space') { e.preventDefault(); togglePause(); }
+if (e.key === 'r' || e.key === 'R') restart();
+});
+
+// Auto-hide controls
+let idle;
+function wake() { ui.classList.remove('hide'); clearTimeout(idle); idle = setTimeout(() => ui.classList.add('hide'), 2500); }
+addEventListener('mousemove', wake); wake();
+})();
+</script>
+</body>
+</html>
