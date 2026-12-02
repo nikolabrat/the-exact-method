@@ -1,0 +1,15 @@
+1
+00:00:01,500 --> 00:00:03,300
+1/4 the model on its own
+
+2
+00:00:03,500 --> 00:00:07,100
+2/4 add retrieval
+
+3
+00:00:09,000 --> 00:00:11,700
+4/4 add coordination
+
+4
+00:00:12,000 --> 00:00:13,600
+model + retrieval + tools + coordination

@@ -163,6 +163,10 @@ in git: to re-render an old Reel, copy its folder to `public/<id>v/` and run gen
    every ~3 s, first value by s 5-10; the end answers it, CTA after. Show the user results before building.
    **Viral-format match**: the script must match one of the formats in the project doc `claude/viral-formats.md`
    (F1-F5, from the ig-viral research). Name the format and its reference reel; if none fits, rewrite first.
+   **Direct copy (from 2 Dec, the strategy):** every new Reel is a direct copy of a proven winner from
+   `workspace/research/copy-playbook-r4.md` (same topic, hook sentence, beat order, timing, length, CTA shape; we change only
+   characters/style, facts from our own real run, keyword). Build from its reference video in `video/mining-r4/` and its
+   beat sheet in `copy-sheets-r4.md`. A direct copy keeps the reference's length (overrides the 45-90 s rule below).
    **Copy check (from 1 Dec, section I of reel-audit.md):** copy the reference outlier's first 3 s beat for beat, the change must happen on screen in the first second, and our own run must reproduce its problem today.
    **Full audit (from 23 Nov):** fill every line of `scripts/reel-audit.md` (PASS/FAIL + evidence) and show it
    with the script; any ⛔ FAIL = rewrite before building. **Length 45-90 s** (Kallaway; the 15-25 s test ended

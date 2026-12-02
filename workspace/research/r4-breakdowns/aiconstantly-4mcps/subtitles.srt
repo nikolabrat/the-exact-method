@@ -1,0 +1,405 @@
+1
+00:00:00,500 --> 00:00:03,400
+>/mcp
+
+2
+00:00:01,500 --> 00:00:03,400
+>/mcp
+>/mcp
+
+3
+00:00:01,500 --> 00:00:03,400
+Manage MCP servers
+
+4
+00:00:03,500 --> 00:00:07,600
+YOUR AI, NO MCPs
+
+5
+00:00:07,500 --> 00:00:07,600
+100%
+
+6
+00:00:07,700 --> 00:00:08,900
+Fork 394
+
+7
+00:00:08,000 --> 00:00:09,100
+modelcontextprotocol Public
+
+8
+00:00:08,000 --> 00:00:09,700
+About
+
+9
+00:00:08,000 --> 00:00:09,700
+The official MCP server implementation for the Perplexity API Platform
+
+10
+00:00:08,000 --> 00:00:09,700
+ docs.perplexity.ai/guides/mcp-server
+
+11
+00:00:08,000 --> 00:00:09,100
+Readme
+ MIT license
+ Security policy
+
+12
+00:00:08,000 --> 00:00:08,600
+Readme
+ MIT license
+ Security policy
+ActivityE Custom properties
+2.6k stars 24 watching394 forks
+
+13
+00:00:08,000 --> 00:00:08,700
+Report repository
+
+14
+00:00:09,000 --> 00:00:09,100
+Public
+
+15
+00:00:09,000 --> 00:00:09,100
+Security policy
+
+16
+00:00:09,800 --> 00:00:11,900
+PERPLEXITY
+
+17
+00:00:11,900 --> 00:00:13,700
+PERPLEXITY
+
+18
+00:00:12,500 --> 00:00:13,700
+Ask anything...
+
+19
+00:00:13,500 --> 00:00:15,600
+What do you want to know?
+
+20
+00:00:14,000 --> 00:00:15,600
+Research the job market and tell me the
+biggest opportunities in the next 10-2
+
+21
+00:00:14,000 --> 00:00:14,800
+biggest
+
+22
+00:00:18,000 --> 00:00:19,600
+ LIVE
+
+23
+00:00:19,800 --> 00:00:22,600
+FEB14,2025
+
+24
+00:00:20,000 --> 00:00:22,600
+Introducing Perplexity
+Deep Research
+
+25
+00:00:21,000 --> 00:00:21,100
+Deep Research
+
+26
+00:00:22,000 --> 00:00:22,100
+completing in 2-4 minutes what would take a human expert
+
+27
+00:00:22,500 --> 00:00:22,600
+Deep Research
+
+28
+00:00:23,000 --> 00:00:24,300
+ Fork 938
+
+29
+00:00:23,000 --> 00:00:24,700
+About
+
+30
+00:00:23,000 --> 00:00:24,700
+Official Firecrawl MCP server, the context API for Al agents: search,
+scrape,and interact with the web,plus parse,crawl, map,Agent and
+
+31
+00:00:23,000 --> 00:00:23,700
+Monitor, from any MCP client.
+
+32
+00:00:23,000 --> 00:00:24,700
+batch-processing
+firecrawl
+mcp
+
+33
+00:00:23,000 --> 00:00:23,200
+ Readme
+
+34
+00:00:23,000 --> 00:00:24,200
+Readme
+MIT license
+
+35
+00:00:23,000 --> 00:00:24,100
+Report repository
+
+36
+00:00:23,000 --> 00:00:24,600
+content-extraction
+gemini-cli-extension
+mcp-server
+
+37
+00:00:24,000 --> 00:00:24,700
+Monitor, from any MCP client.
+firecrawl.dev
+
+38
+00:00:28,400 --> 00:00:29,600
+ANY WEBSITE
+
+39
+00:00:31,000 --> 00:00:31,900
+BRANDKIT
+
+40
+00:00:31,900 --> 00:00:33,200
+"success": true,
+"data":{
+
+41
+00:00:31,900 --> 00:00:33,200
+branding:
+colorScheme":"dark",
+
+42
+00:00:31,900 --> 00:00:33,200
+"logo": "https://firecrawl.dev/logo.svg"
+
+43
+00:00:31,900 --> 00:00:32,100
+"secondary":"#004E89",
+accent#F77F00
+"background""#1A1A1A,
+
+44
+00:00:33,000 --> 00:00:34,100
+YOU
+
+45
+00:00:33,500 --> 00:00:34,200
+RIVAL
+
+46
+00:00:34,500 --> 00:00:36,600
+Public
+
+47
+00:00:34,500 --> 00:00:36,600
+Notifications
+
+48
+00:00:34,500 --> 00:00:36,800
+mcp
+
+49
+00:00:34,500 --> 00:00:36,100
+3.4k forks
+
+50
+00:00:34,500 --> 00:00:36,600
+About
+Playwright MCP server
+
+51
+00:00:34,500 --> 00:00:36,800
+www.npmjs.com/package/@playwright/mcp
+playwright
+
+52
+00:00:35,600 --> 00:00:36,800
+ Security policy
+Activity Custom properties
+39.8k stars
+
+53
+00:00:36,400 --> 00:00:36,800
+149 watching3.4k forks
+
+54
+00:00:36,800 --> 00:00:38,300
+Use the Claude Code CLI to add the Playwright MCP server:
+
+55
+00:00:36,800 --> 00:00:38,200
+claude mcp add playwright npx @playwright/mcp@latest
+
+56
+00:00:40,400 --> 00:00:43,100
+Submit
+
+57
+00:00:42,400 --> 00:00:43,700
+L
+
+58
+00:00:43,500 --> 00:00:45,600
+Browser Extension
+
+59
+00:00:43,500 --> 00:00:45,100
+The Playwright MCP Chrome Extension allows you to connect to
+existing browser tabs and leverage your logged-in sessions and
+browser state. See microsoft/playwright > packages/extension for
+
+60
+00:00:45,000 --> 00:00:45,100
+The Playwright MCP Chrome Extension allows you to connect to
+
+61
+00:00:47,900 --> 00:00:48,600
+context7
+Notifications
+
+62
+00:00:47,900 --> 00:00:48,800
+Public
+
+63
+00:00:47,900 --> 00:00:50,300
+About
+
+64
+00:00:47,900 --> 00:00:50,300
+Context7 Platform -- Up-to-date docs for Al agents
+
+65
+00:00:47,900 --> 00:00:49,600
+context7.com
+
+66
+00:00:47,900 --> 00:00:50,300
+vibe-coding
+
+67
+00:00:48,000 --> 00:00:50,100
+Fork 3.3k
+
+68
+00:00:48,000 --> 00:00:49,100
+Activity Custom properties
+163 watching
+
+69
+00:00:48,500 --> 00:00:48,600
+64.9k stars
+
+70
+00:00:49,000 --> 00:00:50,100
+context7
+Notifications
+
+71
+00:00:49,000 --> 00:00:49,100
+context7.com
+Ilm
+
+72
+00:00:49,500 --> 00:00:50,100
+IIm
+
+73
+00:00:49,500 --> 00:00:49,700
+mcp
+
+74
+00:00:51,500 --> 00:00:52,100
+UP TO DATE
+
+75
+00:00:52,500 --> 00:00:55,400
+/vercel/next.js
+
+76
+00:00:52,500 --> 00:00:55,400
+code.claude.co...
+
+77
+00:00:52,500 --> 00:00:55,400
+ /microsoft/play...
+
+78
+00:00:53,000 --> 00:00:55,100
+ Playwright
+
+79
+00:00:56,200 --> 00:00:56,600
+NEW
+
+80
+00:00:57,500 --> 00:00:59,100
+https://code.claude.com/docs
+
+81
+00:00:57,500 --> 00:00:59,400
+ 0.01%
+
+82
+00:00:57,500 --> 00:00:58,100
+Claude Code is Anthropic's agentic coding tool that operates
+
+83
+00:00:57,500 --> 00:00:59,100
+in your terminal, helping developers...
+
+84
+00:00:57,500 --> 00:00:59,100
+Tokens: 2,660,623
+Update: 6 days ago
+
+85
+00:00:57,500 --> 00:00:59,400
+Trust Score: 9.9
+
+86
+00:00:58,500 --> 00:00:59,100
+Claude Code is Anthropic's agentic coding tool that operates
+
+87
+00:01:01,300 --> 00:01:03,000
+Playwright
+
+88
+00:01:01,300 --> 00:01:03,000
+https://github.com/microsoft/playwright
+Playwright is a framework for Web Testing and Automation,
+
+89
+00:01:01,300 --> 00:01:03,000
+enabling cross-browser testing of...
+
+90
+00:01:01,300 --> 00:01:02,600
+Tokens:973,338
+License:Apache-2.0
+
+91
+00:01:01,300 --> 00:01:03,000
+Trust Score:10
+
+92
+00:01:02,500 --> 00:01:02,600
+License: Apache-2.0
+
+93
+00:01:05,000 --> 00:01:07,100
+> set up these four Mcps for me: Perplexity,
+Firecrawl, Playwright and Context7

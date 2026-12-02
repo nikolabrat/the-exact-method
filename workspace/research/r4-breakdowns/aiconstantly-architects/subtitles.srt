@@ -1,0 +1,263 @@
+1
+00:00:00,000 --> 00:00:02,600
+REPLAYREAL BUILD ORDER
+
+2
+00:00:02,900 --> 00:00:03,500
+OUR WISH LIST
+
+3
+00:00:02,900 --> 00:00:03,500
+: 16  34 m block, street to the south
+
+4
+00:00:02,900 --> 00:00:03,500
+: 3 bedrooms, 2 small studies
+
+5
+00:00:04,800 --> 00:00:06,000
+REAL BLENDER WINDOWSPED UP
+
+6
+00:00:09,900 --> 00:00:17,200
+Connect Claude to Blender
+
+7
+00:00:10,300 --> 00:00:11,200
+Task House design in Blender 
+
+8
+00:00:10,300 --> 00:00:12,700
+Loaded tools, used blender>
+
+9
+00:00:10,500 --> 00:00:11,300
+Connect Claude
+
+10
+00:00:11,500 --> 00:00:13,100
+to Blender.
+
+11
+00:00:11,500 --> 00:00:12,500
+anutenme ue Dienucrversic
+
+12
+00:00:12,500 --> 00:00:17,200
+REAL BLENDER WINDOW
+
+13
+00:00:13,500 --> 00:00:14,100
+makes the free
+
+14
+00:00:14,400 --> 00:00:14,900
+makes the free connector.
+
+15
+00:00:15,000 --> 00:00:17,100
+and switch it on.
+
+16
+00:00:16,900 --> 00:00:17,200
+2
+
+17
+00:00:17,500 --> 00:00:27,100
+Ask for a plan
+
+18
+00:00:17,800 --> 00:00:19,300
+a house.
+
+19
+00:00:18,400 --> 00:00:19,400
+Don't ask for a house.
+
+20
+00:00:19,500 --> 00:00:20,300
+Ask for a plan.
+
+21
+00:00:20,300 --> 00:00:21,400
+Your wish list,
+
+22
+00:00:20,500 --> 00:00:22,600
+THE PROMPT
+
+23
+00:00:20,500 --> 00:00:22,600
+The brief: [our wish list]
+
+24
+00:00:21,500 --> 00:00:22,700
+in exact metres,
+
+25
+00:00:22,700 --> 00:00:23,400
+plus one
+
+26
+00:00:23,500 --> 00:00:25,500
+house for this family, then build it for real in the Blend.
+
+27
+00:00:24,000 --> 00:00:27,000
+write yourself a checklist first.
+
+28
+00:00:25,500 --> 00:00:26,600
+CHECKLIST.MDWRITTEN BY CLAUDE
+
+29
+00:00:27,000 --> 00:00:27,100
+3
+
+30
+00:00:27,500 --> 00:00:39,200
+Let it build
+
+31
+00:00:27,500 --> 00:00:28,900
+REAL BLENDER WINDOWSPED UP
+
+32
+00:00:28,000 --> 00:00:29,200
+Let it build.
+
+33
+00:00:29,000 --> 00:00:29,600
+PARKING
+
+34
+00:00:29,300 --> 00:00:29,900
+Floors.
+
+35
+00:00:29,900 --> 00:00:30,500
+Walls.
+
+36
+00:00:30,500 --> 00:00:30,600
+Glass.
+
+37
+00:00:31,000 --> 00:00:32,100
+A roof with deep
+
+38
+00:00:32,100 --> 00:00:32,600
+A roof with deep eaves.
+
+39
+00:00:34,400 --> 00:00:35,100
+and 175 pieces
+
+40
+00:00:35,500 --> 00:00:36,400
+and 175 pieces of furniture.
+
+41
+00:00:36,500 --> 00:00:37,600
+It checked its own renders,
+
+42
+00:00:36,500 --> 00:00:38,500
+CLAUDE'S OWN SELF-CHECK RENDERS
+
+43
+00:00:37,800 --> 00:00:38,700
+and fixed what was wrong.
+
+44
+00:00:38,500 --> 00:00:39,200
+FIXEDFINAL RENDER
+
+45
+00:00:40,500 --> 00:00:43,300
+is the part that
+
+46
+00:00:43,500 --> 00:00:52,600
+Change anything
+
+47
+00:00:44,000 --> 00:00:52,600
+BLENDER RENDERONE PROMPT EACH
+
+48
+00:00:44,500 --> 00:00:44,900
+Change anything,
+
+49
+00:00:45,000 --> 00:00:46,400
+in one sentence.
+
+50
+00:00:46,400 --> 00:00:47,600
+Take it from afternoon to night, with
+
+51
+00:00:47,900 --> 00:00:48,400
+Take it from afternoon to night, with the lights coming
+
+52
+00:00:48,500 --> 00:00:50,100
+Lift the roof off so I can see
+
+53
+00:00:50,800 --> 00:00:53,100
+Add a lap pool to the garden.
+
+54
+00:00:53,000 --> 00:00:57,900
+REAL RENDERCYCLES
+
+55
+00:00:54,500 --> 00:00:55,600
+of the real
+
+56
+00:00:55,800 --> 00:00:57,900
+not an Al video.
+
+57
+00:00:58,000 --> 00:00:58,600
+And Blender's own
+
+58
+00:00:58,000 --> 00:01:06,500
+BLENDER'S OWN CAMERAEEVEE
+
+59
+00:00:59,000 --> 00:00:59,700
+walks you from
+
+60
+00:00:59,700 --> 00:01:00,200
+walks you from the front
+
+61
+00:01:00,500 --> 00:01:01,100
+to the garden.
+
+62
+00:01:03,000 --> 00:01:03,600
+It's a concept, not
+
+63
+00:01:03,800 --> 00:01:04,500
+It's a concept, not building plans
+
+64
+00:01:04,500 --> 00:01:06,400
+so take it to yours.
+
+65
+00:01:07,000 --> 00:01:08,100
+ and I'll send you
+
+66
+00:01:07,500 --> 00:01:08,700
+the full
