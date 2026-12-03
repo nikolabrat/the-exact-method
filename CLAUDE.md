@@ -52,11 +52,20 @@ does not: IDs, file locations, tools and step-by-step workflows.
    For anything made for the audience (scripts, captions, pins, DMs, emails, offers, topic plans), apply the
    **growth-system** skill (`skills/growth-system/SKILL.md`, installed by setup.sh). Update it after every email
    of the Short Form Growth System course the user sends, and log the email in its source table.
-4. Only do what the chat asks. Don't rebuild finished Reels or touch scheduled tasks unless asked.
-5. **STATUS.md is the shared to-do list and calendar.** Read it at the start. Before a chat ends, update it
+4. **Usage split (from 3 Dec, every chat, everything): the main model judges, cheaper agents do the legwork.**
+   Main model (this chat): audits, scripts, creative/build decisions, composition code, final QA, every message to the user.
+   Cheaper subagents (Agent tool, `model: "sonnet"`, `run_in_background: true`; `"haiku"` for trivial lookups/file moves), in parallel:
+   fact checks against official docs, PDF builds (copy `workspace/pack20/build.py` / `workspace/limit/build.py`), Gumroad listings,
+   SFX sheets + mix + critique (template `workspace/reels/l1sfx/make_sheet.py`), mining data pulls and transcripts, reference
+   downloads, bulk file copies. Each brief is standalone (paths, facts file, rules, exact output, "don't commit/push" unless asked).
+   Revisions: SendMessage to the same agent (keeps its context, cheaper than a new one). Before anything ships, the main
+   model spot-checks the agent's output (render a page, look at the sheet, re-run the audit sheet). Done this way for L-1 (3 Dec):
+   facts → Sonnet, PDF → Sonnet, Gumroad → Sonnet, SFX → Sonnet; audit/script/build/QA → main.
+5. Only do what the chat asks. Don't rebuild finished Reels or touch scheduled tasks unless asked.
+6. **STATUS.md is the shared to-do list and calendar.** Read it at the start. Before a chat ends, update it
    (tick done items, add new ones, move dates, log Reel stats and outreach replies) and push it to `references`.
    If you change the Reel calendar, also update the schedule page.
-6. **Copy-ready text goes in code boxes.** Anything the user will copy and paste (captions, DMs, comments,
+7. **Copy-ready text goes in code boxes.** Anything the user will copy and paste (captions, DMs, comments,
    prompts for another chat, settings values, commands) goes in its own fenced code block, so it copies with
    one click. One box per destination: if texts go to different places (e.g. Instagram caption, TikTok caption,
    a DM), each gets its own box with a one-line label above it saying where it goes. Nothing else inside a box.
