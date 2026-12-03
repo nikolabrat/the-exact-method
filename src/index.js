@@ -243,7 +243,11 @@ async function afterFollow(env, auth, igsid, st, why) {
 
 async function sendFinal(env, auth, igsid, st) {
   const f = finalMessage(st.kw, st.caption);
-  const r = await send(auth, igsid, f.url ? buttons(f.text, [{ type: "web_url", title: BTN.guide, url: f.url }]) : { text: f.text });
+  if (f.pre) {
+    const r0 = await send(auth, igsid, { text: f.pre });
+    if (!r0.ok) await log(env, { kind: "step4-pre-failed", user: mask(st.user), kw: st.kw, err: r0.error });
+  }
+  const r = await send(auth, igsid, buttons(f.text, [{ type: "web_url", title: f.btn, url: f.url }]));
   await log(env, { kind: "step4-delivered", user: mask(st.user), kw: st.kw, ok: r.ok, err: r.error });
 }
 

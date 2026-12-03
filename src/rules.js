@@ -38,27 +38,21 @@ export const PROMPT_TEXT = `Here are both prompts, word for word. Run them in or
 
 2. "Rewrite the plan above as direct instructions for an AI coding assistant to carry out, one number at a time, in order. Keep the one-task-per-number structure exactly as it is: nothing merged, nothing skipped, nothing reordered."
 
-Then paste what prompt 2 gives you into a new chat or your coding tool.
-
-If you want more prompts like that, there are 20 in the pack: https://theexactmethod.gumroad.com/l/aoyxea
-
-Follow so you don't miss the next one.`;
+Then paste what prompt 2 gives you into a new chat or your coding tool.`;
 
 // PROMPT on W-8 (caption contains "keep the face"): prompt #11 from the $17 pack, word for word.
 export const PROMPT_11_TEXT = `Here's the prompt from the video, word for word. Attach your photo and send it with this:
 
 "Edit the photo I've attached. The one change: [what you want changed, e.g. swap the plain background for a sunlit café]. Keep the person exactly as they are: same face, features, expression, skin tone, hair, body shape and pose. Change only what I named and nothing else. If the change can't be made without altering the person, tell me instead of doing it."
 
-Keep "the one change" to one thing. If it would need a new pose, it tells you instead of guessing, like in the video.
-
-It's prompt #11 (page 6) of 20 Zero-Ambiguity Prompts, with 19 more like it: https://theexactmethod.gumroad.com/l/aoyxea
-
-Follow so you don't miss the next one.`;
+Keep "the one change" to one thing. If it would need a new pose, it tells you instead of guessing, like in the video.`;
 
 // Which PROMPT text a Reel gets, by its caption. First match wins; the last one is the default (W-7).
 export const PROMPT_SETS = [
-  { contains: "keep the face", name: "Prompt #11", what: "the exact prompt from the video, word for word", text: PROMPT_11_TEXT },
-  { name: "The two prompts", what: "both prompts from the video, word for word", text: PROMPT_TEXT },
+  { contains: "keep the face", name: "Prompt #11", what: "the exact prompt from the video, word for word", text: PROMPT_11_TEXT,
+    final: "That's prompt #11 (page 6) of 20 Zero-Ambiguity Prompts 👇 19 more like it, each tested on a real run." },
+  { name: "The two prompts", what: "both prompts from the video, word for word", text: PROMPT_TEXT,
+    final: "Want more prompts like these? Here's 20 Zero-Ambiguity Prompts 👇 each one tested on a real run." },
 ];
 export function promptSet(caption) {
   const cap = (caption || "").toLowerCase();
@@ -77,13 +71,6 @@ export function findKeyword(text) {
   return best ? best.kw : null;
 }
 
-export function buildMessage(kw, caption) {
-  if (kw === "PROMPT") return promptSet(caption).text;
-  const g = GUIDES[kw];
-  const cap = (caption || "").toLowerCase();
-  const p = POINTERS.find((r) => r.kw === kw && (!r.contains || cap.includes(r.contains)));
-  return `Here's ${g.name}, free (enter $0 at checkout): ${g.link}\n\n${p.text}\n\nI post AI workflows like this several times a week. Follow so you don't miss the next one.`;
-}
 
 // ---------- DM sequence (ManyChat-style) ----------
 // 1 intro [Send it] -> 2 follow [I'm following] (skipped for followers) -> 3 Gumroad link (or the PROMPT text) in the DM.
@@ -98,7 +85,7 @@ export const WHAT = {
   LIMIT: "the setup from the video, a ready-to-paste Haiku helper file",
 };
 
-export const BTN = { send: "Send it 📩", following: "I'm following ✅", followingAgain: "Done, following ✅", guide: "Get the guide" };
+export const BTN = { send: "Send it 📩", following: "I'm following ✅", followingAgain: "Done, following ✅", guide: "Get the guide", pack: "Get the pack" };
 
 export function introText(kw, caption) {
   const ps = kw === "PROMPT" ? promptSet(caption) : null;
@@ -108,11 +95,15 @@ export function introText(kw, caption) {
 
 export const FOLLOW_TEXT = "Before I send it: are you following @theexactmethod?\n\nI post AI workflows like this several times a week, so you won't miss the next one.";
 export const NOT_FOLLOWING_TEXT = "I can't see the follow yet 👀\n\nTap Follow on @theexactmethod, then tap the button again.";
-// Message 4. Returns {text, url} for guides (url goes on a button), or {text} for PROMPT.
+// Message 4 (RULE, every keyword, every new one): the final message is a button card like the VIDEO one:
+// short text (what it is + where in the PDF), NO link in the text, and a button that opens the product's Gumroad page.
+// PROMPT first sends the prompt itself as plain text (`pre`), then the button card for the pack.
+// Returns {pre?, text, url, btn}. test/final.mjs checks every keyword and pointer against this rule.
+export const PACK = { name: "20 Zero-Ambiguity Prompts", link: "https://theexactmethod.gumroad.com/l/aoyxea" };
 export function finalMessage(kw, caption) {
-  if (kw === "PROMPT") return { text: promptSet(caption).text };
+  if (kw === "PROMPT") { const ps = promptSet(caption); return { pre: ps.text, text: ps.final, url: PACK.link, btn: BTN.pack }; }
   const g = GUIDES[kw];
   const cap = (caption || "").toLowerCase();
   const p = POINTERS.find((r) => r.kw === kw && (!r.contains || cap.includes(r.contains)));
-  return { text: `Here's ${g.name} 👇 it's free, just enter $0 at checkout.\n\n${p.text}`, url: g.link };
+  return { text: `Here's ${g.name} 👇 it's free, just enter $0 at checkout.\n\n${p.text}`, url: g.link, btn: BTN.guide };
 }
