@@ -20,6 +20,8 @@ S={'head':ov('pop','brush-wav',[0,0.4],-15),'bite':ui('press','glass',-24),'bite
  'scribble':ov('pencil_scratch','scribbling',[0,0.5],-13),'wall':el('impact.wav',-12,[0,0.4]),
  'done0':ui('check','organic',-19),'done1':ui('check','glass',-19),'done2':ui('check','soft',-18),
  'env':ov('paper_slide','sliding-envelope',[0,0.5],-15),'ping':ov('notification','ping-wav',[0,0.6],-17),'box':ov('paper_slide','paper-slide_7092',[0,0.4],-16),
+ 'chip2':ui('progress-step','organic',-19),'chip3':ui('progress-step','glass',-19),'chip4':ui('progress-step','rubber',-19),'fl1b':ov('whoosh','a-simple-voice',[0,0.35],-22),
+ 'squash':ui('press','soft',-20),'bar':ui('check','minimal',-26),'sorter':ui('badge','organic',-20),'m3b':ui('swipe','zen',-20),'mgold':ui('swipe','cinematic',-20),'pulse':ui('select','soft',-22),'strike':ov('pen_tick','sharpie',[0,0.35],-14),'m3c':ui('swipe','studio',-20),'coin2b':ov('pop','brush2-wav',[0,0.4],-14),
  'k0':ui('typing','mechanical',-15),'k1':ui('typing','soft',-15),'send':ui('send','glass',-14),'loop':ov('whoosh','wooden-stick',[0,0.5],-16)}
 for k,(f,_,_) in S.items(): assert os.path.exists(f),(k,f)
 HIT={'stamp','stamp2','wall','drop','shake','bite2'}; UIK={k for k,(f,_,_) in S.items() if '/uisfx/' in f}
@@ -36,30 +38,37 @@ for p in ['ig','tt']:
         if sl: d['slice']=sl
         if k in HIT: d['highpass']=170
         C.append(d)
+    short=wd('04','short'); costs=wd('04','costs'); last=wd('04','last')
+    W=['sw2','sw3','sw4','sw5','sw6']; MK=['mark','m2','m3','m4','m5','m6']
     # S1
     c(1,'head','headline + coin'); c(5,'mark','mint marker sweep')
     for i,fr in enumerate([4,12,20,28,36]): c(fr,'bite' if i%2==0 else 'bite2',f'bite {i+1}')
     c(45,'coin','Haiku coin pop'); c(58,'fl1','note flies'); c(76,'tick','note lands'); c(min(ninety,84),'stamp','90% CHEAPER stamp')
+    # scene changes: old headline out s-2, new in s+1, marker s+6
+    for k,sx in enumerate([s2,s3,s4,s5,s6]):
+        c(sx-2,W[k],f'headline out s{k+2}',-2); c(sx+1,['swish','sw6','sw5','sw2','sw3'][k],f'headline in s{k+2}',-3); c(sx+6,MK[k+1],f'marker sweep s{k+2}')
+    # chips
+    c(s3,'chip','chip Chores'); c(s4,'chip2','chip API prices'); c(s6,'chip3','chip keyword'); c(total-8,'chip4','chip back to Opus')
     # S2
-    c(s2-2,'swish','headline swap 2'); c(s2+3,'coin2','Opus coin pop')
-    for k,(a,sl) in enumerate([(everything,'slap1'),(renaming,'slap2'),(every,'slap3')]):
-        c(a+8,sl,f'note {k+1} lands')
+    c(s2+3,'coin2','Opus coin pop')
+    for k,(a,fl,sl) in enumerate([(everything,'fl2','slap1'),(renaming,'fl3','slap2'),(every,'fl1b','slap3')]):
+        c(a-2,fl,f'note {k+1} flies',-3); c(a+8,sl,f'note {k+1} lands'); c(a+9,'squash',f'coin squash {k+1}',-2); c(a+10,'shake',f'coin shake {k+1}',-6); c(a+9,'bar',f'usage bar step {k+1}')
     # S3
-    c(s3-2,'sw2','headline swap 3'); c(s3,'chip','chip Chores'); c(s3+1,'funnel','funnel pop')
-    for k,a in enumerate([searching,logs-4,hard]): c(a,['drop','drop2','drop3'][k],f'note {k+1} drops',-3); c(a+16,['l1','l2','l3'][k],f'note {k+1} lands')
+    c(s3+1,'funnel','funnel pop'); c(s3+6,'sorter','SORTER tag'); c(s3+2,'coin','Haiku coin'); c(s3+4,'coin3','Opus coin')
+    for k,a in enumerate([searching,logs-4,hard]): c(a-2,['drop','drop2','drop3'][k],f'note {k+1} drops',-3); c(a+16,['l1','l2','l3'][k],f'note {k+1} lands')
     c(logs+10,'badge','pill chores'); c(stays+3,'badge2','pill hard part',-9)
     # S4
-    c(s4-2,'sw3','headline swap 4'); c(s4,'chip','chip API prices'); c(s4-2,'pl','price card')
-    c(n90-4,'scribble','scribble circle'); c(n90+4,'stamp2','-90% stamp')
+    c(s4-2,'pl','price card'); c(s4+14,'m3b','mint row highlight'); c(short-2,'mgold','gold footnote marker'); c(costs,'pulse','$0.10 pulse')
+    c(n90-4,'scribble','scribble circle'); c(n90+4,'stamp2','-90% stamp'); c(last-2,'strike','red strike on $1'); c(easy-4,'pg','usage card',-3)
     # S5
-    c(s5-2,'sw4','headline swap 5'); c(s5,'wall','wall rises')
+    c(s5-1,'m3c','usage card',-3); c(s5,'wall','wall rises')
     for i in range(6): c(s5+i*7,f'done{i%3}',f'done block {i+1}',-1-(4 if i==2 else 0))
     c(wall-2,'badge','wall pill')
     # S6
-    c(s6-2,'sw6','headline swap 6'); c(s6,'chip','chip keyword'); c(s6,'env','envelope pop'); c(s6+8,'ping','notification badge')
+    c(s6-2,'env','envelope pop'); c(s6+8,'ping','notification badge'); c(s6,'box','comment box')
     for i in range(5): c(kw+i*2,f'k{i%2}',f'key {i+1}',-1)
     c(kw+10,'send','send button green')
-    c(LS,'loop','fold back to coin')
+    c(LS,'loop','fold back to coin'); c(total-2,'coin2b','coin lands (loop)')
     C.sort(key=lambda d:d['t'])
     json.dump({'duration':round(total/30,3),'keep_audio':'yes','base_audio':[os.path.abspath(f'../../remotion/public/l1v/mix_{p}.wav')],'cues':C},open(f'sheet_{p}.json','w'),indent=0)
     print(p,len(C),'cues',total)
