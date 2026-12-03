@@ -154,6 +154,11 @@ No email capture in the bot (Kit removed 25 Nov): every freebie is a Gumroad pro
 All state lives in the Durable Object (KV free plan allows only 1000 writes/day; never write to KV).
 
 - Copy and rules: `src/rules.js` (keywords, guides, pointer lines per Reel caption, DM texts).
+- **Final DM rule (3 Dec, every keyword incl. new ones):** the last message is a button card like VIDEO's: short text
+  ("Here's <guide> 👇 it's free, just enter $0 at checkout." + the pointer line), NO link in the text, button
+  "Get the guide" → the product's Gumroad page. PROMPT sends the prompt as plain text first, then a card whose button
+  "Get the pack" opens the $17 pack. Before every bot push run `node test/final.mjs` (fails on any link in text, missing
+  button, or text > 640 chars, Instagram's button-card limit).
 - **New Reel with a Gumroad keyword:** add its pointer line (caption match) to `POINTERS`.
 - **New freebie keyword:** list the freebie as a $0+ product on Gumroad first (ask the user: it is public), then add
   the keyword to `KEYWORDS`, `WHAT`, `GUIDES` (name + link) and its pointer line. Test with a real comment before posting.
