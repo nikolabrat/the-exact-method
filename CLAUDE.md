@@ -110,6 +110,7 @@ Gumroad products (id, link):
 | 20 Zero-Ambiguity Prompts (10 until 1 Dec) | $17 | `nblbWh4y16vBspFinn95GQ==` | /l/aoyxea |
 | The Specialist Method | $37 | `wCpn7k4bpOI2plrXtHalgQ==` | /l/wdcsmi |
 | Both Packs bundle | $44 | `krWpfnysUM3aTyhhUELzAQ==` | /l/both-packs |
+| The Limit Fix (free) | $0+ | `ORUI8UYcmd5jj0rLL0g20w==` | /l/xjvwrn (keyword LIMIT) |
 | The Exact Method | $127 | `GuzVk7IFFHaNE-EJ0n-2Vg==` | /l/zwxqfq |
 
 Pinterest boards: AI Decision Making 1150529104746599494 · AI Research and Planning 1150529104746599506 ·
