@@ -1,0 +1,7 @@
+DM me LIMIT and I'll send you the setup: a ready-to-paste Haiku helper file for Claude Code.
+
+Claude Code runs on Opus 5.5 by default, so even renaming a file or reading logs uses your most expensive model. Give those chores to Haiku 5.5 and keep Opus for the hard thinking.
+
+Haiku 5.5 costs 90% less than Haiku 4.5 per token on prompts up to 100k tokens (Claude API pricing, 3 Dec).
+
+#claudecode #claudeai #anthropic

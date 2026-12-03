@@ -20,6 +20,7 @@ import {N8F0} from './N8F0';
 import {V3F0} from './V3F0';
 import {V4F0} from './V4F0';
 import {V4, V4_TOTAL, V4Cover} from './V4';
+import {L1, L1_TOTAL, L1Cover} from './L1';
 import {P5F0} from './P5F0';
 import {P5, P5_TOTAL} from './P5';
 import {N9, N9_TOTAL} from './N9';
@@ -169,6 +170,9 @@ const Root: React.FC = () => (
   <Composition id="V4tt" component={V4 as any} durationInFrames={V4_TOTAL.tt} fps={30} width={1080} height={1920} defaultProps={{platform: 'tt'}} />
   <Composition id="V4Cover" component={V4Cover} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="V4F0" component={V4F0} durationInFrames={150} fps={30} width={1080} height={1920} />
+  <Composition id="L1ig" component={L1 as any} durationInFrames={L1_TOTAL.ig} fps={30} width={1080} height={1920} defaultProps={{platform: 'ig'}} />
+  <Composition id="L1tt" component={L1 as any} durationInFrames={L1_TOTAL.tt} fps={30} width={1080} height={1920} defaultProps={{platform: 'tt'}} />
+  <Composition id="L1Cover" component={L1Cover} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="N8F0" component={N8F0} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="V3F0" component={V3F0} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="P5F0" component={P5F0} durationInFrames={1} fps={30} width={1080} height={1920} />
