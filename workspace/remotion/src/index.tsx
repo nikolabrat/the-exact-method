@@ -21,6 +21,7 @@ import {V3F0} from './V3F0';
 import {V4F0} from './V4F0';
 import {V4, V4_TOTAL, V4Cover} from './V4';
 import {L1, L1_TOTAL, L1Cover} from './L1';
+import {GumLimitCover, GumLimitThumb} from './GumLimit';
 import {P5F0} from './P5F0';
 import {P5, P5_TOTAL} from './P5';
 import {N9, N9_TOTAL} from './N9';
@@ -173,6 +174,8 @@ const Root: React.FC = () => (
   <Composition id="L1ig" component={L1 as any} durationInFrames={L1_TOTAL.ig} fps={30} width={1080} height={1920} defaultProps={{platform: 'ig'}} />
   <Composition id="L1tt" component={L1 as any} durationInFrames={L1_TOTAL.tt} fps={30} width={1080} height={1920} defaultProps={{platform: 'tt'}} />
   <Composition id="L1Cover" component={L1Cover} durationInFrames={1} fps={30} width={1080} height={1920} />
+  <Composition id="GumLimitCover" component={GumLimitCover} durationInFrames={1} fps={30} width={2752} height={1536} />
+  <Composition id="GumLimitThumb" component={GumLimitThumb} durationInFrames={1} fps={30} width={600} height={600} />
   <Composition id="N8F0" component={N8F0} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="V3F0" component={V3F0} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="P5F0" component={P5F0} durationInFrames={1} fps={30} width={1080} height={1920} />
