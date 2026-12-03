@@ -2,13 +2,14 @@
 // A comment qualifies when its text contains one of KEYWORDS as a whole word (case-insensitive).
 // If several appear, the first one in the text wins.
 
-export const KEYWORDS = ["NARROW", "PLAIN", "VIDEO", "METHOD", "PROMPT"];
+export const KEYWORDS = ["NARROW", "PLAIN", "VIDEO", "METHOD", "PROMPT", "LIMIT"];
 
 export const GUIDES = {
   NARROW: { name: "The Narrowing Method", link: "https://theexactmethod.gumroad.com/l/bwydhs" },
   METHOD: { name: "The Narrowing Method", link: "https://theexactmethod.gumroad.com/l/bwydhs" },
   PLAIN: { name: "Plain Voice", link: "https://theexactmethod.gumroad.com/l/vxwyul" },
   VIDEO: { name: "The Video Brief", link: "https://theexactmethod.gumroad.com/l/atnqas" },
+  LIMIT: { name: "The Limit Fix", link: "https://theexactmethod.gumroad.com/l/xjvwrn" },
 };
 
 // Pointer line: where in the PDF the thing the Reel promised is. First match wins.
@@ -28,6 +29,7 @@ export const POINTERS = [
   { kw: "NARROW", contains: "which ai should i pay for", text: "The three prompts from the video are in section 03, The Three-Prompt Template (page 4), ready to copy. Put your own jobs and budget into prompt two, and turn web search on first so it prices from today, not from memory." },
   { kw: "NARROW", contains: "first 100 visitors", text: "The three prompts from the video are in section 03, The Three-Prompt Template (page 4), ready to copy. Put your own limits (time a day, budget, followers) into prompt two, and turn web search on before you start." },
   { kw: "NARROW", text: "The three prompts from the video are written out word for word, ready to copy." },
+  { kw: "LIMIT", text: "The setup from the video is in section 03, The Setup (page 3): a ready-to-paste Haiku helper file for the chores. Section 06 (page 6) has the fine print on the 90% price." },
 ];
 
 export const PROMPT_TEXT = `Here are both prompts, word for word. Run them in order, in the same chat:
@@ -93,6 +95,7 @@ export const WHAT = {
   PLAIN: "ready-to-paste instructions for ChatGPT, Claude and Gemini",
   VIDEO: "the brief, the prompts and the skills from the video",
   PROMPT: "both prompts from the video, word for word",
+  LIMIT: "the setup from the video, a ready-to-paste Haiku helper file",
 };
 
 export const BTN = { send: "Send it 📩", following: "I'm following ✅", followingAgain: "Done, following ✅", guide: "Get the guide" };
