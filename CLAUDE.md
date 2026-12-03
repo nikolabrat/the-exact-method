@@ -49,6 +49,10 @@ does not: IDs, file locations, tools and step-by-step workflows.
    Composio (toolkit `reddit`): REDDIT_SEARCH_ACROSS_SUBREDDITS (sort new, time_filter week) for the sweep,
    REDDIT_RETRIEVE_POST_COMMENTS for date + comments; the 7-day gate uses `created_utc`. Use with reddit-automation:
    hand-raisers finds the fresh asks, reddit-automation's sub rules and disclosure shape the reply. The user posts by hand.
+   **sellbird-playbooks** (ethanplusai/sellbird `skills/`, AGPL copy in `skills/sellbird-playbooks/`): 17 sales playbooks
+   (cold-email frameworks, objection handling, offer strategy, lead qualification, prospecting, social posts). Use for DMs,
+   Reddit replies, emails, offers and follow-ups; our own rules win where they differ. The Sellbird app is NOT installed
+   (needs a sending mailbox + uses Claude plan usage; user chose playbooks only, 3 Dec).
    For anything made for the audience (scripts, captions, pins, DMs, emails, offers, topic plans), apply the
    **growth-system** skill (`skills/growth-system/SKILL.md`, installed by setup.sh). Update it after every email
    of the Short Form Growth System course the user sends, and log the email in its source table.

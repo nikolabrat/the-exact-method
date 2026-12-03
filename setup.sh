@@ -59,6 +59,7 @@ fi
 # Caveman (Apache-2.0) is kept in the repo. AgentOne's licence is "all rights reserved",
 # so it is not redistributed here: its SKILL.md is fetched from upstream, like real-sfx.
 [ -d "$SK/caveman" ] || cp -R "$REPO/skills/caveman" "$SK/"; [ -d "$SK/caveman" ] && ok "caveman (skill)"
+[ -d "$SK/sellbird-playbooks" ] || cp -R "$REPO/skills/sellbird-playbooks" "$SK/"; [ -d "$SK/sellbird-playbooks" ] && ok "sellbird-playbooks (skill, AGPL copy)"
 if [ ! -d "$SK/agentone-token-compression" ]; then
   clone https://github.com/IterateAI/compression.git "$TMP/ao" && [ -f "$TMP/ao/skills/agentone-token-compression/SKILL.md" ] && \
     mkdir -p "$SK/agentone-token-compression" && cp "$TMP/ao/skills/agentone-token-compression/SKILL.md" "$SK/agentone-token-compression/"
