@@ -1,16 +1,13 @@
-# Drop 1 prompts: use Claude or ChatGPT to run your bot
+# Prompts
+*Drop 1: use Claude or ChatGPT to run your bot. Run on our own Instagram account, 7 Dec 2026.*
 
-*Run on our own Instagram account, 7 Dec 2026.*
-
-How to use these: copy a prompt, replace everything in [BRACKETS], paste it into Claude or ChatGPT. When a prompt says "paste my file", paste the whole text of `src/rules.js` below it. Never paste your tokens or secrets into any chat.
+How to use these: copy a prompt. Replace everything in [BRACKETS]. Paste it into Claude or ChatGPT. When a prompt says "paste my file", paste the whole text of `src/rules.js` below it. That file holds your keywords, links and messages. Never paste your tokens or secrets into any chat.
 
 The AI can make mistakes. Prompt 7 checks your file before you save it. Use it every time.
 
----
-
 ## 1. Add a new keyword and link
 
-**When to use:** you made a new Reel with a new keyword and want the bot to answer it.
+**Use it when:** you made a new Reel with a new keyword and want the bot to answer it.
 
 ```text
 Below is my rules.js file for a comment-to-DM bot. Add one new keyword.
@@ -30,25 +27,23 @@ Here is my file:
 [PASTE MY FILE]
 ```
 
-**Example from our setup:**
+**Example:**
 
 ```text
-Keyword: LIMIT
-Name: The Limit Fix
-What is inside: the setup from the video, a ready-to-paste Haiku helper file
-Link: https://example.com/the-limit-fix
+Keyword: ROUTINE
+What I give away (name): Morning Routine Checklist
+What is inside: 10 steps for a calm morning
+Link: https://example.com/morning-checklist
 ```
-
----
 
 ## 2. Write the DM texts in my voice
 
-**When to use:** the first setup, or when the messages sound like a robot.
+**Use it when:** you do the first setup, or the messages sound like a robot.
 
 ```text
 I run a comment-to-DM bot on Instagram. Rewrite the messages below in my voice.
 
-My voice: [DESCRIBE IT IN 2-3 WORDS, e.g. friendly, short, a bit funny]
+My voice: [2-3 WORDS, e.g. friendly, short, a bit funny]
 Here are 3 things I wrote that sound like me: [PASTE 3 SHORT EXAMPLES]
 What I give away: [WHAT IT IS]
 
@@ -65,37 +60,41 @@ Rewrite these 4 texts and show the character count after each:
 4. DELIVERY_TEXT: [PASTE]
 ```
 
----
+**Example:**
+
+```text
+My voice: warm, short, a little funny
+What I give away: a 10-step morning checklist
+Result: INTRO_TEXT: "Hey! Thanks for commenting {keyword}. Tap below and I'll send your {name}." (79 characters)
+```
 
 ## 3. Write a pointer line for a post
 
-**When to use:** the DM should say where to find what the Reel promised.
+**Use it when:** the last DM should say where to find what your Reel promised.
 
 ```text
-Write one pointer line for my comment-to-DM bot. A pointer line is one short sentence in the last DM that tells the person where to find the thing my video promised.
+Write one pointer line for my comment-to-DM bot. A pointer line is one short sentence in the last DM. It tells the person where to find the thing my video promised.
 
 My video's caption: [PASTE CAPTION]
 What the video promised: [PROMISE]
 Where it is in my guide (page, section or file name): [WHERE]
 
 Rules: one sentence, under 200 characters, no link, no hype, plain words.
-Give me the line, then the full entry for my POINTERS list in this shape:
+Give me the line. Then give me the full entry for my POINTERS list in this shape:
 { kw: "[KEYWORD]", contains: "[2-4 WORDS FROM THE CAPTION]", text: "..." },
 ```
 
-**Example from our setup:**
+**Example:**
 
 ```text
-Video promised: the setup that cuts a heavy AI limit problem
-Where it is: section 03, The Setup (page 3)
-Result: { kw: "LIMIT", contains: "limit", text: "The setup from the video is in section 03, The Setup (page 3): a ready-to-paste Haiku helper file." },
+Video promised: a checklist for a calm morning
+Where it is: page 2, "The 10 steps"
+Result: { kw: "ROUTINE", contains: "calm morning", text: "The checklist from the video is on page 2, under The 10 steps." },
 ```
-
----
 
 ## 4. Read my log and tell me what is wrong
 
-**When to use:** a test comment did not get a DM, or people say they got nothing.
+**Use it when:** a test comment got no DM, or people say they got nothing.
 
 ```text
 This is the /log page of my Instagram comment-to-DM bot (newest entry first). Tell me what is wrong and what I do next, in simple steps.
@@ -113,7 +112,7 @@ What the entries mean:
 - subscribe: the bot subscribed my account to comments and messages
 - src "webhook" = instant path, src "poll" = backup path
 
-What I did: [DESCRIBE THE TEST, e.g. "commented GUIDE from my second account at 14:05"]
+What I did: [THE TEST, e.g. "commented GUIDE from my second account at 14:05"]
 What I expected: [WHAT SHOULD HAPPEN]
 What happened: [WHAT YOU SAW]
 
@@ -123,11 +122,18 @@ Here is the log:
 
 If the log is empty, say so in the prompt. An empty log after a test comment tells the AI a lot.
 
----
+**Example:**
+
+```text
+What I did: commented ROUTINE from my second account at 14:05
+What I expected: a DM with a Send it button
+What happened: nothing arrived
+Log: empty
+```
 
 ## 5. Explain an error in plain words
 
-**When to use:** Cloudflare or Meta shows an error you do not understand.
+**Use it when:** Cloudflare or Meta shows an error you do not understand.
 
 ```text
 I set up a free comment-to-DM bot for Instagram. Cloudflare Workers runs the code, GitHub holds the files, and Meta's Instagram API sends the DMs.
@@ -141,11 +147,17 @@ The exact error text: [PASTE IT]
 Do not ask me for my token or my app secret.
 ```
 
----
+**Example:**
+
+```text
+Where I saw it: Cloudflare build log
+What I was doing: pressing Save and Deploy
+The exact error text: Worker name mismatch
+```
 
 ## 6. Translate my DM texts
 
-**When to use:** your audience speaks another language.
+**Use it when:** your audience speaks another language.
 
 ```text
 Translate the DM texts below into [LANGUAGE], the way a friendly native speaker would write to a follower on Instagram.
@@ -161,13 +173,19 @@ Rules:
 [PASTE INTRO_TEXT, FOLLOW_TEXT, NOT_FOLLOWING_TEXT, DELIVERY_TEXT, PUBLIC_REPLIES AND BUTTONS FROM MY FILE]
 ```
 
-Note: in `rules.js` the keyword itself stays the word your followers type.
+The keyword itself stays the word your followers type. Do not translate it.
 
----
+**Example:**
+
+```text
+Language: Spanish
+Text: "Thanks for commenting {keyword}! Tap below and I'll send it over."
+Result: "¡Gracias por comentar {keyword}! Toca abajo y te lo envío."
+```
 
 ## 7. Check my file before I save it
 
-**When to use:** every time, before you press Commit changes.
+**Use it when:** every time, before you press Commit changes.
 
 ```text
 Check my rules.js file for mistakes before I upload it. It is the settings file of a comment-to-DM bot. Do not rewrite it. Only list problems and the fix for each.
@@ -185,4 +203,10 @@ Check these things:
 End with "OK to save" or "Fix these first".
 
 [PASTE MY FILE]
+```
+
+**Example:**
+
+```text
+Result: "Fix these first. 1) KEYWORDS has 'Routine'. Change it to ROUTINE. 2) The link in GUIDES has no https://."
 ```
