@@ -18,11 +18,12 @@ Every Monday, one tested AI setup you can copy in an afternoon, for people who b
 3. **Steps** (only when needed): click-by-click setup for accounts and settings.
 Each drop is dated and names the run (tool, model, date). Untested drops never go out.
 
-## Three lanes (rotate: Rebuild → Trend → Update)
-- **Rebuild**: a paid tool rebuilt for free. Week 1 = our ManyChat-style comment-to-DM bot (Cloudflare + Meta app).
-- **Trend**: an AI use that's spreading now (found in idea mining), broken into steps. No "early / before viral" claim (user, 7 Dec).
+## Four drop types (not all setups; rotate by what's worth showing that week)
+- **Rebuild**: a paid tool rebuilt for free (week 1: our ManyChat-style comment-to-DM bot).
+- **Skill**: one Claude skill: what it does, how to install it, how to use it, 2-3 applied examples from our own runs.
+- **How-to**: using AI for one concrete task (like the Claude Wi-Fi fix), broken into steps.
 - **Update**: a new Claude/ChatGPT feature applied to 2-3 real jobs (e.g. Claude building desktop apps).
-The source list is the mining we already do for Reels: one lane gets picked each Saturday.
+No "early / before viral" claim (user, 7 Dec). Same 3-file shape; for Skill and How-to drops the "how it works" file covers what it is + install, prompts file holds the examples.
 
 ## Skool layout (keep it small)
 - **Classroom**: one module per drop ("Week 1 · Free ManyChat"), 3 files + a 2-3 min screen walkthrough only if the steps need it.

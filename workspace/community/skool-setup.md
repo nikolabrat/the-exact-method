@@ -20,19 +20,20 @@ Payouts via Stripe Express, weekly (Wed). Transaction fees are non-refundable. 1
 Group name: The Exact Lab
 
 Short description:
-One tested AI setup every Monday: how it works, prompts you adapt to your business, and the steps. For people who build and sell online.
+One tested AI drop every Monday: setups, Claude skills and how-tos, with prompts you adapt to your business. For people who build and sell online.
 
 About:
-Every Monday you get one AI setup we ran ourselves that same week.
+Every Monday you get one thing we ran ourselves that same week: a setup, a Claude skill, or a way to use AI for a real task.
 
 Each drop has:
 1. How it works: what it does, what it replaces, where it breaks and what to do then
 2. Prompts with [brackets] you fill in for your own business, plus our real run as an example
 3. Step-by-step setup when it needs accounts or settings
 
-Three kinds of drops:
+Four kinds of drops:
 - Rebuilds: a paid tool rebuilt for free. Week 1 is our own comment-to-DM bot, the ManyChat-style setup we run on our Instagram
-- Trends: an AI use that's spreading right now, broken into steps
+- Skills: one Claude skill, how to install it and how to use it, with real examples
+- How-tos: AI for one concrete task, step by step
 - Updates: a new Claude or ChatGPT feature, applied to real jobs
 
 It's for you if you use Claude or ChatGPT to build, sell or create online and you're not a developer.
