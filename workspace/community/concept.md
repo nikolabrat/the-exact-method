@@ -20,7 +20,7 @@ Each drop is dated and names the run (tool, model, date). Untested drops never g
 
 ## Three lanes (rotate: Rebuild → Trend → Update)
 - **Rebuild**: a paid tool rebuilt for free. Week 1 = our ManyChat-style comment-to-DM bot (Cloudflare + Meta app).
-- **Trend**: an AI use that's spreading now (found in idea mining), broken into steps.
+- **Trend**: an AI use that's spreading now (found in idea mining), broken into steps. No "early / before viral" claim (user, 7 Dec).
 - **Update**: a new Claude/ChatGPT feature applied to 2-3 real jobs (e.g. Claude building desktop apps).
 The source list is the mining we already do for Reels: one lane gets picked each Saturday.
 
@@ -42,7 +42,7 @@ The source list is the mining we already do for Reels: one lane gets picked each
 - Refund the first month if the first drop doesn't work for them.
 - Real scarcity only: the 20-seat count is shown honestly.
 
-## Money (Skool Hobby, checked 7 Dec)
+## Money (Skool Hobby, checked 7 Dec; 14-day free trial on any plan)
 Skool Hobby: $9/month + 10% + $0.30 per payment. Pro: $99/month + 2.9% + $0.30 (worth it above ~$1,267/month).
 Per member: $7 → ~$6.00 kept; $12 → ~$10.50. Plan fee covered at 2 members. 20 founding = ~$111/month.
 Skool charges EU VAT on top of the price and handles it (merchant of record). Payouts go to a bank via Stripe Express, weekly.

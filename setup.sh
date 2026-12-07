@@ -17,6 +17,12 @@ clone(){ git clone -q --depth 1 "$1" "$2" 2>/dev/null || warn "could not clone $
 [ -d "$SK/find-skills" ] || cp -R "$REPO/skills/find-skills" "$SK/"; [ -d "$SK/find-skills" ] && ok "find-skills (vercel-labs/skills, MIT)"
 # replica (Jakeschincariol/replica-skill, MIT): 11 skills to reverse-engineer and rebuild apps (Rebuild drops). Copy in skills/replica/.
 for d in "$REPO"/skills/replica/replica-*; do [ -d "$SK/$(basename "$d")" ] || cp -R "$d" "$SK/"; done; [ -d "$SK/replica-recon" ] && ok "replica (11 skills, MIT)"
+# The Exact Lab skills (7 Dec). Licensed copies in skills/: skool-money-model-strategist (MIT), find-first-customers (Apache-2.0 + CC BY 4.0, impactbrussels/founderos), trend-discovery (MIT, scrapecreators), trend-radar (MIT, scrollmark), daily-ai-news (MIT, yyh211).
+for s in skool-money-model-strategist find-first-customers trend-discovery trend-radar daily-ai-news; do [ -d "$SK/$s" ] || cp -R "$REPO/skills/$s" "$SK/"; [ -d "$SK/$s" ] && ok "$s"; done
+# No licence upstream: cloned from source at setup, never copied into the repo.
+if [ ! -d "$SK/how-to-guide" ]; then clone https://github.com/az9713/ai-co-writing-claude-skills.git "$TMP/htg" && cp -R "$TMP/htg/.claude/skills/how-to-guide" "$SK/"; fi; [ -d "$SK/how-to-guide" ] && ok "how-to-guide (az9713, cloned)"
+if [ ! -d "$SK/github-trending" ]; then clone https://github.com/hoodini/ai-agents-skills.git "$TMP/ght" && cp -R "$TMP/ght/skills/github-trending" "$SK/"; fi; [ -d "$SK/github-trending" ] && ok "github-trending (hoodini, cloned)"
+if [ ! -d "$SK/hackernews" ]; then clone https://github.com/okou-ai/okou-skills.git "$TMP/hn" && cp -R "$TMP/hn/hackernews" "$SK/"; fi; [ -d "$SK/hackernews" ] && ok "hackernews (okou-ai, cloned)"
 rm -rf "$SK/growth-system"; cp -R "$REPO/skills/growth-system" "$SK/" && ok "growth-system (always refreshed)"
 
 if [ ! -d "$SK/ig-reel" ]; then

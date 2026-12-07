@@ -56,6 +56,10 @@ does not: IDs, file locations, tools and step-by-step workflows.
    **replica** (Jakeschincariol/replica-skill, MIT, 11 skills in `skills/replica/`): reverse-engineers an app and rebuilds
    what it does, clean-room (never its code, logo or copy). For The Exact Lab "Rebuild" drops (free versions of paid tools):
    /replica-recon (map the app) → /replica-architect → /replica-build → /replica-test; /replica-entrepreneur reads what users hate.
+   **The Exact Lab skills** (7 Dec, all free): **skool-money-model-strategist** (Skool pricing/tiers/upsells, Hormozi money models),
+   **find-first-customers** (first 10 paying members: target list, one channel, outreach), **how-to-guide** (the Steps file of a drop),
+   **trend-radar** (is a trend early/peaking/over), **daily-ai-news** (Update drops), **github-trending** + **hackernews** (free APIs,
+   early tool signals), **trend-discovery** (ScrapeCreators credits via Composio, alias own; say the cost first).
    For anything made for the audience (scripts, captions, pins, DMs, emails, offers, topic plans), apply the
    **growth-system** skill (`skills/growth-system/SKILL.md`, installed by setup.sh). Update it after every email
    of the Short Form Growth System course the user sends, and log the email in its source table.
