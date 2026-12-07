@@ -20,14 +20,14 @@ Payouts via Stripe Express, weekly (Wed). Transaction fees are non-refundable. 1
 Group name: The Exact Lab
 
 Short description:
-One tested AI drop every week: setups, Claude skills and how-tos, with prompts you adapt to your business. For people who build and sell online.
+One tested AI drop every week: setups, Claude skills and how-tos you can copy and adapt. For people who love trying what AI can do.
 
 About:
 Every week you get one thing we ran ourselves that same week: a setup, a Claude skill, or a way to use AI for a real task.
 
 Each drop has:
 1. How it works: what it does, what it replaces, where it breaks and what to do then
-2. Prompts with [brackets] you fill in for your own business, plus our real run as an example
+2. Prompts with [brackets] you fill in for your own projects, plus our real run as an example
 3. Step-by-step setup when it needs accounts or settings
 
 Four kinds of drops:
@@ -36,7 +36,7 @@ Four kinds of drops:
 - How-tos: AI for one concrete task, step by step
 - Updates: a new Claude or ChatGPT feature, applied to real jobs
 
-It's for you if you use Claude or ChatGPT to build, sell or create online and you're not a developer.
+It's for you if you're into AI, use Claude or ChatGPT, and want to actually set things up and use them, not just read about them. No coding needed.
 
 Founding price: $7/month for the first 20 members, and you keep it as long as you stay. After 20 it goes to $12.
 Cancel any time. If the first drop doesn't work for you, message me and you get the first month back.
@@ -51,7 +51,7 @@ Body:
 Welcome. Here's everything in one place.
 
 Every week a new drop goes up in Classroom, and I post it in 📦 Drops.
-Each drop has a "how it works" file, a prompts file and, when it needs one, a step-by-step file. Start with "how it works", then fill in the prompts for your own business.
+Each drop has a "how it works" file, a prompts file and, when it needs one, a step-by-step file. Start with "how it works", then fill in the prompts for your own projects.
 
 Every drop is dated and says what we ran it on, so you know it worked that week.
 
