@@ -3,7 +3,7 @@
 Decided by the user 7 Dec: name **The Exact Lab**, platform **Skool**, founding price **$7/month for the first 20 (kept while subscribed), then $12/month**.
 
 ## One line
-Every Monday, one tested AI setup you can copy in an afternoon, for people who build, sell or create online.
+Every week, one tested AI setup you can copy in an afternoon, for people who build, sell or create online.
 
 ## Who it's for
 - Yes: free-guide downloaders from IG + Reddit. Solo creators, online sellers and freelancers who use Claude/ChatGPT and aren't developers. They want setups that work, not theory.

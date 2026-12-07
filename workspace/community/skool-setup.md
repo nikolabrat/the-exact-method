@@ -20,10 +20,10 @@ Payouts via Stripe Express, weekly (Wed). Transaction fees are non-refundable. 1
 Group name: The Exact Lab
 
 Short description:
-One tested AI drop every Monday: setups, Claude skills and how-tos, with prompts you adapt to your business. For people who build and sell online.
+One tested AI drop every week: setups, Claude skills and how-tos, with prompts you adapt to your business. For people who build and sell online.
 
 About:
-Every Monday you get one thing we ran ourselves that same week: a setup, a Claude skill, or a way to use AI for a real task.
+Every week you get one thing we ran ourselves that same week: a setup, a Claude skill, or a way to use AI for a real task.
 
 Each drop has:
 1. How it works: what it does, what it replaces, where it breaks and what to do then
@@ -50,7 +50,7 @@ Title: Start here: how The Exact Lab works
 Body:
 Welcome. Here's everything in one place.
 
-Every Monday a new drop goes up in Classroom, and I post it in 📦 Drops.
+Every week a new drop goes up in Classroom, and I post it in 📦 Drops.
 Each drop has a "how it works" file, a prompts file and, when it needs one, a step-by-step file. Start with "how it works", then fill in the prompts for your own business.
 
 Every drop is dated and says what we ran it on, so you know it worked that week.
