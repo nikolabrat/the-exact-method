@@ -1,0 +1,24 @@
+{
+  // The name must be exactly the same as the Worker name in the Cloudflare dashboard.
+  "name": "comment-dm-bot",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+
+  // The bot's memory (who is at which step, the log). Free plan: SQLite Durable Objects only.
+  "durable_objects": { "bindings": [{ "name": "STORE", "class_name": "Store" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Store"] }],
+
+  // The backup check: look for new comments every 2 minutes.
+  "triggers": { "crons": ["*/2 * * * *"] },
+
+  // Two things to change. The secrets (IG_TOKEN, META_APP_SECRET) are NOT here:
+  // you add them in the Cloudflare dashboard, never in this file.
+  "vars": {
+    // Any random words you like. You paste the same words into Meta's webhook setup.
+    "VERIFY_TOKEN": "change-me-to-any-random-words",
+    // Your Instagram username without the @. Stops a token from the wrong account.
+    "EXPECTED_USERNAME": "your_instagram_username"
+  }
+}
