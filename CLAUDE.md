@@ -53,6 +53,9 @@ does not: IDs, file locations, tools and step-by-step workflows.
    (cold-email frameworks, objection handling, offer strategy, lead qualification, prospecting, social posts). Use for DMs,
    Reddit replies, emails, offers and follow-ups; our own rules win where they differ. The Sellbird app is NOT installed
    (needs a sending mailbox + uses Claude plan usage; user chose playbooks only, 3 Dec).
+   **replica** (Jakeschincariol/replica-skill, MIT, 11 skills in `skills/replica/`): reverse-engineers an app and rebuilds
+   what it does, clean-room (never its code, logo or copy). For The Exact Lab "Rebuild" drops (free versions of paid tools):
+   /replica-recon (map the app) → /replica-architect → /replica-build → /replica-test; /replica-entrepreneur reads what users hate.
    For anything made for the audience (scripts, captions, pins, DMs, emails, offers, topic plans), apply the
    **growth-system** skill (`skills/growth-system/SKILL.md`, installed by setup.sh). Update it after every email
    of the Short Form Growth System course the user sends, and log the email in its source table.
