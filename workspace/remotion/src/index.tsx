@@ -1,5 +1,6 @@
 import React from 'react';
 import {Composition, registerRoot} from 'remotion';
+import {V6, V6Cover, V6_TOTAL} from './V6';
 const C1 = {mint: '#6BE0A0', gold: '#F2B632', sage: '#9CC9B0', paper: '#ECE8DD'};
 import {PileUp, PileUpProps, T} from './PileUp';
 import {PhoneFilm, PhoneFilmProps, PT} from './PhoneFilm';
@@ -172,6 +173,9 @@ const Root: React.FC = () => (
   <Composition id="V4tt" component={V4 as any} durationInFrames={V4_TOTAL.tt} fps={30} width={1080} height={1920} defaultProps={{platform: 'tt'}} />
   <Composition id="V4Cover" component={V4Cover} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="V4F0" component={V4F0} durationInFrames={150} fps={30} width={1080} height={1920} />
+  <Composition id="V6IG" component={V6 as any} durationInFrames={V6_TOTAL.ig} fps={30} width={1080} height={1920} defaultProps={{platform: 'ig'}} />
+  <Composition id="V6TT" component={V6 as any} durationInFrames={V6_TOTAL.tt} fps={30} width={1080} height={1920} defaultProps={{platform: 'tt'}} />
+  <Composition id="V6Cover" component={V6Cover} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="L1ig" component={L1 as any} durationInFrames={L1_TOTAL.ig} fps={30} width={1080} height={1920} defaultProps={{platform: 'ig'}} />
   <Composition id="L1tt" component={L1 as any} durationInFrames={L1_TOTAL.tt} fps={30} width={1080} height={1920} defaultProps={{platform: 'tt'}} />
   <Composition id="N10ig" component={N10 as any} durationInFrames={N10_TOTAL.ig} fps={30} width={1080} height={1920} defaultProps={{platform: 'ig'}} />

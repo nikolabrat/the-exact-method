@@ -1,0 +1,7 @@
+01|This Claude setup makes reels like this one, in any style.
+02|Let me show you how it works. Every scene is code, not an AI video model.
+03|First, you might think it looks like AI slop. It doesn't, because it follows a skill called no-slop-motion, with a list of moves it's banned from using.
+04|Second, you might think it's hard to use. But you type one line, like "make a reel about why Claude runs out of messages", and it writes the script, records the voice, animates every scene and renders the file.
+05|Third, you might think they'll all look the same. They don't, because every reel copies the structure of a reel that already went viral. And before you see anything, it checks its own frames and fixes what's off.
+06ig|Comment VIDEO, and I'll send you the brief and the skills it uses.
+06tt|DM me VIDEO, and I'll send you the brief and the skills it uses.
