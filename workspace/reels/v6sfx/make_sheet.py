@@ -18,6 +18,9 @@ S={'head':ov('pop','brush-wav',[0,0.4],-15),'mark':ov('paper_slide','underlining
  'm2':ui('swipe','soft',-19),'m3':ui('swipe','organic',-19),'m4':ui('swipe','glass',-20),'m5':ui('swipe','minimal',-19),'m6':ui('swipe','rubber',-19),
  'k0':ui('typing','mechanical',-15),'k1':ui('typing','soft',-15),'send':ui('send','glass',-14),'ping':ov('notification','ping',[0,0.6],-17),
  'pop4':ui('select','organic',-15),'pop5':ui('badge','organic',-17),'done':ui('check','organic',-17),'drop':ui('drop','soft',-18)}
+KD=os.path.abspath('keys/')+'/'
+for _i in range(7): S['key%d'%_i]=(KD+'key%d.wav'%_i,None,-12)
+S['click']=ov('mouse_click','mouse-click_69f154e0',[0,0.3],-13)
 for k,(f,_,_) in S.items(): assert os.path.exists(f),(k,f)
 HIT={'thud','stamp','stamp2','err','wipe'}; UIK={k for k,(f,_,_) in S.items() if '/uisfx/' in f}
 for p in ['ig','tt']:
@@ -60,7 +63,15 @@ for p in ['ig','tt']:
     # S5a
     b2=c['b2']; a(b2+8,'pop2','bubble'); a(b2+12,'ps1','editor window'); a(c['hard']-2,'err','Render failed'); a(c['hard']-1,'thud','error lands',-2); a(c['hard']+2,'sel2','? appears',-3)
     # S5b
-    a(c['but']-3,'sw4','chat in'); [a(t,'k0' if i%2==0 else 'k1',f'type word {i+1}',-2) for i,t in enumerate(c['promptWords'])]; a(c['and4']-4,'send','send',-6); 
+    a(c['but']-3,'sw4','chat in'); import random; rnd=random.Random(6); PR='make a reel about why Claude runs out of messages'.split(' '); pw=c['promptWords']; lastk=-1
+    for i,w in enumerate(PR):
+        at=pw[i]-1; end=min((pw[i+1] if i+1<len(pw) else pw[i]+14)-1,at+8)
+        if i: a(at-1+rnd.choice([0,0,1]),'key%d'%rnd.choice([2,3,5]),f'space {i}',-3+rnd.choice([-2,0,1]))
+        for j in range(len(w)):
+            t=at+(end-at)*(j+1)/len(w)+rnd.choice([-1,0,0,1])
+            kk=rnd.choice([x for x in range(6) if x!=lastk]); lastk=kk
+            a(int(round(t)),'key%d'%kk,f'type {w} {j+1}',rnd.choice([-3,-2,-1,0,1]))
+    a(c['and4']-5,'key6','enter key',-1); a(c['and4']-4,'click','send click',-2); a(c['and4']-4,'send','send',-6); 
     # S5c
     a(c['and4']+2,'sw5','phone + checklist in'); a(c['and4']+6,'pop3','checklist')
     for i,t in enumerate([c['records'],c['animates'],c['renders'],c['file']]): a(t,'tick' if i%2 else 'tick2',f'step {i+1} done')

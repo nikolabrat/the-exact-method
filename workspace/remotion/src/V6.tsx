@@ -293,7 +293,7 @@ const Scene1: React.FC<{f: number; c: CU}> = ({f, c}) => {
           </div>
         );
       })}
-      <Phone x={410} y={lerp(930, 480, phoneUp)} w={260} s={1} rot={lerp(0, -2, phoneUp)} o={Math.min(1, phoneUp * 6)}>
+      <Phone x={410} y={lerp(700, 480, phoneUp)} w={260} s={1} rot={lerp(0, -2, phoneUp)} o={Math.min(1, phoneUp * 6)}>
         {covers.map((src, k) => <Cover key={k} src={src} style={{opacity: shot(k)}} />)}
       </Phone>
       {/* "like this one" ring */}
@@ -387,7 +387,7 @@ const Scene3: React.FC<{f: number; c: CU}> = ({f, c}) => {
           <svg viewBox="0 0 40 40" width={48} height={48}><path d="M8 21 L17 30 L33 11" stroke={C.ink} strokeWidth={6} fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
         </div>
       ))}
-      <Pill x={540} y={1160} bg={C.red} fg="#fff" size={36} o={x > 0.5 ? 1 : 0} s={lerp(1.3, 1, r(f, c.video + 4, c.video + 12))}>NOT AI-GENERATED</Pill>
+      <Pill x={540} y={1140} bg={C.red} fg="#fff" size={36} o={x > 0.5 ? 1 : 0} s={lerp(1.3, 1, r(f, c.video + 4, c.video + 12))}>NOT AI-GENERATED</Pill>
     </div>
   );
 };
@@ -404,18 +404,18 @@ const Scene4: React.FC<{f: number; c: CU}> = ({f, c}) => {
   const strikes = [0, 1, 2, 3, 4].map((k) => r(f, lerp(c.list_, c.using + 4, k / 4), lerp(c.list_, c.using + 4, k / 4) + 8, IO));
   return (
     <div style={{opacity: sc.o}}>
-      <Bubble x={50} y={410} w={900} tag="1 FIRST" small="you might think" big="it looks like AI slop" o={bub} dy={(1 - bub) * 30} q={r(f, c.think, c.think + 8)} />
-      <div style={{position: 'absolute', inset: 0, transformOrigin: '190px 951px', transform: `translateX(${350 * (1 - card)}px) scale(1.25)`}}>
-      <Phone x={60} y={720} w={260} o={ph} s={lerp(0.96, 1, ph)} rot={-2}>
+      <Bubble x={50} y={320} w={900} tag="1 FIRST" small="you might think" big="it looks like AI slop" o={bub} dy={(1 - bub) * 30} q={r(f, c.think, c.think + 8)} />
+      <div style={{position: 'absolute', inset: 0, transformOrigin: '190px 910px', transform: `translateX(${350 * (1 - card)}px) scale(1.2)`}}>
+      <Phone x={60} y={678} w={260} o={ph} s={lerp(0.96, 1, ph)} rot={-2}>
         <Cover src="v6/n10-cover.jpg" />
       </Phone>
-      <svg width={400} height={600} style={{position: 'absolute', left: 0, top: 640, overflow: 'visible', opacity: 1 - r(f, c.doesnt, c.doesnt + 6)}}>
+      <svg width={400} height={600} style={{position: 'absolute', left: 0, top: 598, overflow: 'visible', opacity: 1 - r(f, c.doesnt, c.doesnt + 6)}}>
         {[[150, 200, 44, c.think + 8], [215, 330, 40, c.think + 15], [120, 470, 46, c.slop - 8]].map(([cx, cy, rr, at], k) => (
           <ellipse key={k} cx={cx} cy={cy} rx={rr} ry={rr * 0.8} fill="none" stroke={C.red} strokeWidth={6} pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - r(f, at, at + 9, IO)} transform={`rotate(-12 ${cx} ${cy})`} />
         ))}
       </svg>
-      <Pill x={190} y={820} bg={C.red} fg="#fff" size={40} rot={-8} o={sticker} s={lerp(1.5, 1, sticker)}>SLOP?</Pill>
-      <div style={{position: 'absolute', left: 202, top: 1105, width: 64, height: 64, borderRadius: 32, background: C.mint, border: `4px solid ${C.ink}`, opacity: ok, transform: `scale(${lerp(1.3, 1, ok)})`, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+      <Pill x={190} y={778} bg={C.red} fg="#fff" size={40} rot={-8} o={sticker} s={lerp(1.5, 1, sticker)}>SLOP?</Pill>
+      <div style={{position: 'absolute', left: 202, top: 1063, width: 64, height: 64, borderRadius: 32, background: C.mint, border: `4px solid ${C.ink}`, opacity: ok, transform: `scale(${lerp(1.3, 1, ok)})`, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
         <svg viewBox="0 0 40 40" width={38} height={38}><path d="M8 21 L17 30 L33 11" stroke={C.ink} strokeWidth={6} fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
       </div>
       </div>
@@ -655,15 +655,15 @@ const Scene6c: React.FC<{f: number; c: CU}> = ({f, c}) => {
         const bad = flagged ? warn : 0;
         const good = flagged ? fix : 0;
         return (
-          <div key={k} style={{position: 'absolute', left: 44 + col * 250, top: 380 + row * 178, width: 232, height: 162, borderRadius: 14, overflow: 'hidden', border: `5px solid ${bad > 0.5 ? C.red : good > 0.5 ? C.green : C.ink}`, opacity: p, transform: `scale(${lerp(0.9, 1, p)}) translateY(${(1 - p) * 20}px)`, background: C.soft}}>
+          <div key={k} style={{position: 'absolute', left: 44 + col * 250, top: 370 + row * 168, width: 232, height: 154, borderRadius: 14, overflow: 'hidden', border: `5px solid ${bad > 0.5 ? C.red : good > 0.5 ? C.green : C.ink}`, opacity: p, transform: `scale(${lerp(0.9, 1, p)}) translateY(${(1 - p) * 20}px)`, background: C.soft}}>
             <Img src={staticFile(src)} style={{position: 'absolute', left: 0, top: -90, width: '100%', filter: flagged && fix < 0.5 && flag > 0 ? `blur(${3 * flag}px) saturate(${1 - 0.6 * flag})` : undefined}} />
             {bad > 0.5 && <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, background: C.red, color: '#fff', fontFamily: 'Archivo', fontWeight: 900, fontSize: 24, textAlign: 'center', padding: '2px 0'}}>WEAK</div>}
             {good > 0.5 && <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, background: C.green, color: '#fff', fontFamily: 'Archivo', fontWeight: 900, fontSize: 24, textAlign: 'center', padding: '2px 0'}}>FIXED ✓</div>}
           </div>
         );
       })}
-      <Pill x={850} y={1180} bg={C.green} fg="#fff" size={34} o={r(f, c.off - 2, c.off + 4)} s={lerp(1.3, 1, r(f, c.off - 2, c.off + 6))}>12 / 12 frames OK ✓</Pill>
-      <div style={{position: 'absolute', left: 44, top: 928, width: 992, height: 220, background: C.dark, borderRadius: 22, border: `3px solid ${C.ink}`, opacity: tl, transform: `translateY(${(1 - tl) * 40}px)`, overflow: 'hidden'}}>
+      <Pill x={850} y={1150} bg={C.green} fg="#fff" size={34} o={r(f, c.off - 2, c.off + 4)} s={lerp(1.3, 1, r(f, c.off - 2, c.off + 6))}>12 / 12 frames OK ✓</Pill>
+      <div style={{position: 'absolute', left: 44, top: 880, width: 992, height: 220, background: C.dark, borderRadius: 22, border: `3px solid ${C.ink}`, opacity: tl, transform: `translateY(${(1 - tl) * 40}px)`, overflow: 'hidden'}}>
         <div style={{display: 'flex', alignItems: 'center', padding: '14px 24px 0', fontFamily: 'Plex', fontSize: 22, color: '#9d988b'}}>MOTION · v6.mp4<span style={{marginLeft: 'auto', color: warn > 0.5 ? C.red : fix > 0.5 ? C.mint : '#9d988b'}}>{warn > 0.5 ? 'LOW MOTION' : fix > 0.5 ? 'MOTION OK' : 'scanning…'}</span></div>
         <svg viewBox="0 0 992 150" width={992} height={150} style={{position: 'absolute', left: 0, top: 62}}>
           <path d={`M0 90 ${Array.from({length: 48}).map((_, k) => `L${k * 21} ${k > 18 && k < 26 ? lerp(88 + (k % 2) * 4, 90 - Math.sin(k * 2.1) * 40, fix) : 90 - Math.abs(Math.sin(k * 1.3)) * 55}`).join(' ')}`} stroke={C.mint} strokeWidth={5} fill="none" strokeLinejoin="round" />
@@ -696,7 +696,7 @@ const Scene7: React.FC<{f: number; c: CU; ig: boolean}> = ({f, c, ig}) => {
           <svg viewBox="0 0 40 40" style={{width: 42, height: 42}}><path d="M6 20 H32 M22 10 L32 20 L22 30" stroke={C.ink} strokeWidth={4.5} fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
         </div>
       </div>
-      <div style={{position: 'absolute', left: 44, top: 580, width: 992, height: 600, background: C.dark, borderRadius: 24, border: `3px solid ${C.ink}`, opacity: list, transform: `translateY(${(1 - list) * 50}px)`, padding: '24px 28px', boxSizing: 'border-box'}}>
+      <div style={{position: 'absolute', left: 44, top: 580, width: 992, height: 600, background: C.dark, borderRadius: 24, border: `3px solid ${C.ink}`, opacity: list, transform: `translateY(${(1 - list) * -24}px)`, padding: '24px 28px', boxSizing: 'border-box'}}>
         <div style={{fontFamily: 'Archivo', fontWeight: 800, fontSize: 30, color: '#f1eee4'}}>{ig ? 'Comments' : 'Messages'}</div>
         <div style={{marginTop: 20, background: '#3a2f27', borderRadius: 14, padding: '14px 18px', display: 'flex', gap: 16, alignItems: 'center'}}>
           <span style={{width: 46, height: 46, borderRadius: 23, background: C.mint, flex: 'none'}} />
@@ -719,7 +719,7 @@ const Scene7: React.FC<{f: number; c: CU; ig: boolean}> = ({f, c, ig}) => {
 };
 
 // =====================================================================================================
-export const V6: React.FC<{platform: 'ig' | 'tt'}> = ({platform}) => {
+export const V6: React.FC<{platform: 'ig' | 'tt'; hide?: boolean}> = ({platform, hide}) => {
   const f0 = useCurrentFrame();
   const c = CUES[platform];
   const ig = platform === 'ig';
@@ -748,8 +748,8 @@ export const V6: React.FC<{platform: 'ig' | 'tt'}> = ({platform}) => {
       <Scene6c f={f0} c={c} />
       <Scene7 f={f0} c={c} ig={ig} />
       <RenderLog f={fl} total={total} tag={`V6${platform}`} />
-      <Sage f={fs} c={c} mouth={MOUTH[platform]} />
-      <Caption f={fl} ch={CHUNKS[platform]} total={total} />
+      {!hide && <Sage f={fs} c={c} mouth={MOUTH[platform]} />}
+      {!hide && <Caption f={fl} ch={CHUNKS[platform]} total={total} />}
       <Halftone cov={cov} />
     </AbsoluteFill>
   );

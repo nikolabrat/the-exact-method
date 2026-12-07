@@ -746,73 +746,346 @@
 },
 {
 "t": 22.333,
-"label": "type word 1",
-"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/mechanical/typing.mp3",
-"role": "ui",
-"gain_db": -14
+"label": "type make 1",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key3.wav",
+"role": "foley",
+"gain_db": -10
 },
 {
-"t": 22.567,
-"label": "type word 2",
-"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/typing.mp3",
-"role": "ui",
-"gain_db": -14
+"t": 22.4,
+"label": "type make 2",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key0.wav",
+"role": "foley",
+"gain_db": -11
 },
 {
-"t": 22.667,
-"label": "type word 3",
-"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/mechanical/typing.mp3",
-"role": "ui",
-"gain_db": -14
+"t": 22.5,
+"label": "type make 3",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key3.wav",
+"role": "foley",
+"gain_db": -10
+},
+{
+"t": 22.5,
+"label": "type make 4",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key2.wav",
+"role": "foley",
+"gain_db": -9
+},
+{
+"t": 22.5,
+"label": "space 1",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key5.wav",
+"role": "foley",
+"gain_db": -12
+},
+{
+"t": 22.6,
+"label": "type a 1",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key1.wav",
+"role": "foley",
+"gain_db": -8
+},
+{
+"t": 22.633,
+"label": "space 2",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key5.wav",
+"role": "foley",
+"gain_db": -11
+},
+{
+"t": 22.7,
+"label": "type reel 1",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key5.wav",
+"role": "foley",
+"gain_db": -12
+},
+{
+"t": 22.8,
+"label": "type reel 2",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key2.wav",
+"role": "foley",
+"gain_db": -12
+},
+{
+"t": 22.8,
+"label": "type reel 3",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key4.wav",
+"role": "foley",
+"gain_db": -10
+},
+{
+"t": 22.867,
+"label": "space 3",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key5.wav",
+"role": "foley",
+"gain_db": -12
 },
 {
 "t": 22.9,
-"label": "type word 4",
-"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/typing.mp3",
-"role": "ui",
+"label": "type reel 4",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key0.wav",
+"role": "foley",
+"gain_db": -11
+},
+{
+"t": 22.9,
+"label": "type about 1",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key1.wav",
+"role": "foley",
+"gain_db": -8
+},
+{
+"t": 22.967,
+"label": "type about 2",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key3.wav",
+"role": "foley",
+"gain_db": -9
+},
+{
+"t": 23.033,
+"label": "type about 3",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key5.wav",
+"role": "foley",
+"gain_db": -8
+},
+{
+"t": 23.033,
+"label": "type about 4",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key2.wav",
+"role": "foley",
+"gain_db": -11
+},
+{
+"t": 23.133,
+"label": "space 4",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key2.wav",
+"role": "foley",
 "gain_db": -14
 },
 {
 "t": 23.167,
-"label": "type word 5",
-"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/mechanical/typing.mp3",
-"role": "ui",
+"label": "type about 5",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key3.wav",
+"role": "foley",
+"gain_db": -10
+},
+{
+"t": 23.2,
+"label": "type why 1",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key0.wav",
+"role": "foley",
+"gain_db": -8
+},
+{
+"t": 23.3,
+"label": "type why 2",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key3.wav",
+"role": "foley",
+"gain_db": -11
+},
+{
+"t": 23.333,
+"label": "space 5",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key5.wav",
+"role": "foley",
 "gain_db": -14
 },
 {
+"t": 23.367,
+"label": "type Claude 1",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key1.wav",
+"role": "foley",
+"gain_db": -11
+},
+{
 "t": 23.4,
-"label": "type word 6",
-"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/typing.mp3",
-"role": "ui",
+"label": "type why 3",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key4.wav",
+"role": "foley",
+"gain_db": -11
+},
+{
+"t": 23.433,
+"label": "type Claude 2",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key3.wav",
+"role": "foley",
+"gain_db": -8
+},
+{
+"t": 23.5,
+"label": "type Claude 3",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key2.wav",
+"role": "foley",
+"gain_db": -9
+},
+{
+"t": 23.567,
+"label": "type Claude 4",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key3.wav",
+"role": "foley",
+"gain_db": -11
+},
+{
+"t": 23.633,
+"label": "type Claude 5",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key0.wav",
+"role": "foley",
+"gain_db": -11
+},
+{
+"t": 23.667,
+"label": "type Claude 6",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key5.wav",
+"role": "foley",
+"gain_db": -9
+},
+{
+"t": 23.667,
+"label": "space 6",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key3.wav",
+"role": "foley",
 "gain_db": -14
 },
 {
 "t": 23.733,
-"label": "type word 7",
-"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/mechanical/typing.mp3",
-"role": "ui",
-"gain_db": -14
+"label": "type runs 1",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key4.wav",
+"role": "foley",
+"gain_db": -9
+},
+{
+"t": 23.833,
+"label": "type runs 2",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key3.wav",
+"role": "foley",
+"gain_db": -12
+},
+{
+"t": 23.867,
+"label": "type runs 3",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key4.wav",
+"role": "foley",
+"gain_db": -10
+},
+{
+"t": 23.9,
+"label": "space 7",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key5.wav",
+"role": "foley",
+"gain_db": -12
 },
 {
 "t": 23.933,
-"label": "type word 8",
-"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/typing.mp3",
-"role": "ui",
-"gain_db": -14
+"label": "type runs 4",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key0.wav",
+"role": "foley",
+"gain_db": -11
 },
 {
-"t": 24.033,
-"label": "type word 9",
-"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/mechanical/typing.mp3",
-"role": "ui",
-"gain_db": -14
+"t": 23.933,
+"label": "type out 2",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key0.wav",
+"role": "foley",
+"gain_db": -8
 },
 {
-"t": 24.167,
-"label": "type word 10",
-"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/typing.mp3",
-"role": "ui",
-"gain_db": -14
+"t": 23.967,
+"label": "type out 1",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key4.wav",
+"role": "foley",
+"gain_db": -11
+},
+{
+"t": 23.967,
+"label": "type out 3",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key3.wav",
+"role": "foley",
+"gain_db": -8
+},
+{
+"t": 23.967,
+"label": "space 8",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key2.wav",
+"role": "foley",
+"gain_db": -12
+},
+{
+"t": 24.1,
+"label": "type of 1",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key2.wav",
+"role": "foley",
+"gain_db": -8
+},
+{
+"t": 24.133,
+"label": "type of 2",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key4.wav",
+"role": "foley",
+"gain_db": -9
+},
+{
+"t": 24.133,
+"label": "space 9",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key3.wav",
+"role": "foley",
+"gain_db": -12
+},
+{
+"t": 24.2,
+"label": "type messages 1",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key3.wav",
+"role": "foley",
+"gain_db": -9
+},
+{
+"t": 24.2,
+"label": "type messages 2",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key4.wav",
+"role": "foley",
+"gain_db": -9
+},
+{
+"t": 24.233,
+"label": "type messages 3",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key3.wav",
+"role": "foley",
+"gain_db": -10
+},
+{
+"t": 24.267,
+"label": "type messages 4",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key1.wav",
+"role": "foley",
+"gain_db": -8
+},
+{
+"t": 24.333,
+"label": "type messages 5",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key5.wav",
+"role": "foley",
+"gain_db": -10
+},
+{
+"t": 24.333,
+"label": "type messages 6",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key3.wav",
+"role": "foley",
+"gain_db": -9
+},
+{
+"t": 24.367,
+"label": "type messages 7",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key2.wav",
+"role": "foley",
+"gain_db": -8
+},
+{
+"t": 24.367,
+"label": "type messages 8",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key5.wav",
+"role": "foley",
+"gain_db": -9
 },
 {
 "t": 24.733,
@@ -825,6 +1098,24 @@
 0.4
 ],
 "anchor": "start"
+},
+{
+"t": 24.733,
+"label": "enter key",
+"file": "/home/claude/the-exact-method/workspace/reels/v6sfx/keys/key6.wav",
+"role": "foley",
+"gain_db": -10
+},
+{
+"t": 24.767,
+"label": "send click",
+"file": "/root/sfx-library/openverse-cc0/mouse_click/mouse_click_mouse-click_69f154e0.mp3",
+"role": "foley",
+"gain_db": -12,
+"slice": [
+0,
+0.3
+]
 },
 {
 "t": 24.767,
