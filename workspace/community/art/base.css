@@ -1,0 +1,11 @@
+body{width:1084px;height:576px;background:#F1EEE4;position:relative;overflow:hidden;font-family:A;color:#1F1D1A}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#E2DDD0 1px,transparent 1px),linear-gradient(90deg,#E2DDD0 1px,transparent 1px);background-size:36px 36px;opacity:.7}
+h2{position:absolute;left:64px;top:52px;font-family:N;font-weight:700;font-size:58px;letter-spacing:-1.5px;line-height:1}
+h2 span{color:#D9534A}
+.card{position:absolute;background:#FCFBF7;border:2px solid #1F1D1A;border-radius:10px;box-shadow:6px 6px 0 #1F1D1A;padding:22px 24px}
+.card b{font-family:N;font-size:34px;font-weight:700;display:block;line-height:1.05}
+.card i{font-style:normal;font-size:19px;font-weight:600;color:#5b564c;display:block;margin-top:10px;line-height:1.3}
+.num{font-family:M;font-size:18px;background:#1F1D1A;color:#FCFBF7;padding:4px 10px;border-radius:5px;display:inline-block;margin-bottom:12px}
+.tape{position:absolute;top:-14px;left:50%;margin-left:-40px;width:80px;height:26px;background:#F2B632;opacity:.9;transform:rotate(-4deg)}
+.arrow{position:absolute;font-family:N;font-size:54px;font-weight:700;color:#D9534A}
+.foot{position:absolute;left:64px;bottom:40px;font-size:22px;font-weight:600}
