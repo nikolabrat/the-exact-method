@@ -1,0 +1,9 @@
+Comment VIDEO and I'll send you The Video Brief: the brief template and the skills this Reel was made with, including no-slop-motion.
+
+Every scene here is code, built by Claude in Remotion and voiced with ElevenLabs. No AI video model.
+
+1. Type one line
+2. Claude writes the script, records the voice, animates every scene and renders it
+3. It checks its own frames before you see anything
+
+#claudeai #remotion #aivideo
