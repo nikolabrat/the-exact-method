@@ -1,0 +1,7 @@
+01|Your Claude Code limit runs out because Opus does every step, even the easy ones.
+02|There's a built-in fix most people never turn on. It's called advisor.
+03|Sonnet does the everyday work: reading files, running tests, small edits.
+04|When it hits something hard, like a plan or a bug it can't crack, it asks Opus, then gets back to work.
+05|Opus still makes the hard calls. It just stops doing the chores. Type slash model sonnet, then slash advisor opus.
+06ig|For the full setup, comment LIMIT.
+06tt|For the full setup, DM me LIMIT.

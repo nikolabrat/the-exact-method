@@ -1,0 +1,5 @@
+Comment LIMIT and I'll send you The Limit Fix: the Sonnet main + /advisor opus setup from this video (section 04), plus the other ways to stretch your Claude Code limit.
+
+Claude Code runs on Opus by default, so every step, even the easy ones, uses your fastest-draining model. Make Sonnet your main model and turn on the advisor: Sonnet does the routine work and asks Opus when a plan or a stubborn bug gets hard (Claude Code docs, 8 Dec).
+
+#claudecode #claudeai #anthropic
