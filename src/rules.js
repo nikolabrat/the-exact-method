@@ -29,6 +29,7 @@ export const POINTERS = [
   { kw: "NARROW", contains: "which ai should i pay for", text: "The three prompts from the video are in section 03, The Three-Prompt Template (page 4), ready to copy. Put your own jobs and budget into prompt two, and turn web search on first so it prices from today, not from memory." },
   { kw: "NARROW", contains: "first 100 visitors", text: "The three prompts from the video are in section 03, The Three-Prompt Template (page 4), ready to copy. Put your own limits (time a day, budget, followers) into prompt two, and turn web search on before you start." },
   { kw: "NARROW", text: "The three prompts from the video are written out word for word, ready to copy." },
+  { kw: "LIMIT", contains: "advisor", text: "The setup from the video is in section 04, Sonnet main + /advisor opus (page 5): the two commands, how to turn it off, and the pairing rule. Section 06 (page 6) has the fine print." },
   { kw: "LIMIT", text: "The setup from the video is in section 03, The Setup (page 3): a ready-to-paste Haiku helper file for the chores. Section 06 (page 6) has the fine print on the 90% price." },
 ];
 
