@@ -9,6 +9,7 @@ for (const kw of KEYWORDS) for (const c of caps) {
   const errs = [];
   if (!f.url || !/^https:\/\/theexactmethod\.gumroad\.com\/l\//.test(f.url)) errs.push("button url not a Gumroad product");
   if (!f.btn) errs.push("no button title");
+  if (!f.lab || !/^https:\/\/www\.skool\.com\/the-exact-lab-8575\/about$/.test(f.lab.url) || !f.lab.btn || f.lab.btn.length > 20) errs.push("Lab button missing/invalid");
   if (/https?:\/\//.test(f.text) || /https?:\/\//.test(f.pre || "")) errs.push("link in text");
   if (f.text.length > 640) errs.push(`text ${f.text.length} > 640`);
   if ((f.pre || "").length > 1000) errs.push("pre > 1000");

@@ -101,7 +101,13 @@ export const NOT_FOLLOWING_TEXT = "I can't see the follow yet 👀\n\nTap Follow
 // PROMPT first sends the prompt itself as plain text (`pre`), then the button card for the pack.
 // Returns {pre?, text, url, btn}. test/final.mjs checks every keyword and pointer against this rule.
 export const PACK = { name: "20 Zero-Ambiguity Prompts", link: "https://theexactmethod.gumroad.com/l/aoyxea" };
+// The Exact Lab (Skool): second button + one line on every final card.
+export const LAB = { link: "https://www.skool.com/the-exact-lab-8575/about", btn: "Weekly AI setups", line: "Want a new tested setup every week? Join The Exact Lab (free to join)." };
 export function finalMessage(kw, caption) {
+  const f = baseFinal(kw, caption);
+  return { ...f, text: `${f.text}\n\n${LAB.line}`, lab: { url: LAB.link, btn: LAB.btn } };
+}
+function baseFinal(kw, caption) {
   if (kw === "PROMPT") { const ps = promptSet(caption); return { pre: ps.text, text: ps.final, url: PACK.link, btn: BTN.pack }; }
   const g = GUIDES[kw];
   const cap = (caption || "").toLowerCase();
