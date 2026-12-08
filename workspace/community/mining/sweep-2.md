@@ -58,11 +58,11 @@ Only 4 found, not 5. Hive Index pages are snapshots (7 Dec for the first).
 
 ### B2. Bulgarian short variant. Where: second BG group, or a group with strict rules (drop the last line if links are banned)
 ```
-Малък трик за автоматични ДМ-и в Instagram: не слагай линка в първото съобщение. Прати кратко съобщение с бутон, линкът идва след натискане. При мен така няма ограничения от Instagram от 25 ноември.
+Малък трик за автоматични ДМ-и в Instagram: не слагай линка в първото съобщение. Прати кратко съобщение с бутон, линкът идва след натискане. Моят бот работи така от 25 ноември и досега няма ограничения от Instagram.
 
 Ботът е безплатен, правен с Claude, без код. Ако искате да ви покажа как, пишете.
 
-Правя и безплатна общност за такива setup-и: https://www.skool.com/the-exact-lab-8575/about
+Направих и общност за такива setup-и (влизането е безплатно): https://www.skool.com/the-exact-lab-8575/about
 ```
 
 ### B3. English post. Where: AI Tools Tips and Tricks, or AI Assistants & Agents Community (one group, after reading rules)
