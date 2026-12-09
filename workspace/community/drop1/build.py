@@ -10,6 +10,7 @@ FOOT = 'The Exact Lab · Drop 1 · 7 Dec 2026'
 def inline(t):
     t = E(t)
     t = re.sub(r'`([^`]+)`', r'<code>\1</code>', t)
+    t = re.sub(r'(https://[^\s<]+[^\s<.,)])', r'<a href="\1">\1</a>', t)
     t = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t)
     t = re.sub(r'(?<![\w*])\*([^*]+)\*(?!\w)', r'<i>\1</i>', t)
     return t
@@ -23,7 +24,7 @@ def render(md):
             out.append(f'<h1>{inline(l[2:])}</h1>')
         elif l.startswith('## '):
             m = re.match(r'(\d+)\. (.*)', l[3:])
-            out.append(f'<h2><i>{m.group(1)}</i>{inline(m.group(2))}</h2>' if m else f'<h2>{inline(l[3:])}</h2>')
+            out.append(f'<h2><i>{m.group(1)}</i>{inline(m.group(2))}</h2>' if m else (f'<h2 style="break-before:page">{inline(l[3:])}</h2>' if 'guide stops' in l else f'<h2>{inline(l[3:])}</h2>'))
         elif l.startswith('```'):
             i += 1; buf = []
             while not lines[i].startswith('```'): buf.append(lines[i]); i += 1
@@ -87,12 +88,14 @@ li { font-size: 11.5pt; line-height: 1.5; color: #262320; margin: 0 0 6pt }
 .bx { flex: none; width: 14pt; height: 14pt; border: 1.25pt solid #2b5d4c; margin-top: 3pt }
 """
 
-FILES = [('how-it-works', '1 How it works'), ('prompts', '2 Prompts'), ('steps', '3 Steps')]
+FILES = [('how-it-works', '1 How it works'), ('prompts', '2 Prompts'), ('steps', '3 Steps'),
+         ('how-it-works-gumroad', 'Your Own Comment-to-DM Bot - How It Works')]
+FOOTS = {'how-it-works-gumroad': 'The Exact Lab · free guide · 9 Dec 2026'}
 
 def main():
     out = HERE / 'pdf'; (out / 'preview').mkdir(parents=True, exist_ok=True)
-    foot = (f'<div style="width:100%;font-family:Liberation Serif,serif;font-size:9pt;color:#9c9589;padding:0 0.95in;'
-            f'display:flex;justify-content:space-between"><span>{FOOT}</span><span class="pageNumber"></span></div>')
+    mk = lambda F: (f'<div style="width:100%;font-family:Liberation Serif,serif;font-size:9pt;color:#9c9589;padding:0 0.95in;'
+            f'display:flex;justify-content:space-between"><span>{F}</span><span class="pageNumber"></span></div>')
     with sync_playwright() as pw:
         br = pw.chromium.launch(executable_path=BROWSER)
         for fn, name in FILES:
@@ -100,7 +103,7 @@ def main():
             doc = f'<!doctype html><html><head><meta charset="utf-8"><title>{name}</title><style>{CSS}</style></head><body>{body}</body></html>'
             pg = br.new_page(); pg.set_content(doc)
             pg.pdf(path=str(out / f'{name}.pdf'), width='8.5in', height='11in', print_background=True,
-                   display_header_footer=True, header_template='<div></div>', footer_template=foot,
+                   display_header_footer=True, header_template='<div></div>', footer_template=mk(FOOTS.get(fn, FOOT)),
                    margin=dict(top='0.85in', bottom='0.95in', left='0.95in', right='0.95in'))
     import fitz
     for fn, name in FILES:

@@ -15,7 +15,7 @@ Under the comment, the bot also posts a short reply like "Check your DMs".
 
 ## What it replaces
 
-Tools like ManyChat do this for you and charge by the number of contacts. On 7 Dec 2026 ManyChat's pricing page showed a free plan (up to 1,000 contacts) and a Pro plan "from $15 a month". The price rises as your contact list grows. Source: manychat.com/pricing. Prices change, so check the page before you decide.
+Tools like ManyChat do this for you and charge by how many people you talk to each month. On 9 Dec 2026, ManyChat's plans for new accounts (made on or after 2 March 2026) were: Free for up to 25 active contacts a month (people who interact with your automations), Essential $17 a month ($14 a month if you pay yearly) for 250, and Pro $39 a month ($29 a month if you pay yearly) for 2,500. Each extra contact costs more. Accounts made before 2 March 2026 may still be on ManyChat's older plans. Source: manychat.com/pricing. Prices change, so check the page before you decide.
 
 Our bot does one job: a keyword comment gets a DM. It has no drag-and-drop builder and no mass messages. You own it, and at small size it costs nothing.
 
