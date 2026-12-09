@@ -124,9 +124,8 @@ const Brick: React.FC<{f: number; poses: [number, string][]; mouth: number[]; T:
   const pop = i > 0 && d < 6 ? 0.03 * (1 - d / 6) : 0;
   const breathe = Math.sin((2 * Math.PI * f * 4) / T + 1.3);
   const lv = f >= T - 3 ? 0 : mouth[f] ?? 0;
-  // a talking line in a pose without talking frames falls back to the standing pose
-  const pose = lv > 0 && !BAV[p] ? 'brick' : p;
-  const src = `brick/png/${lv === 0 ? pose : (BAV[pose] ?? BAV.brick)[lv === 1 ? 0 : 1]}.png`;
+  // only poses with real talking frames move the mouth; no per-frame pose swapping
+  const src = `brick/png/${lv === 0 || !BAV[p] ? p : BAV[p][lv === 1 ? 0 : 1]}.png`;
   const c = close > 0;
   const H = c ? 2350 : 1010, Wd = (H * 848) / 1264; // wide / close-up height of the 848x1264 canvas
   const cx = c ? 540 : 812, top = c ? 1060 : 1112;
@@ -510,7 +509,7 @@ export const M1: React.FC<{platform: 'ig' | 'tt'; scan?: boolean; cover?: boolea
   ];
   const sPoses: [number, SPose][] = [[0, 's-finger'], [s['03'] - 3, 'sage'], [s['04'] - 3, 's-check'], [s['06'] - 3, 's-finger'], [s['07'] - 3, 's-check'], [s['09'] - 3, 's-sigh'], [s['10'] - 3, 's-check'], [s['12'] - 3, 's-finger'], [s['14'] - 3, 'sage'], [LS, 's-finger']];
   const CL = e.close;
-  const bPoses: [number, string][] = [[0, 'b-arms'], [CL[0][0], 'b-shock'], [CL[0][1], 'b-arms'], [CL[1][0], 'brick'], [CL[1][1], 'b-think'], [s['09'] - 3, 'b-facepalm'], [e.fix9[0], 'b-hips'], [CL[2][0], 'b-think'], [CL[2][1], 'b-think'], [e.zero, 'b-shock'], [CL[3][0], 'brick'], [CL[3][1], 'b-phone'], [LS, 'b-arms']];
+  const bPoses: [number, string][] = [[0, 'b-arms'], [CL[0][0], 'brick'], [CL[0][1], 'b-arms'], [CL[1][0], 'brick'], [CL[1][1], 'b-think'], [s['09'] - 3, 'b-facepalm'], [e.fix9[0], 'b-hips'], [CL[2][0], 'brick'], [CL[2][1], 'b-think'], [e.zero, 'b-shock'], [CL[3][0], 'brick'], [CL[3][1], 'b-phone'], [LS, 'b-arms']];
   const bubbles: [string, string][] = [['02', 'WAIT…'], ['05', 'NOT A CODER?'], ['11', '$ / MONTH?'], ['13', 'ONE JOB.']];
   return (
     <AbsoluteFill style={{background: C.paper, backgroundImage: scan ? undefined : `radial-gradient(${C.rule} 2.2px, transparent 2.6px)`, backgroundSize: '40px 40px', overflow: 'hidden'}}>
