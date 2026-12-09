@@ -2,7 +2,7 @@
 // A comment qualifies when its text contains one of KEYWORDS as a whole word (case-insensitive).
 // If several appear, the first one in the text wins.
 
-export const KEYWORDS = ["NARROW", "PLAIN", "VIDEO", "METHOD", "PROMPT", "LIMIT"];
+export const KEYWORDS = ["NARROW", "PLAIN", "VIDEO", "METHOD", "PROMPT", "LIMIT", "BOT"];
 
 export const GUIDES = {
   NARROW: { name: "The Narrowing Method", link: "https://theexactmethod.gumroad.com/l/bwydhs" },
@@ -10,6 +10,7 @@ export const GUIDES = {
   PLAIN: { name: "Plain Voice", link: "https://theexactmethod.gumroad.com/l/vxwyul" },
   VIDEO: { name: "The Video Brief", link: "https://theexactmethod.gumroad.com/l/atnqas" },
   LIMIT: { name: "The Limit Fix", link: "https://theexactmethod.gumroad.com/l/xjvwrn" },
+  BOT: { name: "Your Own Comment-to-DM Bot: How It Works", link: "https://theexactmethod.gumroad.com/l/qylpo" },
 };
 
 // Pointer line: where in the PDF the thing the Reel promised is. First match wins.
@@ -31,6 +32,7 @@ export const POINTERS = [
   { kw: "NARROW", text: "The three prompts from the video are written out word for word, ready to copy." },
   { kw: "LIMIT", contains: "advisor", text: "The setup from the video is in section 04, Sonnet main + /advisor opus (page 5): the two commands, how to turn it off, and the pairing rule. Section 06 (page 6) has the fine print." },
   { kw: "LIMIT", text: "The setup from the video is in section 03, The Setup (page 3): a ready-to-paste Haiku helper file for the chores. Section 06 (page 6) has the fine print on the 90% price." },
+  { kw: "BOT", text: "What broke for us, with the fix for each of the 11 problems, starts at the bottom of page 2 and runs onto page 3. What it costs is on page 2, and the ManyChat price comparison is on page 1." },
 ];
 
 export const PROMPT_TEXT = `Here are both prompts, word for word. Run them in order, in the same chat:
@@ -84,6 +86,7 @@ export const WHAT = {
   VIDEO: "the brief, the prompts and the skills from the video",
   PROMPT: "both prompts from the video, word for word",
   LIMIT: "the setup from the video, a ready-to-paste Haiku helper file",
+  BOT: "how the bot works, what it costs and what broke, in 5 pages",
 };
 
 export const BTN = { send: "Send it 📩", following: "I'm following ✅", followingAgain: "Done, following ✅", guide: "Get the guide", pack: "Get the pack" };
