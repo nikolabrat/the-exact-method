@@ -20,6 +20,6 @@ def cut(src, dst):
     out=np.dstack([a.astype(np.uint8),alpha]); Image.fromarray(out,'RGBA').save(dst)
 import glob,os
 os.makedirs(D+'png',exist_ok=True)
-for f in sorted(glob.glob(D+'*.jpg')+glob.glob(D+'gen/*.png')):
+for f in sorted(glob.glob(D+'*.jpg')+glob.glob(D+'gen/*.jpg')):
     n=os.path.splitext(os.path.basename(f))[0]
     cut(f,D+'png/'+n+'.png'); print(n)
