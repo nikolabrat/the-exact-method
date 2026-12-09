@@ -1,0 +1,15 @@
+01|Claude just killed ManyChat.
+02|Wait. The DM bot?
+03|Yep. For comment-to-DM, anyway. Mine runs for free.
+04|Someone comments a word under my Reel, and about twenty seconds later my own bot sends them the link.
+05|Okay, but I'm not a coder.
+06|Neither am I. Claude wrote every line.
+07|Step one. Tell Claude: build me an Instagram comment-to-DM bot on Cloudflare's free plan.
+08|Step two. Make a free Meta app and paste its token into Cloudflare.
+09|This is where eleven things broke for me. I wrote down every fix.
+10|Step three. Add your keyword and your link. Done.
+11|And what does it cost every month?
+12|ManyChat's free plan stops at twenty-five people a month. Pro is thirty-nine dollars. Mine is zero.
+13|Don't pay every month for one simple job.
+14ig|Comment BOT and my bot will send you how it works, plus everything that broke.
+14tt|DM me BOT and my bot will send you how it works, plus everything that broke.

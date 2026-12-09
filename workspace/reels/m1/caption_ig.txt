@@ -1,0 +1,9 @@
+Comment BOT and I'll send you how my comment-to-DM bot works, what it costs and the 11 things that broke while I built it (free, 5 pages).
+
+ManyChat's free plan covers 25 people a month and Pro is $39 a month (new accounts, Dec 2026). Mine runs on Cloudflare's free plan, and Claude wrote the code.
+
+1. Ask Claude to build the bot
+2. Make a free Meta app and paste its token into Cloudflare
+3. Add your keyword and your link
+
+#claudeai #instagramautomation #dmautomation
