@@ -23,6 +23,6 @@ for p in ['ig','tt']:
     E['st10']=s['10']; E['kw10']=w('10','keyword'); E['link10']=w('10','link'); E['done']=w('10','done')
     E['free12']=w('12','free'); E['p25']=w('12','twenty'); E['p39']=w('12','thirty'); E['zero']=w('12','zero')
     b=w('14','bot'); E['keys14']=[b,b+3,b+6]; E['send14']=b+10; E['dm14']=w('14','how'); E['ev14']=w('14','everything')
-    E['close']=[[L[i]['start']-5,L[i]['end']+3] for i in ['02','05','11','13']]
+    nxt={'02':'03','05':'06','11':'12','13':'14'}; E['close']=[[L[i]['start']-2,max(L[i]['end']+3,L[nxt[i]]['start']-4)] for i in ['02','05','11','13']]
     json.dump(E,open(R+f'm1events_{p}.json','w'))
     print(p,{k:v for k,v in E.items() if k not in('keys7','s')})

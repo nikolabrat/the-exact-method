@@ -9,14 +9,14 @@ S={'beam':ov('whoosh','digital-whoosh-soft',[0,0.6],-12),'shatter':ov('paper_sta
  'impact':el('v6-thud.mp3',-11,[0,0.5]),'stamp':ov('stamp','thump',[0,0.3],-12),'stamp2':el('stamp.wav',-12),'k6w':ov('drop','knock-on-door',[0,0.35],-9),'k1w':ov('drop','wood-knock-clean',[0,0.3],-13),'k2w':ov('drop','pint-glass',[0,0.4],-13),'k3w':ov('tap','bullet',[0,0.3],-14),'k4w':ui('purchase','soft',-16),'k5w':ui('snap','organic',-16),
  'stampbig':el('v6-thud.mp3',-9,[0,0.6]),
  'pw1':ov('paper_slide','paper-slide-wav',[0,0.4],-19),'pw2':ov('paper_flip','page-turn-02',[0,0.4],-19),'pw3':ov('paper_slide','sliding-envelope',[0,0.4],-19),'pw4':ov('paper_flip','page-turn-1_',[0,0.4],-19),'pw5':ov('paper_slide','paper-slide_7092',[0,0.4],-19),
- 'pin':ov('whoosh','swing-1-9',[0,0.35],-16),'pout':ov('swish','swish-5',[0,0.35],-17),
+ 'pin':ov('whoosh','swing-1-9',[0,0.22],-14),'pout':ov('swish','swish-5',[0,0.35],-17),
  'bubble':ov('pop','brush-wav',[0,0.4],-15),'coin':el('pop.wav',-15),'pop2':ov('pop','brush2-wav',[0,0.4],-16),
  'pill':ui('badge','soft',-19),'pill2':ui('badge','glass',-20),'tick':ui('check','soft',-19),'chip':ui('progress-step','soft',-19),
  'ding':ui('progress-step','glass',-17),'ping':ov('notification','ping-wav',[0,0.6],-17),'tap':ui('press','glass',-18),'click':ov('mouse_click','mouse-click_69f154e0',[0,0.3],-13),
  'send':ui('send','glass',-14),'open':ui('open','soft',-17),'paste':ui('paste','soft',-16),'card':ov('paper_flip','page-turn-04',[0,0.5],-15),
  'po1':ov('swish','funny-swish',[0,0.35],-17),'po2':ov('swish','bamboo',[0,0.35],-18),'po3':ui('swipe','organic',-16),'bu1':ui('select','soft',-16),'bu2':ui('select','glass',-17),'bu3':ui('select','organic',-16),
  'e2':ui('error','organic',-20,[0,0.09]),'e3':ui('error','glass',-20,[0,0.09]),'e4':ui('snap','rubber',-20,[0,0.09]),'o1':ui('check','glass',-18,[0,0.18]),'o2':ui('check','soft',-18,[0,0.18]),'o3':ui('check','minimal',-18,[0,0.18]),'bar3b':ov('swish','bamboo',[0,0.4],-17),
- 'pi1':ov('whoosh','wooden-stick',[0,0.35],-16),'pi2':ov('whoosh','digital-whoosh-soft',[0,0.35],-18),'pi3':ui('swipe','soft',-16),'t1':ui('check','organic',-28),'t2':ui('check','minimal',-28),'t3':ui('progress-step','soft',-29),
+ 'pi1':ov('whoosh','wooden-stick',[0,0.22],-14),'pi2':ov('whoosh','digital-whoosh-soft',[0,0.22],-15),'pi3':ui('swipe','soft',-14),'t1':ui('check','organic',-28),'t2':ui('check','minimal',-28),'t3':ui('progress-step','soft',-29),
  'tbed0':ov('keyboard','typing',[0,1.4],-22),'tbed1':ov('keyboard','typing',[1.4,1.4],-22),
  'tmr':ui('tick','soft',-27) if os.path.exists(UI+'soft/tick.mp3') else ui('check','soft',-28),
  'err0':ui('error','soft',-20,[0,0.09]),'err1':ui('blocked','soft',-20,[0,0.09]),'ok':ui('check','organic',-18,[0,0.18]),
@@ -27,7 +27,7 @@ KD=os.path.abspath('keys/')+'/'
 for i in range(7): S['key%d'%i]=(KD+'key%d.wav'%i,None,-12)
 for k,(f,_,_) in S.items(): assert os.path.exists(f),(k,f)
 HIT={'k6w','k1w','k2w','k3w','stamp','stamp2','stampbig','impact'}; UIK={k for k,(f,_,_) in S.items() if '/uisfx/' in f}
-PRI={'open':2,'card':2,'beam':4,'shatter':4,'impact':4,'stamp':4,'stamp2':4,'stampbig':4,'send':3,'ping':3,'ding':3,'loop':3,'pin':3,'pout':3,'bubble':3,'token':3,'tok':3}
+PRI={'pw1':2,'pw2':2,'pw3':2,'pw4':2,'pw5':2,'open':2,'card':2,'beam':4,'shatter':4,'impact':4,'stamp':4,'stamp2':4,'stampbig':4,'send':3,'ping':3,'ding':3,'loop':3,'pin':3,'pout':3,'bubble':3,'token':3,'tok':3}
 for p in ['ig','tt']:
     E=json.load(open(f'../../remotion/src/m1events_{p}.json')); s={int(k):v for k,v in E['s'].items()}; T=E['T']; LS=E['LS']
     C=[]; rnd=random.Random(5)
@@ -44,14 +44,14 @@ for p in ['ig','tt']:
     # scene entries (paper whoosh) + chip tick
     PW=['pw1','pw2','pw3','pw4','pw5']
     for n,i in enumerate([3,4,6,7,8,9,10,12,14]):
-        c(sc(i)-3,PW[n%5],f'scene {i:02d} enters'); 
+        c(sc(i)-(0 if i==6 else 3),PW[n%5],f'scene {i:02d} enters'); 
     for i in range(2,15): c(sc(i),'chip',f'chip label s{i:02d}',-6)
     # close-ups: push in/out, bubbles
     for n,(a,b) in enumerate(E['close']):
-        c(a,['pin','pi1','pi2','pi3'][n],f'close-up {n+1} in'); c(b,['pout','po1','po2','po3'][n],f'close-up {n+1} out')
-    for n,i in enumerate([2,5,11,13]): c(sc(i),['bubble','bu1','bu2','bu3'][n],f'speech bubble {i:02d}')
+        c(a,['pin','pi1','pi2','pi3'][n],f'close-up {n+1} cut in',1); c(b,['pout','po1','po2','po3'][n],f'close-up {n+1} cut out',-3)
+    for n,(a,b) in enumerate(E['close']): c(a+1,['bubble','bu1','bu2','bu3'][n],f'speech bubble {n+1}')
     # 03
-    c(sc(3)-2,'coin','coin pop'); c(E['ctd'],'pill','comment pill'); c(E['free'],'stamp','FREE stamp')
+    c(sc(3)+2,'coin','coin pop'); c(E['ctd'],'pill','comment pill'); c(E['free'],'stamp','FREE stamp')
     # 04
     c(sc(4)+3,'card','phone in',-2); c(E['cmt'],'pop2','comment pop')
     for j in range(3): c(E['cmt']+3*j,'key%d'%rnd.choice([0,1,2,3,4,5]),f'key {j+1}',-1,True)
@@ -59,7 +59,7 @@ for p in ['ig','tt']:
     for j,fr in enumerate(range(E['about'],E['later'],3)): c(fr,['tmr','t1','t2','t3'][j%4],'timer tick',0,True)
     c(E['dmIn'],'ping','DM notification'); c(E['link4'],'tap','button tap')
     # 06
-    c(sc(6)+1,'open','editor window pop'); c(sc(6)+4,'tbed0','typing bed',0,True); c(sc(6)+4+42,'tbed1','typing bed 2',4,True)
+    c(sc(6)+4,'open','editor window pop'); c(sc(6)+4,'tbed0','typing bed',0,True); c(sc(6)+4+42,'tbed1','typing bed 2',4,True)
     c(E['wrote'],'stamp2','WROTE stamp',-2); c(E['wrote']+1,'pill2','Claude badge',-3)
     # 07
     c(E['st7'],'ding','step 1 ding')

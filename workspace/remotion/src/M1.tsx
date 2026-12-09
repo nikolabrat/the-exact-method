@@ -111,7 +111,7 @@ const Sage: React.FC<{f: number; poses: [number, SPose][]; mouth: number[]; T: n
   const lv = f >= T - 3 ? 0 : mouth[f] ?? 0;
   const src = lv === 0 ? `sage/${p}.png` : lv === 1 ? `sage/${p}-mid.png` : `sage/${p}-open.png`;
   return (
-    <div style={{position: 'absolute', left: ax - SMOUTH[p] * k - out * 640, top: top + breathe * 2.5, width: 600, height: H, transformOrigin: `${SMOUTH[p] * k}px ${H * 0.45}px`, transform: `scale(${1 + pop + breathe * 0.004})`}}>
+    <div style={{position: 'absolute', left: ax - SMOUTH[p] * k, opacity: out > 0 ? 0 : 1, top: top + breathe * 2.5, width: 600, height: H, transformOrigin: `${SMOUTH[p] * k}px ${H * 0.45}px`, transform: `scale(${1 + pop + breathe * 0.004})`}}>
       <Img src={staticFile(src)} style={{position: 'absolute', left: 0, top: 0, height: H}} />
     </div>
   );
@@ -127,11 +127,12 @@ const Brick: React.FC<{f: number; poses: [number, string][]; mouth: number[]; T:
   // a talking line in a pose without talking frames falls back to the standing pose
   const pose = lv > 0 && !BAV[p] ? 'brick' : p;
   const src = `brick/png/${lv === 0 ? pose : (BAV[pose] ?? BAV.brick)[lv === 1 ? 0 : 1]}.png`;
-  const Hw = 1010, Hc = 2350; // wide / close-up height of the 848x1264 canvas
-  const H = lerp(Hw, Hc, close), Wd = (H * 848) / 1264;
-  const cx = lerp(812, 540, close), top = lerp(1112, 1060, close);
+  const c = close > 0;
+  const H = c ? 2350 : 1010, Wd = (H * 848) / 1264; // wide / close-up height of the 848x1264 canvas
+  const cx = c ? 540 : 812, top = c ? 1060 : 1112;
+  const punch = c ? close : 1;
   return (
-    <div style={{position: 'absolute', left: cx - Wd / 2, top: top + breathe * 2.5 * (1 - close), width: Wd, height: H, transformOrigin: '50% 20%', transform: `scale(${1 + pop + breathe * 0.004})`}}>
+    <div style={{position: 'absolute', left: cx - Wd / 2, top: top + breathe * 2.5, width: Wd, height: H, transformOrigin: '50% 12%', transform: `scale(${punch * (1 + (c ? 0 : pop)) + breathe * 0.004})`}}>
       <Img src={staticFile(src)} style={{position: 'absolute', left: 0, top: 0, width: Wd, height: H}} />
     </div>
   );
@@ -155,6 +156,21 @@ const Claude: React.FC<{x: number; y: number; d: number; s?: number; spin?: numb
     <span style={{fontSize: d * 0.62, color: C.card, lineHeight: 1, transform: `rotate(${spin}deg)`, fontFamily: 'Archivo'}}>{'✻'}</span>
   </div>
 );
+// comic rays behind the close-up bubble (fills the stage, slow turn)
+const Rays: React.FC<{f: number; a: number}> = ({f, a}) => {
+  const p = r(f, a, a + 6, OUT);
+  const n = 18, R = 900;
+  return (
+    <svg width={1080} height={1100} style={{position: 'absolute', left: 0, top: 380, opacity: 0.55 * p}}>
+      <g transform={`translate(540 360) rotate(${(f - a) * 0.35}) scale(${lerp(0.7, 1, p)})`}>
+        {Array.from({length: n}, (_, i) => {
+          const a0 = (i / n) * Math.PI * 2, a1 = a0 + Math.PI / n;
+          return <path key={i} d={`M0 0 L${Math.cos(a0) * R} ${Math.sin(a0) * R} L${Math.cos(a1) * R} ${Math.sin(a1) * R} Z`} fill={C.rule} />;
+        })}
+      </g>
+    </svg>
+  );
+};
 // speech bubble for Brick's close-ups
 const Bubble: React.FC<{f: number; at: number; text: string; x?: number; y?: number; fs?: number}> = ({f, at, text, x = 560, y = 760, fs = 104}) => {
   if (f < at - 1) return null;
@@ -483,8 +499,9 @@ export const M1: React.FC<{platform: 'ig' | 'tt'; scan?: boolean; cover?: boolea
     [s['14'] - 3, LS, <S14 {...P} />],
   ];
   const closeRanges: [number, number][] = e.close;
-  let close = 0;
-  closeRanges.forEach(([a, b]) => { close = Math.max(close, r(f, a, a + 6, IO) * (1 - r(f, b, b + 6, IO))); });
+  let close = 0; // 0 = wide; >0 = in a close-up (value = punch-in scale)
+  closeRanges.forEach(([a, b]) => { if (f >= a && f < b) close = 1 + 0.07 * (1 - r(f, a, a + 7, OUT)); });
+  const inClose = close > 0;
   const kw = platform === 'ig' ? 'Comment BOT' : 'DM me BOT';
   const chip: [number, string, string][] = [
     [0, 'ManyChat Pro · $39/mo', C.red], [s['03'] - 3, 'My bot · $0', C.mint], [s['04'] - 3, 'Comment → DM', C.mint], [s['06'] - 3, 'No coding', C.orange],
@@ -492,7 +509,8 @@ export const M1: React.FC<{platform: 'ig' | 'tt'; scan?: boolean; cover?: boolea
     [s['12'] - 3, 'Cost per month', C.gold], [s['14'] - 3, kw, C.mint], [LS, 'ManyChat Pro · $39/mo', C.red],
   ];
   const sPoses: [number, SPose][] = [[0, 's-finger'], [s['03'] - 3, 'sage'], [s['04'] - 3, 's-check'], [s['06'] - 3, 's-finger'], [s['07'] - 3, 's-check'], [s['09'] - 3, 's-sigh'], [s['10'] - 3, 's-check'], [s['12'] - 3, 's-finger'], [s['14'] - 3, 'sage'], [LS, 's-finger']];
-  const bPoses: [number, string][] = [[0, 'b-arms'], [s['02'] - 4, 'b-shock'], [s['03'] - 3, 'b-arms'], [s['05'] - 4, 'brick'], [s['06'] - 3, 'b-think'], [s['09'] - 3, 'b-facepalm'], [e.fix9[0], 'b-hips'], [s['11'] - 4, 'b-think'], [e.zero, 'b-shock'], [s['13'] - 4, 'brick'], [s['14'] - 3, 'b-phone'], [LS, 'b-arms']];
+  const CL = e.close;
+  const bPoses: [number, string][] = [[0, 'b-arms'], [CL[0][0], 'b-shock'], [CL[0][1], 'b-arms'], [CL[1][0], 'brick'], [CL[1][1], 'b-think'], [s['09'] - 3, 'b-facepalm'], [e.fix9[0], 'b-hips'], [CL[2][0], 'b-think'], [CL[2][1], 'b-think'], [e.zero, 'b-shock'], [CL[3][0], 'brick'], [CL[3][1], 'b-phone'], [LS, 'b-arms']];
   const bubbles: [string, string][] = [['02', 'WAIT…'], ['05', 'NOT A CODER?'], ['11', '$ / MONTH?'], ['13', 'ONE JOB.']];
   return (
     <AbsoluteFill style={{background: C.paper, backgroundImage: scan ? undefined : `radial-gradient(${C.rule} 2.2px, transparent 2.6px)`, backgroundSize: '40px 40px', overflow: 'hidden'}}>
@@ -502,16 +520,16 @@ export const M1: React.FC<{platform: 'ig' | 'tt'; scan?: boolean; cover?: boolea
       {!scan && <Headline />}
       {scenes.map(([a, b, node], i) => {
         if (f < a - 2 || f >= b + 4) return null;
-        const o = (i === 0 ? 1 : r(f, a - 2, a + 4)) * (1 - r(f, b - 2, b + 4)) * (1 - close);
+        const o = (i === 0 ? 1 : r(f, a - 2, a + 4)) * (1 - r(f, b - 2, b + 4)) * (inClose ? 0 : 1);
         return <div key={i} style={{position: 'absolute', inset: 0, opacity: o, transform: `translateY(${(1 - r(f, a - 2, a + 6, IO)) * (i === 0 ? 0 : 14)}px)`}}>{node}</div>;
       })}
       {f >= LS && <div style={{position: 'absolute', inset: 0, opacity: r(f, LS, T - 1, IO)}}><S01 {...P} f={0} /></div>}
-      {bubbles.map(([id, txt]) => {
-        const l = q.lines.find((x) => x.id === id)!;
-        if (!l || f < l.start - 3 || f > l.end + 10) return null;
-        return <div key={id} style={{opacity: 1 - r(f, l.end + 4, l.end + 10)}}><Bubble f={f} at={l.start} text={txt} /></div>;
+      {bubbles.map(([, txt], k) => {
+        const [a, b] = closeRanges[k];
+        if (f < a || f >= b) return null;
+        return <React.Fragment key={k}><Rays f={f} a={a} /><Bubble f={f} at={a + 1} text={txt} y={720} fs={Math.min(128, Math.floor(840 / (0.72 * txt.length)))} /></React.Fragment>;
       })}
-      {!scan && <Sage f={f} poses={sPoses} mouth={M.S} T={T} out={close} />}
+      {!scan && <Sage f={f} poses={sPoses} mouth={M.S} T={T} out={inClose ? 1 : 0} />}
       {!scan && <Brick f={f} poses={bPoses} mouth={M.B} T={T} close={close} />}
       {!scan && <Caption f={f} q={q} />}
     </AbsoluteFill>
