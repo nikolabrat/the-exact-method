@@ -263,3 +263,5 @@ I post AI workflows like this several times a week. Follow so you don't miss the
 - **Future idea 1: paid community.** Convert free-guide downloaders; new AI workflows early (before they go viral), broken into steps and tested live; at least 1 post/week. Price ~$5/month or less, to discuss.
 - **Future idea 2: "Claude for Business"** (working name). Top-priced product (~$500+, price TBD): a tested system that turns Claude into an employee for online businesses. Format open (PDF, vibecoded app, video sequence, other). Long-term build.
 - For both ideas: break down with the marketing skills, then build the concepts from scratch (workflows, pricing, everything). Weekend off; start when usage resets.
+
+**Reddit rule from 10 Dec (user):** engagement rounds on Reddit are for karma only, never advertising (no links, no guides, no Lab).

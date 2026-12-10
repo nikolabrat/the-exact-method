@@ -40,6 +40,7 @@ does not: IDs, file locations, tools and step-by-step workflows.
    views ÷ its creator's median from the scraped grid; 5x+/2-5x/1.5-2x) before picking winners. Its enrich-reel.sh
    (yt-dlp with Chrome cookies) only works on the laptop: in the cloud, rea-video does the frames + transcript.
    ig-viral stays for quick browser checks.
+   **Reddit rounds = karma building only (user rule, 10 Dec):** helpful comments in relevant subs, no links, no product or Lab mentions, no promo of any kind, varied wording, a few per day spaced out. The outreach skills below stay parked until the user says otherwise.
    **reddit-automation** (flowkit-labs/skills): direct outreach. Finds Reddit threads (and Facebook group posts, read in
    Chrome) where someone asks for what our guides solve, ranks the top 3, drafts 2-3 sentence first-person replies with
    affiliation disclosed. Lead with the free guides; respect each sub's self-promo rules; the user posts by hand.
