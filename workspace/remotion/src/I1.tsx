@@ -136,12 +136,12 @@ const CardIn: React.FC<{f: number; at: number; w: number; h: number; y?: number;
 };
 const Repo: React.FC<{owner: string; name: string; img: string; imgH: number}> = ({owner, name, img, imgH}) => (
   <div style={{padding: '22px 30px'}}>
-    <div style={{display: 'flex', alignItems: 'center', gap: 12, fontFamily: 'Archivo', fontSize: 34, color: C.ink}}>
+    <div style={{display: 'flex', alignItems: 'center', gap: 10, fontFamily: 'Archivo', fontSize: 30, color: C.ink, whiteSpace: 'nowrap'}}>
       <svg width={36} height={36} viewBox="0 0 16 16"><path fill={C.ink} d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.71 1.71.75.75 0 0 1-1.06 1.06A2.5 2.5 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.71A2.5 2.5 0 0 1 4.5 9h8Z" /></svg>
       <span style={{fontWeight: 500, color: '#0969DA'}}>{owner} /</span><span style={{fontWeight: 900, color: '#0969DA'}}>{name}</span>
       <span style={{fontSize: 22, border: `2px solid ${C.line}`, borderRadius: 99, padding: '2px 12px', color: C.muted, fontWeight: 600}}>Public</span>
     </div>
-    <Img src={staticFile(img)} style={{display: 'block', marginTop: 14, height: imgH}} />
+    <Img src={staticFile(img)} style={{display: 'block', marginTop: 14, width: 570}} />
   </div>
 );
 
@@ -155,17 +155,27 @@ const Terminal: React.FC<{f: number; y: number; text?: string}> = ({f, y, text =
     <span style={{display: 'inline-block', width: 22, height: 52, background: C.card, marginLeft: 6, opacity: Math.floor(f / 9) % 2 ? 1 : 0.15}} />
   </div>
 );
-const Hook: React.FC<{f: number; scale?: number}> = ({f}) => (
+const Hook: React.FC<{f: number; e?: any}> = ({f, e}) => {
+  // "Do not open Claude": the cursor starts typing `claude`, gets stopped; "these four things": 4 empty slots
+  const tk = e ? Math.max(0, Math.min(6, Math.floor((f - e.claude01 + 4) / 2))) : 0;
+  const stop = e && f >= e.claude01 + 14;
+  return (
   <>
     <div style={{position: 'absolute', left: 0, top: 220, width: 1080, textAlign: 'center', color: C.ink}}>
       <div style={{fontFamily: 'Archivo', fontWeight: 900, fontSize: 84, letterSpacing: -2.6, lineHeight: 1.02}}>Don't open Claude</div>
       <div style={{fontFamily: 'Archivo', fontWeight: 900, fontSize: 84, letterSpacing: -2.6, lineHeight: 1.02}}>until you install</div>
       <div style={{fontFamily: 'Newsreader', fontStyle: 'italic', fontWeight: 700, fontSize: 132, letterSpacing: -2, lineHeight: 1.02, color: C.red}}>these 4</div>
     </div>
-    <Terminal f={f} y={660} />
+    <Terminal f={f} y={660} text={'claude'.slice(0, tk)} />
+    {stop && <Stamp x={760} y={735} text="STOP" at={e.claude01 + 14} f={f} rot={-9} bg={C.red} fs={56} />}
     <Badge x={890} y={650 + Math.sin(f / 6) * 3} d={70} spin={f * 1.2} />
+    {e && [0, 1, 2, 3].map((i) => {
+      const at = e.four01 - 2 + i * 3;
+      return f >= at && <div key={i} style={{position: 'absolute', left: 80 + i * 236, top: 860, width: 212, height: 120, border: `4px dashed ${C.ink}`, borderRadius: 14, background: 'rgba(252,251,247,0.6)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'Newsreader', fontStyle: 'italic', fontWeight: 800, fontSize: 64, color: C.ink, transform: `scale(${r(f, at, at + 8, BACK)})`}}>{i + 1}</div>;
+    })}
   </>
-);
+  );
+};
 const S01b: React.FC<SP> = ({f, q}) => {
   const e = q.E;
   const fill = r(f, e.fraction - 2, e.fraction + 14, IO);
@@ -362,6 +372,10 @@ const S13: React.FC<SP> = ({f, q, platform}) => {
           <div style={{display: 'inline-block', marginTop: 14, background: C.mint, border: `4px solid ${C.ink}`, borderRadius: 16, padding: '6px 30px', fontFamily: 'Archivo', fontWeight: 900, fontSize: 84, color: C.ink}}>INSTALL</div>
         </div>
       )}
+      {f < e.cmt13 - 2 && ['Composio', 'Claude in Chrome', 'find-skills', 'Caveman'].map((t, i) => {
+        const at = e.four13 - 4 + i * 3;
+        return f >= at && <Pill key={t} x={[300, 780, 300, 780][i]} y={[690, 690, 800, 800][i]} s={r(f, at, at + 8, BACK)} bg={C.card} fg={C.ink} fs={40} rot={[-3, 2, 2, -2][i]}>{t}</Pill>;
+      })}
       <Badge x={890} y={420 + Math.sin(f / 6) * 3} d={70} spin={f * 1.2} />
     </>
   );
@@ -374,19 +388,19 @@ export const I1: React.FC<{platform: 'ig' | 'tt'; scan?: boolean; cover?: boolea
   const T = q.TOTAL, e = q.E, s = e.s, LS = e.LS;
   const P = {f, q, platform};
   const scenes: [number, number, React.ReactNode][] = [
-    [0, e.without - 1, <Hook f={f} />],
+    [0, e.without - 1, <Hook f={f} e={e} />],
     [e.without - 1, s['02'] - 2, <S01b {...P} />],
-    [s['02'] - 2, e.thousand - 3, <CardIn f={f} at={s['02']} w={560} h={640} y={350}><Repo owner="ComposioHQ" name="composio" img="i1v/shots/c_composio.png" imgH={520} /></CardIn>],
+    [s['02'] - 2, e.thousand - 3, <CardIn f={f} at={s['02']} w={640} h={640} y={350}><Repo owner="ComposioHQ" name="composio" img="i1v/shots/c_composio.png" imgH={520} /></CardIn>],
     [e.thousand - 3, s['04'] - 2, <S03 {...P} />],
     [s['04'] - 2, s['05'] - 2, <S04 {...P} />],
     [s['05'] - 2, s['06'] - 2, <CardIn f={f} at={s['05']} w={900} h={470} y={430}><Img src={staticFile('i1v/shots/c_chrome_hero.png')} style={{width: 900, display: 'block', marginTop: 10}} /></CardIn>],
     [s['06'] - 2, s['07'] - 2, <S06 {...P} />],
     [s['07'] - 2, s['08'] - 2, <S07 {...P} />],
     [s['08'] - 2, s['09'] - 2, <S08 {...P} />],
-    [s['09'] - 2, e.tell - 3, <CardIn f={f} at={s['09']} w={560} h={600} y={370}><Repo owner="vercel-labs" name="skills" img="i1v/shots/c_findskills.png" imgH={480} /></CardIn>],
+    [s['09'] - 2, e.tell - 3, <CardIn f={f} at={s['09']} w={640} h={600} y={370}><Repo owner="vercel-labs" name="skills" img="i1v/shots/c_findskills.png" imgH={480} /></CardIn>],
     [e.tell - 3, s['10'] - 2, <S09b {...P} />],
     [s['10'] - 2, s['11'] - 2, <S10 {...P} />],
-    [s['11'] - 2, s['12'] - 2, <CardIn f={f} at={s['11']} w={560} h={600} y={370}><Repo owner="JuliusBrussee" name="caveman" img="i1v/shots/c_caveman.png" imgH={480} /></CardIn>],
+    [s['11'] - 2, s['12'] - 2, <CardIn f={f} at={s['11']} w={640} h={600} y={370}><Repo owner="JuliusBrussee" name="caveman" img="i1v/shots/c_caveman.png" imgH={480} /></CardIn>],
     [s['12'] - 2, s['13'] - 2, <S12 {...P} />],
     [s['13'] - 2, LS, <S13 {...P} />],
   ];
