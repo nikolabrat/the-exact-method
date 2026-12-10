@@ -267,3 +267,5 @@ I post AI workflows like this several times a week. Follow so you don't miss the
 **Reddit rule from 10 Dec (user):** engagement rounds on Reddit are for karma only, never advertising (no links, no guides, no Lab).
 
 **Skool round 10 Dec 17:55:** 1 comment (AIS, Johnny Nel first-agent-job post: worst-case-cost angle, DM bot sends only fixed messages). Other fresh AIS threads already had our points; AI Essentials newest = promo; Coffee Claude + Automate & Earn quiet. No unanswered replies to us.
+
+**Email 10 Dec 18:02:** "your claude limit" (tip: /clear vs /compact from code.claude.com/docs/en/costs + reply question + P.S. Lab link) sent one by one from theexactmethodhq@gmail.com to all 8 Limit Fix downloaders (ali_31164, hardikmahale111, matcraft756, mokshhebra, nansho95, omarkhaldehoon, spyabhe, zawarkhanpsh). Skipped bobata (friend), jobkeeping.com (throwaway). Promise: test a fix for anyone who replies this week. Still to do: versions for Video Brief (divyanshusaxen), BOT (bilalansari02), Narrowing (arduino2562).
