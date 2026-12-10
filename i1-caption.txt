@@ -1,0 +1,8 @@
+Comment INSTALL and I'll send you The 4 Installs: what each tool does, what it costs, the setup steps, and one Claude Code prompt that sets up three of them (free, 8 pages).
+
+1. Composio: connects Claude to over 1,000 apps (free plan to start)
+2. Claude in Chrome: Claude clicks, types and fills forms in your browser (paid Claude plans, asks before anything sensitive)
+3. find-skills: finds a skill for what you want to do and installs it when you say yes
+4. Caveman: short answers and trimmed tool output
+
+#claudeai #claudecode #aitools
