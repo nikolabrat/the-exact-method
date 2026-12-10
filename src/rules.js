@@ -25,6 +25,7 @@ export const POINTERS = [
   { kw: "VIDEO", contains: "video editor", text: "The full workflow starts in section 02 (page 3), and the prompts are written out in sections 08 and 09 (pages 10 and 11)." },
   { kw: "VIDEO", contains: "like you're on your phone", text: "The eight checks from the video, with the phone test and the fix message, are in section 10, The Eight Checks, and the Fix Message (page 12)." },
   { kw: "VIDEO", text: "The brief template is in section 07 (page 9) and the skills, each with its GitHub link, are in sections 11 to 14 (pages 13 to 17)." },
+  { kw: "PLAIN", contains: "absolutely right", text: "The line that stops Claude opening with \"You're absolutely right\" is in the Claude instructions, section 06 (page 7). Where to paste it is in section 04 (page 5)." },
   { kw: "PLAIN", contains: "candle shop", text: "The ChatGPT rules from the video are in section 05 (page 6), and the two settings to switch to Less are in section 04 (page 5). The follow-up line is in section 04 too: if a reply still uses bold or lists, send it and name what went wrong." },
   { kw: "PLAIN", text: "The ready-to-paste prompts for ChatGPT, Claude and Gemini are in sections 05 to 07 (pages 6 to 8), and where to paste each one is in section 04 (page 5)." },
   { kw: "NARROW", contains: "what should i sell online first", text: "The three prompts from the video are in section 03, The Three-Prompt Template (page 4), ready to copy. Fill in your own limits in prompt two." },
