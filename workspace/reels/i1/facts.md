@@ -46,3 +46,6 @@
 
 ## Screenshots (workspace/remotion/public/i1v/shots/, 1080x1350)
 - composio.png OK (GitHub repo page), findskills.png OK (GitHub vercel-labs/skills), caveman.png OK (GitHub, shows v5.1.0, 125.9k stars), chrome.png OK (claude.com/chrome; announcement popup on first shot, retaken hiding it, check). Extras: chrome_alt.png (Chrome Web Store, loaded), composio_site.png (composio.dev). GitHub shots are cluttered (header + file tree); crop recommended. None failed.
+
+## Real find-skills run (10 Dec 2026)
+`npx skills find "make reels"` top 3: iart-ai/tiktok-video-skills@short-form-video 10K installs; iart-ai/ad-video-skills@ad-creative-video 3.6K; melvynx/video-agent-skills@insta-audit 3K.

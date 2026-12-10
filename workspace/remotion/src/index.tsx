@@ -24,6 +24,7 @@ import {V4, V4_TOTAL, V4Cover} from './V4';
 import {L1, L1_TOTAL, L1Cover} from './L1';
 import {L2, L2_TOTAL, L2Cover} from './L2';
 import {M1, M1_TOTAL, M1Cover} from './M1';
+import {I1, I1_TOTAL, I1Cover} from './I1';
 import {N10, N10_TOTAL, N10Cover} from './N10';
 import {GumLimitCover, GumLimitThumb} from './GumLimit';
 import {P5F0} from './P5F0';
@@ -189,6 +190,9 @@ const Root: React.FC = () => (
   <Composition id="M1IG" component={M1 as any} durationInFrames={M1_TOTAL.ig} fps={30} width={1080} height={1920} defaultProps={{platform: 'ig'}} />
   <Composition id="M1TT" component={M1 as any} durationInFrames={M1_TOTAL.tt} fps={30} width={1080} height={1920} defaultProps={{platform: 'tt'}} />
   <Composition id="M1Cover" component={M1Cover} durationInFrames={1} fps={30} width={1080} height={1920} />
+  <Composition id="I1IG" component={I1 as any} durationInFrames={I1_TOTAL.ig} fps={30} width={1080} height={1920} defaultProps={{platform: 'ig'}} />
+  <Composition id="I1TT" component={I1 as any} durationInFrames={I1_TOTAL.tt} fps={30} width={1080} height={1920} defaultProps={{platform: 'tt'}} />
+  <Composition id="I1Cover" component={I1Cover} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="L1Cover" component={L1Cover} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="GumLimitCover" component={GumLimitCover} durationInFrames={1} fps={30} width={2752} height={1536} />
   <Composition id="GumLimitThumb" component={GumLimitThumb} durationInFrames={1} fps={30} width={600} height={600} />

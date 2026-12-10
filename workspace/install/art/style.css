@@ -1,0 +1,8 @@
+@font-face{font-family:N;src:url(newsreader-variable.woff2);font-weight:200 800}
+@font-face{font-family:A;src:url(archivo-variable.woff2);font-weight:100 900}
+*{margin:0;box-sizing:border-box}
+body{background:#F7F4EC;color:#1B1A17;position:relative;overflow:hidden}
+.tag{font-family:A;font-weight:700;letter-spacing:.08em;color:#2B5F4D}
+h1{font-family:N;font-weight:400;letter-spacing:-.02em;line-height:1.02}
+.sub{font-family:A;font-weight:500;color:#5b564c}
+svg{position:absolute}
