@@ -265,3 +265,5 @@ I post AI workflows like this several times a week. Follow so you don't miss the
 - For both ideas: break down with the marketing skills, then build the concepts from scratch (workflows, pricing, everything). Weekend off; start when usage resets.
 
 **Reddit rule from 10 Dec (user):** engagement rounds on Reddit are for karma only, never advertising (no links, no guides, no Lab).
+
+**Skool round 10 Dec 17:55:** 1 comment (AIS, Johnny Nel first-agent-job post: worst-case-cost angle, DM bot sends only fixed messages). Other fresh AIS threads already had our points; AI Essentials newest = promo; Coffee Claude + Automate & Earn quiet. No unanswered replies to us.
