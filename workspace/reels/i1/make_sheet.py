@@ -55,9 +55,8 @@ for p in ['ig','tt']:
     for j,d in enumerate([-2,1,4,7]): c(E['four01']+d,['cp1','cp2','cp3','cp4'][j],f'dashed slot pop {j+1}',-2,False,[0,1,2,3][j])
     # card entries: paper pop + perched badge
     PW=['pw1','pw2','pw3','pw4','pw5','pw6','pw7']; BD=['badge','badge2','badge3']
-    entries=[('without',E['without']-1,E['without']+3,True),('s02',s[2]-2,s[2]+3,True),('thousand-3',E['thousand']-3,E['thousand']-2+3,True),('s04',s[4]-2,s[4]-1+3,True),
-      ('s05',s[5]-2,s[5]+3,True),('s06',s[6]-2,s[6]-1+3,True),('s07',s[7]-2,s[7]-1+3,True),('s08',s[8]-3,s[8]-1+3,True),('s09',s[9]-2,s[9]+3,True),
-      ('tell-3',E['tell']-3,None,False),('s10',s[10]-2,s[10]-1+3,True),('s11',s[11]-2,s[11]+3,True),('s12',s[12]-2,s[12]-1+3,True),('s13',s[13]-2,s[13]-1+6,True)]
+    entries=[('without',E['without']-1,E['without']+3,True),('s02',s[2]-2,s[2]+3,True),('thousand-3',E['thousand']-3,E['thousand']-2+3,True),      ('s05',s[5]-2,s[5]+3,True),('s06',s[6]-2,s[6]-1+3,True),('s08',s[8]-3,s[8]-1+3,True),('s09',s[9]-2,s[9]+3,True),
+      ('tell-3',E['tell']-3,None,False),('s11',s[11]-2,s[11]+3,True),('s12',s[12]-2,s[12]-1+3,True),('s13',s[13]-2,s[13]-1+6,True)]
     for n,(nm,a,b,badge) in enumerate(entries):
         c(a+(2 if PW[n%7]=='pw5' else 0),PW[n%7],f'card {nm} enters'); 
         if badge: c(b,BD[n%3],f'badge perch {nm}',-1)
@@ -70,15 +69,11 @@ for p in ['ig','tt']:
     c(E['gmail']-3,'mag','magnifier swish',0,False)
     for nm in ['gmail','insta','gum']: c(E[nm],['ding','ding2','ding3'][['gmail','insta','gum'].index(nm)],f'highlight {nm}',0,False,[0,2,4][['gmail','insta','gum'].index(nm)])
     c(E['free3'],'stamp','FREE stamp 03')
-    # 04
-    c(E['emails'],'row','email row in'); c(E['emails']+8,'sent','sent swoosh',-2); c(E['stats'],'row','stats row in',0,False); c(E['single'],'k1w','single stamp')
     # 06
     c(E['reads'],'chipb','Claude reading chip'); c(E['clicks'],'click','mouse click')
     for j in range(6):
         kk=rnd.choice(range(6)); c(E['types']+2*j,'key%d'%kk,f'type key {j+1}',rnd.choice([-1,0,1]),True)
     c(E['forms'],'form','form fill 1',0,True); c(E['forms']+4,'form2','form fill 2',0,True,3)
-    # 07
-    c(E['paid'],'k6w','paid stamp'); c(E['asks']-2,'dialog','dialog pop'); c(E['sensitive']+6,'btn','button click')
     # 08
     c(s[8]+3,'big3','big 3 pop',0,False,-3); c(E['more'],'k2w','more stamp',-1)
     # 09b
@@ -86,11 +81,6 @@ for p in ['ig','tt']:
     for j,d in enumerate([0,3,6]): c(E['already']+d,['res1','res2','res3'][j],f'result line {j+1}',0,True)
     c(E['installs'],'prompt','install prompt line')
     c(E['yes'],'key%d'%rnd.choice([0,2,4]),'key y',1,True); c(E['yes']+3,'key6','enter',0,True); c(E['yes']+4,'chime','success chime')
-    # 10
-    n0=E['nine']-2; n1=E['afternoon']
-    for j in range(9):
-        fr=round(n0+(n1-n0)*j/8); c(fr+(1 if j==8 else 0),['ok','o1','o2','o3'][j%4],f'list tick {j+1}',-1,True,-4+round(j*1.1))
-    c(E['afternoon'],'k3w','afternoon stamp',0,False)
     # 12
     c(E['short']-2,'shr','shrink whoosh 1'); c(E['trimmed']-2,'shr2','shrink whoosh 2'); c(E['filler'],'k4w','filler stamp',-9)
     # 13

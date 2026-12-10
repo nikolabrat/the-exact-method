@@ -220,25 +220,6 @@ const S03: React.FC<SP> = ({f, q}) => {
     </>
   );
 };
-const S04: React.FC<SP> = ({f, q}) => {
-  const e = q.E;
-  return (
-    <CardIn f={f} at={e.s['04'] - 1} w={820} h={500}>
-      <div style={{padding: '28px 34px', fontFamily: 'Archivo', fontWeight: 900, color: C.ink}}>
-        <div style={{fontSize: 28, color: C.muted, fontWeight: 700}}>Claude, via Composio</div>
-        <div style={{marginTop: 20, borderRadius: 12, border: `3px solid ${C.ink}`, padding: '16px 20px', opacity: r(f, e.emails - 2, e.emails + 3), transform: `translateY(${(1 - r(f, e.emails - 2, e.emails + 8, BACK)) * 30}px)`}}>
-          <div style={{fontSize: 24, color: C.muted, fontWeight: 700}}>GMAIL · SEND</div>
-          <div style={{fontSize: 34, marginTop: 6, display: 'flex', justifyContent: 'space-between'}}>After The Limit Fix…<span style={{color: C.green}}>{f >= e.emails + 8 ? 'Sent ✓' : '…'}</span></div>
-        </div>
-        <div style={{marginTop: 18, borderRadius: 12, border: `3px solid ${C.ink}`, padding: '16px 20px', opacity: r(f, e.stats - 2, e.stats + 3), transform: `translateY(${(1 - r(f, e.stats - 2, e.stats + 8, BACK)) * 30}px)`}}>
-          <div style={{fontSize: 24, color: C.muted, fontWeight: 700}}>INSTAGRAM · REEL INSIGHTS</div>
-          <div style={{fontSize: 34, marginTop: 6, display: 'flex', gap: 30}}><span>2,442 views</span><span>49 saves</span><span>41.5% skip</span></div>
-        </div>
-      </div>
-      <Stamp x={560} y={460} text="0 apps opened" at={e.single} f={f} rot={-5} bg={C.ink} fs={34} />
-    </CardIn>
-  );
-};
 const S06: React.FC<SP> = ({f, q}) => {
   const e = q.E;
   const typed = 'Nikola'.slice(0, Math.max(0, Math.min(6, Math.floor((f - e.types) / 2) + 1)));
@@ -263,29 +244,6 @@ const S06: React.FC<SP> = ({f, q}) => {
         <svg width={60} height={70} style={{position: 'absolute', left: cx - 190, top: cy - 430, transform: `scale(${f >= e.clicks && f < e.clicks + 4 ? 0.85 : 1})`}}><path d="M4 4 L4 56 L18 44 L28 66 L38 61 L28 40 L46 40 Z" fill={C.card} stroke={C.ink} strokeWidth={4} strokeLinejoin="round" /></svg>
       )}
     </CardIn>
-  );
-};
-const S07: React.FC<SP> = ({f, q}) => {
-  const e = q.E;
-  const dlg = r(f, e.asks - 2, e.asks + 8, BACK);
-  const allow = f >= e.sensitive + 6;
-  return (
-    <>
-      <CardIn f={f} at={e.s['07'] - 1} w={820} h={420} y={470}>
-        <div style={{position: 'absolute', inset: 0, background: `repeating-linear-gradient(0deg, ${C.soft} 0 40px, ${C.card} 40px 80px)`, opacity: 0.6}} />
-      </CardIn>
-      <Stamp x={300} y={470} text="paid plans" at={e.paid} f={f} rot={-6} bg={C.gold} fg={C.ink} fs={36} />
-      {f >= e.asks - 2 && (
-        <div style={{position: 'absolute', left: 540 - 300, top: 560, width: 600, transform: `scale(${dlg})`, background: C.card, border: `4px solid ${C.ink}`, borderRadius: 18, boxShadow: `10px 10px 0 ${C.ink}`, padding: '26px 30px', fontFamily: 'Archivo', fontWeight: 900, color: C.ink}}>
-          <div style={{display: 'flex', alignItems: 'center', gap: 14, fontSize: 30}}><Badge x={22} y={22} d={44} /><span style={{marginLeft: 50}}>Claude wants to</span></div>
-          <div style={{fontSize: 40, marginTop: 12}}>Submit this form?</div>
-          <div style={{display: 'flex', gap: 16, marginTop: 22}}>
-            <div style={{flex: 1, height: 64, borderRadius: 12, border: `3px solid ${C.ink}`, background: allow ? C.mint : C.card, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 32, transform: `scale(${allow ? 1 + Math.sin(r(f, e.sensitive + 6, e.sensitive + 14) * Math.PI) * 0.08 : 1})`}}>Allow</div>
-            <div style={{flex: 1, height: 64, borderRadius: 12, border: `3px solid ${C.ink}`, background: C.soft, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 32}}>Deny</div>
-          </div>
-        </div>
-      )}
-    </>
   );
 };
 const S08: React.FC<SP> = ({f, q}) => {
@@ -314,25 +272,6 @@ const S09b: React.FC<SP> = ({f, q}) => {
         {f >= e.yes + 4 && <div style={{color: C.mint, opacity: r(f, e.yes + 4, e.yes + 8)}}>✓ installed</div>}
       </div>
     </CardIn>
-  );
-};
-const NINE = ['replica', 'skool-money-model-strategist', 'find-first-customers', 'trend-discovery', 'trend-radar', 'daily-ai-news', 'how-to-guide', 'github-trending', 'hackernews'];
-const S10: React.FC<SP> = ({f, q}) => {
-  const e = q.E, t = e.s['10'];
-  const start = e.nine - 2, span = Math.max(18, e.afternoon - start);
-  return (
-    <>
-      <CardIn f={f} at={t - 1} w={820} h={540} y={420}>
-        <div style={{padding: '24px 34px', fontFamily: 'Archivo', fontWeight: 900, color: C.ink}}>
-          <div style={{fontSize: 28, color: C.muted, fontWeight: 700}}>installed with find-skills</div>
-          {NINE.map((s, i) => {
-            const at = start + Math.round((span * i) / 9);
-            return <div key={s} style={{marginTop: 6, fontFamily: 'Plex', fontSize: 29, display: 'flex', gap: 14, opacity: r(f, at, at + 3), transform: `translateX(${(1 - r(f, at, at + 6, BACK)) * 30}px)`}}><span style={{color: C.green}}>✓</span>{s}</div>;
-          })}
-        </div>
-      </CardIn>
-      <Stamp x={800} y={900} text="1 afternoon" at={e.afternoon} f={f} rot={-8} fs={40} />
-    </>
   );
 };
 const LONG = "Great question! There are several things worth considering here. First, it's important to note that the test may have failed for a number of reasons, so let's carefully walk through each of them step by step…";
@@ -391,15 +330,12 @@ export const I1: React.FC<{platform: 'ig' | 'tt'; scan?: boolean; cover?: boolea
     [0, e.without - 1, <Hook f={f} e={e} />],
     [e.without - 1, s['02'] - 2, <S01b {...P} />],
     [s['02'] - 2, e.thousand - 3, <CardIn f={f} at={s['02']} w={640} h={640} y={350}><Repo owner="ComposioHQ" name="composio" img="i1v/shots/c_composio.png" imgH={520} /></CardIn>],
-    [e.thousand - 3, s['04'] - 2, <S03 {...P} />],
-    [s['04'] - 2, s['05'] - 2, <S04 {...P} />],
+    [e.thousand - 3, s['05'] - 2, <S03 {...P} />],
     [s['05'] - 2, s['06'] - 2, <CardIn f={f} at={s['05']} w={900} h={470} y={430}><Img src={staticFile('i1v/shots/c_chrome_hero.png')} style={{width: 900, display: 'block', marginTop: 10}} /></CardIn>],
-    [s['06'] - 2, s['07'] - 2, <S06 {...P} />],
-    [s['07'] - 2, s['08'] - 2, <S07 {...P} />],
+    [s['06'] - 2, s['08'] - 2, <S06 {...P} />],
     [s['08'] - 2, s['09'] - 2, <S08 {...P} />],
     [s['09'] - 2, e.tell - 3, <CardIn f={f} at={s['09']} w={640} h={600} y={370}><Repo owner="vercel-labs" name="skills" img="i1v/shots/c_findskills.png" imgH={480} /></CardIn>],
-    [e.tell - 3, s['10'] - 2, <S09b {...P} />],
-    [s['10'] - 2, s['11'] - 2, <S10 {...P} />],
+    [e.tell - 3, s['11'] - 2, <S09b {...P} />],
     [s['11'] - 2, s['12'] - 2, <CardIn f={f} at={s['11']} w={640} h={600} y={370}><Repo owner="JuliusBrussee" name="caveman" img="i1v/shots/c_caveman.png" imgH={480} /></CardIn>],
     [s['12'] - 2, s['13'] - 2, <S12 {...P} />],
     [s['13'] - 2, LS, <S13 {...P} />],

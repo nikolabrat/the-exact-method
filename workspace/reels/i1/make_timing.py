@@ -41,6 +41,7 @@ for p in ['ig','tt']:
     S=json.load(open(V+f'timing_{p}.json'))['starts']; out=[]
     for i,txt in lines:
         if i.startswith('13') and i!=f'13{p}': continue
+        if i[:2] not in S: continue   # line cut from the mix
         off=S[i[:2]]; m=mapped(i); words=txt.split()
         if i=='09': m=m[:2]+[(m[2][0],m[2][1],m[3][2])]+m[4:]   # TTS said "find skills" (2 tokens); display is "find-skills." (1)
         assert len(words)==len(m),(i,len(words),len(m))
