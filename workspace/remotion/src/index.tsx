@@ -10,7 +10,7 @@ import {PhoneFilm2, PhoneFilm2Props, PF} from './PhoneFilm2';
 import {N2, N2_TOTAL, N2Cover} from './N2';
 import {W6, W6_TOTAL, W6Cover} from './W6';
 import {W5, W5_TOTAL, W5Cover} from './W5';
-import {A1, A1_TOTAL, A1Cover} from './A1';
+import {Y1, Y1_TOTAL, Y1Cover} from './Y1';
 import {V2, V2_TOTAL, V2Cover} from './V2';
 import {N7, N7_TOTAL, N7Cover} from './N7';
 import {P6, P6_TOTAL, P6Cover} from './P6';
@@ -25,6 +25,7 @@ import {L1, L1_TOTAL, L1Cover} from './L1';
 import {L2, L2_TOTAL, L2Cover} from './L2';
 import {M1, M1_TOTAL, M1Cover} from './M1';
 import {I1, I1_TOTAL, I1Cover} from './I1';
+import {A1, A1_TOTAL, A1Cover} from './A1';
 import {N10, N10_TOTAL, N10Cover} from './N10';
 import {GumLimitCover, GumLimitThumb} from './GumLimit';
 import {P5F0} from './P5F0';
@@ -193,6 +194,9 @@ const Root: React.FC = () => (
   <Composition id="I1IG" component={I1 as any} durationInFrames={I1_TOTAL.ig} fps={30} width={1080} height={1920} defaultProps={{platform: 'ig'}} />
   <Composition id="I1TT" component={I1 as any} durationInFrames={I1_TOTAL.tt} fps={30} width={1080} height={1920} defaultProps={{platform: 'tt'}} />
   <Composition id="I1Cover" component={I1Cover} durationInFrames={1} fps={30} width={1080} height={1920} />
+  <Composition id="Y1IG" component={Y1 as any} durationInFrames={Y1_TOTAL.ig} fps={30} width={1080} height={1920} defaultProps={{platform: 'ig'}} />
+  <Composition id="Y1TT" component={Y1 as any} durationInFrames={Y1_TOTAL.tt} fps={30} width={1080} height={1920} defaultProps={{platform: 'tt'}} />
+  <Composition id="Y1Cover" component={Y1Cover} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="L1Cover" component={L1Cover} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="GumLimitCover" component={GumLimitCover} durationInFrames={1} fps={30} width={2752} height={1536} />
   <Composition id="GumLimitThumb" component={GumLimitThumb} durationInFrames={1} fps={30} width={600} height={600} />

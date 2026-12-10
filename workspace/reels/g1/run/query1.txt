@@ -1,0 +1,96 @@
+Graph: graphify-out/graph.json (1271 nodes) | Traversal: BFS depth=2 | Start: ['W7()', 'Sage()'] | 27 nodes found
+
+NODE W7() [src=W7.tsx loc=L315 community=Community 7]
+NODE Sage() [src=W7.tsx loc=L123 community=Community 7]
+NODE W7.tsx [src=W7.tsx loc=L1 community=Community 7]
+NODE W7Cover() [src=W7.tsx loc=L695 community=Community 7]
+NODE r() [src=W7.tsx loc=L29 community=Community 7]
+NODE Card() [src=W7.tsx loc=L155 community=Community 7]
+NODE lerp() [src=W7.tsx loc=L30 community=Community 7]
+NODE Caption() [src=W7.tsx loc=L95 community=Community 7]
+NODE Hook() [src=W7.tsx loc=L261 community=Community 7]
+NODE SectionTag() [src=W7.tsx loc=L294 community=Community 7]
+NODE Stamp() [src=W7.tsx loc=L213 community=Community 7]
+NODE camera() [src=W7.tsx loc=L193 community=Community 7]
+NODE Fonts() [src=W7.tsx loc=L67 community=Community 7]
+NODE Hl() [src=W7.tsx loc=L230 community=Community 7]
+NODE Mono() [src=W7.tsx loc=L210 community=Community 7]
+NODE Real() [src=W7.tsx loc=L257 community=Community 7]
+NODE Sticker() [src=W7.tsx loc=L235 community=Community 7]
+NODE Dark() [src=W7.tsx loc=L226 community=Community 7]
+NODE Label() [src=W7.tsx loc=L222 community=Community 7]
+NODE TearP [src=W7.tsx loc=L152 community=Community 7]
+NODE Tick() [src=W7.tsx loc=L217 community=Community 7]
+NODE Typed() [src=W7.tsx loc=L247 community=Community 7]
+NODE ChunkView() [src=W7.tsx loc=L76 community=Community 7]
+NODE hlA() [src=W7.tsx loc=L77 community=Community 7]
+NODE WhipP [src=W7.tsx loc=L150 community=Community 7]
+NODE tape() [src=W7.tsx loc=L175 community=Community 7]
+NODE index.tsx [src=index.tsx loc=L1 community=Community 27]
+EDGE W7() --calls [EXTRACTED context=call]--> r() at=W7.tsx:L343
+EDGE W7() --calls [EXTRACTED context=call]--> Card() at=W7.tsx:L348
+EDGE W7() --calls [EXTRACTED context=call]--> Label() at=W7.tsx:L348
+EDGE W7() --calls [EXTRACTED context=call]--> Dark() at=W7.tsx:L349
+EDGE W7() --calls [EXTRACTED context=call]--> Hl() at=W7.tsx:L360
+EDGE W7() --calls [EXTRACTED context=call]--> Real() at=W7.tsx:L361
+EDGE W7() --calls [EXTRACTED context=call]--> Stamp() at=W7.tsx:L363
+EDGE W7() --calls [EXTRACTED context=call]--> lerp() at=W7.tsx:L381
+EDGE W7() --calls [EXTRACTED context=call]--> Mono() at=W7.tsx:L384
+EDGE W7() --calls [EXTRACTED context=call]--> Fonts() at=W7.tsx:L395
+EDGE W7() --calls [EXTRACTED context=call]--> camera() at=W7.tsx:L398
+EDGE W7() --calls [EXTRACTED context=call]--> Hook() at=W7.tsx:L409
+EDGE W7() --calls [EXTRACTED context=call]--> Typed() at=W7.tsx:L456
+EDGE W7() --calls [EXTRACTED context=call]--> Sticker() at=W7.tsx:L484
+EDGE W7() --calls [EXTRACTED context=call]--> TearP at=W7.tsx:L612
+EDGE W7() --calls [EXTRACTED context=call]--> Tick() at=W7.tsx:L649
+EDGE W7() --calls [EXTRACTED context=call]--> SectionTag() at=W7.tsx:L680
+EDGE W7() --calls [EXTRACTED context=call]--> Caption() at=W7.tsx:L690
+EDGE index.tsx --imports [EXTRACTED context=import]--> W7() at=index.tsx:L19
+EDGE W7.tsx --contains [EXTRACTED]--> W7() at=W7.tsx:L315
+EDGE W7.tsx --contains [EXTRACTED]--> Sage() at=W7.tsx:L123
+EDGE hlA() --calls [EXTRACTED context=call]--> r() at=W7.tsx:L81
+EDGE Card() --calls [EXTRACTED context=call]--> WhipP at=W7.tsx:L188
+EDGE Card() --contains [EXTRACTED context=call]--> tape() at=W7.tsx:L175
+EDGE W7Cover() --calls [EXTRACTED context=call]--> Fonts() at=W7.tsx:L697
+EDGE Caption() --calls [EXTRACTED context=call]--> ChunkView() at=W7.tsx:L102
+EDGE index.tsx --imports [EXTRACTED context=import]--> W7Cover() at=index.tsx:L19
+EDGE index.tsx --imports_from [EXTRACTED context=import]--> W7.tsx at=index.tsx:L19
+EDGE W7.tsx --contains [EXTRACTED]--> WhipP at=W7.tsx:L150
+EDGE W7.tsx --contains [EXTRACTED]--> TearP at=W7.tsx:L152
+EDGE W7.tsx --contains [EXTRACTED]--> Card() at=W7.tsx:L155
+EDGE W7.tsx --contains [EXTRACTED]--> camera() at=W7.tsx:L193
+EDGE W7.tsx --contains [EXTRACTED]--> Mono() at=W7.tsx:L210
+EDGE W7.tsx --contains [EXTRACTED]--> Stamp() at=W7.tsx:L213
+EDGE W7.tsx --contains [EXTRACTED]--> Tick() at=W7.tsx:L217
+EDGE W7.tsx --contains [EXTRACTED]--> Label() at=W7.tsx:L222
+EDGE W7.tsx --contains [EXTRACTED]--> Dark() at=W7.tsx:L226
+EDGE W7.tsx --contains [EXTRACTED]--> Hl() at=W7.tsx:L230
+EDGE W7.tsx --contains [EXTRACTED]--> Sticker() at=W7.tsx:L235
+EDGE W7.tsx --contains [EXTRACTED]--> Typed() at=W7.tsx:L247
+EDGE W7.tsx --contains [EXTRACTED]--> Real() at=W7.tsx:L257
+EDGE W7.tsx --contains [EXTRACTED]--> Hook() at=W7.tsx:L261
+EDGE W7.tsx --contains [EXTRACTED]--> r() at=W7.tsx:L29
+EDGE W7.tsx --contains [EXTRACTED]--> SectionTag() at=W7.tsx:L294
+EDGE W7.tsx --contains [EXTRACTED]--> lerp() at=W7.tsx:L30
+EDGE W7.tsx --contains [EXTRACTED]--> Fonts() at=W7.tsx:L67
+EDGE W7.tsx --contains [EXTRACTED]--> W7Cover() at=W7.tsx:L695
+EDGE W7.tsx --contains [EXTRACTED]--> ChunkView() at=W7.tsx:L76
+EDGE W7.tsx --contains [EXTRACTED]--> Caption() at=W7.tsx:L95
+EDGE camera() --calls [EXTRACTED context=call]--> r() at=W7.tsx:L197
+EDGE Caption() --calls [EXTRACTED context=call]--> r() at=W7.tsx:L96
+EDGE Card() --calls [EXTRACTED context=call]--> r() at=W7.tsx:L157
+EDGE Card() --calls [EXTRACTED context=call]--> lerp() at=W7.tsx:L163
+EDGE ChunkView() --contains [EXTRACTED context=call]--> hlA() at=W7.tsx:L77
+EDGE Hl() --calls [EXTRACTED context=call]--> r() at=W7.tsx:L231
+EDGE Hook() --calls [EXTRACTED context=call]--> r() at=W7.tsx:L263
+EDGE Hook() --calls [EXTRACTED context=call]--> Stamp() at=W7.tsx:L286
+EDGE SectionTag() --calls [EXTRACTED context=call]--> lerp() at=W7.tsx:L306
+EDGE Stamp() --calls [EXTRACTED context=call]--> lerp() at=W7.tsx:L215
+EDGE Sticker() --calls [EXTRACTED context=call]--> lerp() at=W7.tsx:L241
+EDGE Real() --calls [EXTRACTED context=call]--> Mono() at=W7.tsx:L257
+EDGE SectionTag() --calls [EXTRACTED context=call]--> r() at=W7.tsx:L300
+EDGE W7() --calls [EXTRACTED context=call]--> Sage() at=W7.tsx:L681
+
+real	0m0.404s
+user	0m0.359s
+sys	0m0.043s

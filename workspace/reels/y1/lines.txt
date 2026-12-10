@@ -1,0 +1,7 @@
+01|Why does Claude keep telling you "You're absolutely right"?
+02|It learned from answers people rated, and people rated the ones that agreed with them higher.
+03|So agreeing became the shortcut to a good score.
+04|Anthropic's own researchers found it in five different AI assistants. It's called sycophancy.
+05|You can't retrain it, but one line in your settings tells it to stop opening that way, in every chat.
+06ig|Comment PLAIN and I'll send you that line, plus the full instructions it sits in.
+06tt|DM me PLAIN and I'll send you that line, plus the full instructions it sits in.

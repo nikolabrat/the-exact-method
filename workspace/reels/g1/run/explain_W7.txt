@@ -1,0 +1,31 @@
+Node: W7()
+  ID:        w7_w7
+  Source:    W7.tsx L315
+  Type:      code
+  Community: Community 7
+  Degree:    21
+
+Connections (21):
+  <-- index.tsx [imports] [EXTRACTED] index.tsx:L19
+  <-- W7.tsx [contains] [EXTRACTED] W7.tsx:L315
+  --> r() [calls] [EXTRACTED] W7.tsx:L343
+  --> Card() [calls] [EXTRACTED] W7.tsx:L348
+  --> lerp() [calls] [EXTRACTED] W7.tsx:L381
+  --> Stamp() [calls] [EXTRACTED] W7.tsx:L363
+  --> Hook() [calls] [EXTRACTED] W7.tsx:L409
+  --> SectionTag() [calls] [EXTRACTED] W7.tsx:L680
+  --> Caption() [calls] [EXTRACTED] W7.tsx:L690
+  --> Hl() [calls] [EXTRACTED] W7.tsx:L360
+  --> Real() [calls] [EXTRACTED] W7.tsx:L361
+  --> Mono() [calls] [EXTRACTED] W7.tsx:L384
+  --> Fonts() [calls] [EXTRACTED] W7.tsx:L395
+  --> camera() [calls] [EXTRACTED] W7.tsx:L398
+  --> Sticker() [calls] [EXTRACTED] W7.tsx:L484
+  --> Label() [calls] [EXTRACTED] W7.tsx:L348
+  --> Dark() [calls] [EXTRACTED] W7.tsx:L349
+  --> Typed() [calls] [EXTRACTED] W7.tsx:L456
+  --> TearP [calls] [EXTRACTED] W7.tsx:L612
+  --> Tick() [calls] [EXTRACTED] W7.tsx:L649
+  ... and 1 more (--all lists all 21)
+  Grouped by file:
+    --> W7.tsx: 1 connection

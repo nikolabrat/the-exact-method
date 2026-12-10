@@ -1,0 +1,9 @@
+pip install graphifyy tiktoken   # graphify 0.9.129 (Python 3.13)
+export GRAPHIFY_BACKEND=none     # no LLM at all
+graphify extract src --code-only      # 222 files: 6.9 s
+graphify cluster-only src --no-label  # 1.0 s (report; no LLM = placeholder community names)
+graphify extract reels --code-only    # 33 top-level reel .tsx: 3.7 s
+graphify cluster-only reels --no-label
+graphify query "how does the W7 reel use Sage and captions"
+graphify query "which reel compositions share the ScribbleCircle component"
+graphify explain w7_w7

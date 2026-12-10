@@ -1,0 +1,7 @@
+Comment PLAIN and I'll send you the line that stops Claude opening with "You're absolutely right", plus the full Claude instructions it sits in (section 06, page 7 of the free guide).
+
+Why it happens: Claude learned from answers people rated, and people rated agreement higher. Anthropic's own researchers found this in five AI assistants (2023). It's called sycophancy.
+
+One line in your settings stops the agreeing opener in every chat. It won't retrain the model.
+
+#claudeai #sycophancy #aiprompts
