@@ -1,0 +1,7 @@
+01|This video was made with Claude. No camera, no video editor.
+02|So were our last twenty-five Reels. Every week, The Exact Lab gives you one setup like that, tested and ready to copy.
+03|Because most AI tutorials show you what's possible, then break the moment you try it yourself.
+04|Every drop here is something we run ourselves: the bot that answers our Instagram comments, the setup that stretches our Claude limit, the skills that turn hours of work into one prompt.
+05|You get how it works, the exact prompts, and the setup, step by step. And you vote on what we build next.
+06a|Founding members pay seven dollars a month until December twentieth, and keep that price. Join, and start with drop one today.
+06b|Membership is twelve dollars a month. Join, and start with drop one today.

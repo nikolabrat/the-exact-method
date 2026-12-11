@@ -11,6 +11,7 @@ import {N2, N2_TOTAL, N2Cover} from './N2';
 import {W6, W6_TOTAL, W6Cover} from './W6';
 import {W5, W5_TOTAL, W5Cover} from './W5';
 import {Y1, Y1_TOTAL, Y1Cover} from './Y1';
+import {WV, WV_TOTAL} from './WV';
 import {V2, V2_TOTAL, V2Cover} from './V2';
 import {N7, N7_TOTAL, N7Cover} from './N7';
 import {P6, P6_TOTAL, P6Cover} from './P6';
@@ -197,6 +198,8 @@ const Root: React.FC = () => (
   <Composition id="Y1IG" component={Y1 as any} durationInFrames={Y1_TOTAL.ig} fps={30} width={1080} height={1920} defaultProps={{platform: 'ig'}} />
   <Composition id="Y1TT" component={Y1 as any} durationInFrames={Y1_TOTAL.tt} fps={30} width={1080} height={1920} defaultProps={{platform: 'tt'}} />
   <Composition id="Y1Cover" component={Y1Cover} durationInFrames={1} fps={30} width={1080} height={1920} />
+  <Composition id="WVA" component={WV as any} durationInFrames={WV_TOTAL.a} fps={30} width={1920} height={1080} defaultProps={{v: 'a'}} />
+  <Composition id="WVB" component={WV as any} durationInFrames={WV_TOTAL.b} fps={30} width={1920} height={1080} defaultProps={{v: 'b'}} />
   <Composition id="L1Cover" component={L1Cover} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="GumLimitCover" component={GumLimitCover} durationInFrames={1} fps={30} width={2752} height={1536} />
   <Composition id="GumLimitThumb" component={GumLimitThumb} durationInFrames={1} fps={30} width={600} height={600} />
