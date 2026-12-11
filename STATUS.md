@@ -14,6 +14,8 @@ Dates are Europe/Sofia. Last updated: 7 Dec 2026.
   - Later: send Kit emails from hello@theexactmethod.com instead of Gmail (Kit warned about deliverability; DNS in Cloudflare, ask first). Optional paid: Cloudflare email sending ($5/mo) so existing subscribers also get freebies by email.
 
 
+## Drop 2 (11 Dec): built in workspace/community/drop2 (reel-starter.zip, 3 PDFs, example-reel.mp4, post.md). User uploads to Classroom + posts in Drops; due Mon 14 Dec.
+
 ## Week goals (set every Monday)
 - **Week of 7 Dec:** (1) a Reel with 2,000+ views; (2) at least 1 paying member in The Exact Lab.
   Tue 8 Dec: connect the funnel to the Lab (bot last-DM line, Gumroad thank-you text, last page in each free PDF); post in Bulgarian AI Facebook groups. Research 7 Dec on how paid communities grow: see the chat (freemium tier, other Skool groups, Discovery = growth speed).

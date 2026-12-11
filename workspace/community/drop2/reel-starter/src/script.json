@@ -1,0 +1,27 @@
+{
+  "title": "Example: stop asking AI to 'make it better'",
+  "keyword": "BETTER",
+  "beats": [
+    {
+      "say": "Stop asking AI to make it better.",
+      "show": {"type": "headline", "text": "Stop asking AI to make it better.", "highlight": "better"}
+    },
+    {
+      "say": "Better means nothing to it, so it guesses.",
+      "show": {"type": "card", "label": "WHAT AI HEARS", "text": "\"better\" = ??? so it guesses"},
+      "stamp": "VAGUE"
+    },
+    {
+      "say": "Tell it three things instead.",
+      "show": {"type": "list", "title": "Tell it instead:", "items": ["Who it is for", "What must change", "What must stay"]}
+    },
+    {
+      "say": "Same text, one clear brief, a different result.",
+      "show": {"type": "compare", "before": "\"Make it better\"", "after": "\"Shorter, for beginners, keep the steps\""}
+    },
+    {
+      "say": "Comment BETTER and I'll send you the full brief.",
+      "show": {"type": "cta", "line": "and I'll send you the full brief"}
+    }
+  ]
+}
