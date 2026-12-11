@@ -14,7 +14,11 @@ Dates are Europe/Sofia. Last updated: 7 Dec 2026.
   - Later: send Kit emails from hello@theexactmethod.com instead of Gmail (Kit warned about deliverability; DNS in Cloudflare, ask first). Optional paid: Cloudflare email sending ($5/mo) so existing subscribers also get freebies by email.
 
 
-## Drop 2 (11 Dec): built in workspace/community/drop2 (reel-starter.zip, 3 PDFs, example-reel.mp4, post.md). User uploads to Classroom + posts in Drops; due Mon 14 Dec.
+## Drop 2 (built 11 Dec, upload Mon 14 Dec): READY, waiting for the user
+On Monday the user asks for it: send these 5 files with SendUserFile and give the texts from post.md in copy boxes
+(module title, module description, Drops post title, Drops post body). All in workspace/community/drop2/:
+- pdf/1 How it works.pdf, pdf/2 Prompts.pdf, pdf/3 Steps.pdf, reel-starter.zip, example-reel.mp4
+- Where: all 5 files into Classroom module "Week 2"; example-reel.mp4 also attached to the Drops post. Not for IG/TikTok.
 
 ## Week goals (set every Monday)
 - **Week of 7 Dec:** (1) a Reel with 2,000+ views; (2) at least 1 paying member in The Exact Lab.
