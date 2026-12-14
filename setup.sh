@@ -106,6 +106,11 @@ python3 -c "import pandas" 2>/dev/null || pip install -q --break-system-packages
 # hand-raisers (ToolMonsters/hand-raisers @0d11fe1, MIT): this week's Reddit posts asking for what we sell, qualified, reply drafted (human posts).
 [ -d "$SK/hand-raisers" ] || cp -R "$REPO/skills/hand-raisers" "$SK/"; [ -f "$SK/hand-raisers/SKILL.md" ] && ok "hand-raisers"
 
+# Limit Fix setup (user rule 14 Dec, from our own PDF The Limit Fix section 03): chores run on Haiku.
+mkdir -p "$HOME/.claude/agents"
+for a in chore-helper Explore; do cmp -s "$REPO/agents/$a.md" "$HOME/.claude/agents/$a.md" || cp "$REPO/agents/$a.md" "$HOME/.claude/agents/"; done
+[ -f "$HOME/.claude/agents/chore-helper.md" ] && [ -f "$HOME/.claude/agents/Explore.md" ] && ok "Limit Fix agents (chore-helper + Explore on Haiku)"
+
 ok "ElevenLabs: through Composio (no key needed in the chat)"
 
 rm -rf "$TMP"

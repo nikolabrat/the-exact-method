@@ -14,7 +14,7 @@ Dates are Europe/Sofia. Last updated: 14 Dec 2026.
   - Later: send Kit emails from hello@theexactmethod.com instead of Gmail (Kit warned about deliverability; DNS in Cloudflare, ask first). Optional paid: Cloudflare email sending ($5/mo) so existing subscribers also get freebies by email.
 
 
-## Drop 2 (built 11 Dec, upload Mon 14 Dec): READY, waiting for the user
+## Drop 2 (built 11 Dec): LIVE 14 Dec (user uploaded)
 On Monday the user asks for it: send these 5 files with SendUserFile and give the texts from post.md in copy boxes
 (module title, module description, Drops post title, Drops post body). All in workspace/community/drop2/:
 - pdf/1 How it works.pdf, pdf/2 Prompts.pdf, pdf/3 Steps.pdf, reel-starter.zip, example-reel.mp4
