@@ -87,3 +87,16 @@
 | I3 ⛔ | PASS | Premise true today: default Opus 5.5 and helpers inherit it (docs 14 Dec); fix = documented `model: haiku`; set up and running in our own Claude today (chore-helper) |
 | I4 ⛔ | PASS | Limits = our only topic with keyword leads every time (L-1 first IG lead, L-2 4 comments) |
 | I5 | PASS | Differences: fix swapped (Graphify false), no "71x"/"$100 plan" (unsourced), CTA keyword LIMIT, our style |
+
+## E. Edit and finish (QA after render, 14 Dec)
+| # | Verdict | Evidence |
+|---|---|---|
+| E1 | PASS | Ref beats kept: kill by 0.6 s (zaps f6/11/16), skeptic close-ups at "2 days" and "the fix?", fix reveal, savings, "too easy?", CTA |
+| E2 | PASS | pop-scan: only planned pops (close-up cuts, bubbles, cards); remocn TrimBurst + ScribbleCircle; no banned moves |
+| E3 | PASS | Captions ≤3 words from ElevenLabs forced alignment, mint word highlight |
+| E4 | PASS after fixes | Fixed: eater labels wrapping, Opus badge contrast, KILLED over live cards, scale tilt + empty pan, messy corridor (now card column), bubbles on caption/Brick's cap, intern tag over headline, CTA placeholder wrap, falling card over caption |
+| E5 | PASS | 146 SFX (107 cues, every new element), critique PASS (variety 8.7, sync 10, speech 10); -14.0 LUFS, TP -1.3 dB |
+| E6 | PASS | 1080x1920, 30 fps, yuv420p; loop seam mean diff 0.67 |
+| E7 | PASS | Cover = frame 0 (hook headline + token eaters) |
+Flat-moment fixes: plan card + coins at 1-3.6 s; Claude orb + scribble on "Opus 5.5" at 12-14 s; bigger chips + wall at 46-52 s.
+Length 58.3 s IG / 58.7 s TT (reference 49.7 s: two voices + turn gaps; inside the 45-90 s rule).

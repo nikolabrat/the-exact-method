@@ -1,0 +1,7 @@
+Comment LIMIT and I'll send you the file that killed the token problem: a subagent that runs on Haiku, step by step in The Limit Fix (section 03).
+
+Claude Code starts on Opus, and its helpers use the same model unless you set one. Anthropic's docs say Opus costs several times more per turn than Sonnet, and Sonnet more than Haiku.
+
+One small file with model: haiku sends the chores (finding files, reading logs) to Haiku. Opus keeps the hard thinking.
+
+#claudecode #subagents #claudelimits

@@ -1,0 +1,21 @@
+01|I killed the token problem eating your twenty-dollar Claude plan.
+02|Wait. Mine dies in two days.
+03|Not anymore. One small file fixes it.
+04|So why does it die so fast?
+05|Because Claude Code starts on Opus.
+06|And every helper it sends runs on Opus too.
+07|Even the one that just searches your files.
+08|And Anthropic says Opus costs several times more per turn than Sonnet.
+09|And Sonnet more than Haiku.
+10|Okay, so what's the fix?
+11|It's called a subagent. One small file.
+12|And one line in it: model, haiku.
+13|Like an intern for the boring stuff?
+14|Exactly. Now finding files and reading logs go to Haiku.
+15|The long, messy output stays with the intern.
+16|Only a summary comes back to Opus.
+17|And my twenty dollars?
+18|Same plan. A lot more work before you hit the wall.
+19|That sounds way too easy.
+20|It is. DM me LIMIT,
+21|and I'll send you the file that killed the token problem.

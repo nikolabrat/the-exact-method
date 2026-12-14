@@ -1,0 +1,537 @@
+[
+[
+3,
+"laser beam 1",
+"zap/whoosh"
+],
+[
+6,
+"token eater 1 bursts",
+"impact/shatter"
+],
+[
+8,
+"laser beam 2",
+"zap/whoosh"
+],
+[
+11,
+"token eater 2 bursts",
+"impact/shatter"
+],
+[
+13,
+"laser beam 3",
+"zap/whoosh"
+],
+[
+16,
+"token eater 3 bursts",
+"impact/shatter"
+],
+[
+24,
+"KILLED stamp",
+"big stamp"
+],
+[
+57,
+"Claude Pro $20/mo plan card pops",
+"card pop"
+],
+[
+87,
+"coin 1 drops on plan card",
+"coin"
+],
+[
+89,
+"coin 2 drops on plan card",
+"coin"
+],
+[
+91,
+"coin 3 drops on plan card",
+"coin"
+],
+[
+93,
+"coin 4 drops on plan card",
+"coin"
+],
+[
+95,
+"coin 5 drops on plan card",
+"coin"
+],
+[
+111,
+"close-up cut + rays (02)",
+"whoosh in"
+],
+[
+112,
+"speech bubble (02)",
+"bubble pop"
+],
+[
+180,
+"back to wide (02)",
+"whoosh out"
+],
+[
+189,
+"scale appears",
+"paper slide"
+],
+[
+189,
+"top status chip flips",
+"ui chip"
+],
+[
+240,
+"file drops onto the scale",
+"drop/thud"
+],
+[
+255,
+"scale tips + \"fixed\" stamp",
+"stamp + wood creak"
+],
+[
+280,
+"task card 1 pops",
+"card pop"
+],
+[
+281,
+"small speech bubble (04)",
+"soft bubble pop"
+],
+[
+284,
+"Opus badge 1",
+"tiny tick"
+],
+[
+289,
+"task card 2 pops",
+"card pop"
+],
+[
+293,
+"Opus badge 2",
+"tiny tick"
+],
+[
+298,
+"task card 3 pops",
+"card pop"
+],
+[
+302,
+"Opus badge 3",
+"tiny tick"
+],
+[
+307,
+"task card 4 pops",
+"card pop"
+],
+[
+311,
+"Opus badge 4",
+"tiny tick"
+],
+[
+347,
+"top status chip flips",
+"ui chip"
+],
+[
+348,
+"model picker card",
+"ui open"
+],
+[
+354,
+"Claude orb pops under the model card",
+"pop"
+],
+[
+399,
+"scribble circle around Opus 5.5",
+"marker scribble"
+],
+[
+438,
+"helper card 1",
+"card flip"
+],
+[
+442,
+"helper card 2",
+"card flip"
+],
+[
+446,
+"helper card 3",
+"card flip"
+],
+[
+482,
+"Opus stamp 1",
+"stamp small"
+],
+[
+485,
+"Opus stamp 2",
+"stamp small"
+],
+[
+488,
+"Opus stamp 3",
+"stamp small"
+],
+[
+537,
+"search helper zooms in",
+"whoosh"
+],
+[
+555,
+"BIG Opus stamp",
+"big stamp"
+],
+[
+578,
+"top status chip flips",
+"ui chip"
+],
+[
+583,
+"quote card",
+"paper slide"
+],
+[
+612,
+"Opus coin column rises",
+"coins pour"
+],
+[
+688,
+"Sonnet column",
+"coins"
+],
+[
+750,
+"Haiku column (small)",
+"coin"
+],
+[
+752,
+"scribble circle on Haiku",
+"marker scribble"
+],
+[
+778,
+"close-up cut + rays (10)",
+"whoosh in"
+],
+[
+779,
+"speech bubble (10)",
+"bubble pop"
+],
+[
+842,
+"back to wide (10)",
+"whoosh out"
+],
+[
+849,
+"top status chip flips",
+"ui chip"
+],
+[
+873,
+"terminal opens + burst",
+"reveal whoosh + ui open"
+],
+[
+978,
+"keystroke",
+"keyboard key"
+],
+[
+980,
+"keystroke",
+"keyboard key"
+],
+[
+982,
+"keystroke",
+"keyboard key"
+],
+[
+984,
+"keystroke",
+"keyboard key"
+],
+[
+986,
+"keystroke",
+"keyboard key"
+],
+[
+988,
+"keystroke",
+"keyboard key"
+],
+[
+990,
+"keystroke",
+"keyboard key"
+],
+[
+992,
+"keystroke",
+"keyboard key"
+],
+[
+994,
+"keystroke",
+"keyboard key"
+],
+[
+996,
+"keystroke",
+"keyboard key"
+],
+[
+998,
+"keystroke",
+"keyboard key"
+],
+[
+999,
+"model: haiku glows + scribble",
+"success chime + scribble"
+],
+[
+1000,
+"keystroke",
+"keyboard key"
+],
+[
+1002,
+"keystroke",
+"keyboard key"
+],
+[
+1004,
+"keystroke",
+"keyboard key"
+],
+[
+1006,
+"keystroke",
+"keyboard key"
+],
+[
+1008,
+"keystroke",
+"keyboard key"
+],
+[
+1010,
+"keystroke",
+"keyboard key"
+],
+[
+1025,
+"small speech bubble (13)",
+"soft bubble pop"
+],
+[
+1035,
+"intern tag drops",
+"drop/pop"
+],
+[
+1093,
+"top status chip flips",
+"ui chip"
+],
+[
+1093,
+"two lanes appear",
+"paper slide"
+],
+[
+1100,
+"hard thinking card (Opus lane)",
+"card"
+],
+[
+1130,
+"chore chip 1 lands in Haiku lane",
+"check tick"
+],
+[
+1135,
+"chore chip 2 lands in Haiku lane",
+"check tick"
+],
+[
+1140,
+"chore chip 3 lands in Haiku lane",
+"check tick"
+],
+[
+1145,
+"chore chip 4 lands in Haiku lane",
+"check tick"
+],
+[
+1150,
+"chore chip 5 lands in Haiku lane",
+"check tick"
+],
+[
+1155,
+"chore chip 6 lands in Haiku lane",
+"check tick"
+],
+[
+1241,
+"log pile falls",
+"paper stack thud"
+],
+[
+1324,
+"summary note pops",
+"pop"
+],
+[
+1326,
+"summary slides to Opus",
+"swish"
+],
+[
+1379,
+"usage card",
+"ui open"
+],
+[
+1380,
+"small speech bubble (17)",
+"soft bubble pop"
+],
+[
+1381,
+"top status chip flips",
+"ui chip"
+],
+[
+1482,
+"chore tick 1",
+"soft tick"
+],
+[
+1486,
+"chore tick 2",
+"soft tick"
+],
+[
+1490,
+"chore tick 3",
+"soft tick"
+],
+[
+1494,
+"chore tick 4",
+"soft tick"
+],
+[
+1498,
+"chore tick 5",
+"soft tick"
+],
+[
+1502,
+"chore tick 6",
+"soft tick"
+],
+[
+1506,
+"the wall appears",
+"brick thud"
+],
+[
+1509,
+"way more room pill",
+"badge"
+],
+[
+1531,
+"small speech bubble (19)",
+"soft bubble pop"
+],
+[
+1590,
+"phone appears",
+"whoosh in"
+],
+[
+1590,
+"top status chip flips",
+"ui chip"
+],
+[
+1639,
+"keystroke (keyword)",
+"keyboard key"
+],
+[
+1642,
+"keystroke (keyword)",
+"keyboard key"
+],
+[
+1645,
+"keystroke (keyword)",
+"keyboard key"
+],
+[
+1648,
+"keystroke (keyword)",
+"keyboard key"
+],
+[
+1651,
+"keystroke (keyword)",
+"keyboard key"
+],
+[
+1656,
+"send",
+"send whoosh"
+],
+[
+1668,
+"DM lands",
+"notification ping"
+],
+[
+1681,
+"free guide stamp",
+"stamp"
+],
+[
+1752,
+"loop back to frame 0 (eaters return)",
+"reverse whoosh"
+]
+]

@@ -1,21 +1,21 @@
-S01|I killed the token problem eating your twenty-dollar Claude plan.
-B02|Wait. Mine dies in two days.
-S03|Not anymore. One small file fixes it.
-B04|So why does it die so fast?
-S05|Because Claude Code starts on Opus.
-S06|And every helper it sends runs on Opus too.
-S07|Even the one that just searches your files.
-S08|And Anthropic says Opus costs several times more per turn than Sonnet.
-S09|And Sonnet more than Haiku.
-B10|Okay, so what's the fix?
-S11|It's called a subagent. One small file.
-S12|And one line in it: model, haiku.
-B13|Like an intern for the boring stuff?
-S14|Exactly. Now finding files and reading logs go to Haiku.
-S15|The long, messy output stays with the intern.
-S16|Only a summary comes back to Opus.
-B17|And my twenty dollars?
-S18|Same plan. A lot more work before you hit the wall.
-B19|That sounds way too easy.
-S20|It is. Comment LIMIT,
-S21|and I'll send you the file that killed the token problem.
+01|I killed the token problem eating your twenty-dollar Claude plan.
+02|Wait. Mine dies in two days.
+03|Not anymore. One small file fixes it.
+04|So why does it die so fast?
+05|Because Claude Code starts on Opus.
+06|And every helper it sends runs on Opus too.
+07|Even the one that just searches your files.
+08|And Anthropic says Opus costs several times more per turn than Sonnet.
+09|And Sonnet more than Haiku.
+10|Okay, so what's the fix?
+11|It's called a subagent. One small file.
+12|And one line in it: model, haiku.
+13|Like an intern for the boring stuff?
+14|Exactly. Now finding files and reading logs go to Haiku.
+15|The long, messy output stays with the intern.
+16|Only a summary comes back to Opus.
+17|And my twenty dollars?
+18|Same plan. A lot more work before you hit the wall.
+19|That sounds way too easy.
+20|It is. Comment LIMIT,
+21|and I'll send you the file that killed the token problem.
