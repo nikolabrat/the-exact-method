@@ -18,6 +18,7 @@ Dates are Europe/Sofia. Last updated: 14 Dec 2026.
 On Monday the user asks for it: send these 5 files with SendUserFile and give the texts from post.md in copy boxes
 (module title, module description, Drops post title, Drops post body). All in workspace/community/drop2/:
 - pdf/1 How it works.pdf, pdf/2 Prompts.pdf, pdf/3 Steps.pdf, reel-starter.zip, example-reel.mp4
+- Course cover: workspace/community/art/Week 2 course cover.png (1460x752, made 14 Dec)
 - Where: all 5 files into Classroom module "Week 2"; example-reel.mp4 also attached to the Drops post. Not for IG/TikTok.
 
 ## Week goals (set every Monday)
