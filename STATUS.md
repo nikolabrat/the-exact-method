@@ -289,3 +289,10 @@ I post AI workflows like this several times a week. Follow so you don't miss the
 **IG round 10 Dec 18:15** (Chrome, switched from n.lazarovv_ to @theexactmethod first, verified): trywithmark DgxXi8yys7W, cracked.artificial DgvXqUeO7-a, chenbuildsai DgwfIgmOFaT, george.automates DgqcYU2K3OC. Note: Chrome Instagram was on the personal account; always check before commenting.
 
 **11 Dec (Lab):** new Lab cover (art/cover4.html, "The Exact Lab cover.png", no price). Welcome video for the About page built: src/WV.tsx, comps WVA (founding $7 until Dec 20, 42.1 s) and WVB (after Dec 20, $12/month, 39.2 s), 1920x1080, voices public/wvv, SFX reels/wv. **Dec 20: swap the About-page video to version B** (and remove the price from the About text). Replies answered in Skool (Aditi, Dan, Shiva). Lab in Discovery; user enabling Growth Boost.
+
+### YouTube CoS video (15 Dec evening)
+- Recorded 15 Dec (22 clips, test account alexmoore.mapleink, demo business Maple & Ink). Kit + inputs: workspace/youtube/cos/kit/. Plan: EDIT-PLAN.md + STORYBOARD.md (29 shots). Files → The Exact Lab only (user, 15 Dec).
+- Edit: data-driven Remotion comp `COS` (src/cos_plan.ts + COS.tsx), voice 27 lines (Sage), 186 SFX cues from the plan, pre-cut segments in public/cos/seg (Remotion seek on long clips was wrong → never startFrom+playbackRate on long clips). Render in 1200-frame chunks, 1 worker (full render OOMs). OCR blur sweep of render: 0 leaks.
+- 4 new skills (MIT): technical-video-script, youtube-scriptwriting, video-editing, screen-recording-demos (setup.sh).
+- Open: user cleanup → switch off "Maple & Ink daily brief" scheduled task (7:49 weekdays), name back from Alex, memory on. Then: title, description + chapters, thumbnail, Lab post with the kit, publish Fri 18.
+- F-1 published 15 Dec 20:00 (https://www.instagram.com/reel/Dg97yxgudPI/). Log stats 16 Dec.

@@ -1,0 +1,27 @@
+01|Every weekday morning, this writes my plan for the day. It reads my email and my calendar, tells me the three things that matter, and writes my replies as drafts. It has never sent a single email on its own.
+02|Same question, same Claude. On the left, it knows nothing about me. On the right, it knows my business, my week, and my inbox.
+03|You need a paid Claude plan, the desktop app, and Gmail with Google Calendar. No code. I'll build the whole thing in front of you in a few minutes, and every file I use is in The Exact Lab. The link is in the description.
+04|Here's the whole system. One folder on your computer. Three files that tell Claude who you are, how you write, and what's on your plate. A rules file, so it reads them every time. Then Gmail, Calendar, and three skills. That's it.
+05|For this video I'm using a demo business, Maple and Ink, run by Alex. Real emails, a real calendar, but nobody's private inbox.
+06|Step one: give Claude the business. I start a new chat, connect an empty folder, and paste my rough notes, typos and all. I ask it to turn them into a clean instructions file: who I am, what I sell, this quarter's goals, the people, and the rules.
+07|Notice it didn't just tidy up. It worked out that Priya's invoice is thirteen days late, and that the restock is due Thursday.
+08|Step two: how you write. I paste three emails I actually sent, and ask it to study them. It picks up the details: short sentences, "Hi" for clients and "Hey" for suppliers, and I sign off with just "Alex". Every draft it writes later follows this file.
+09|Step three: everything on my plate. One messy paragraph in, a status file out, with today, this week, what's overdue, what I'm waiting on, and a dated log. This file is the memory of the whole system. Claude reads it every morning, and updates it every time it does something.
+10|Last part of the setup: make it permanent. I tell Claude to read those three files at the start of every session, to keep the status file current, and to never send, reply to, or forward email. It saves that as Claude dot M D, the file it checks first in this folder.
+11|Now the part most people get nervous about. Giving it your inbox.
+12|Here's Alex's real week. A focus block Wednesday morning, a call with Jordan at three, the Etsy restock deadline on Thursday, and the printer call on Friday.
+13|And the inbox. A client wants to move a call, a customer wants a refund, the printer sent a quote, my assistant has a question, and one newsletter nobody needs.
+14|Connecting takes a minute. In the plus menu, open Plugins, search for Gmail, and connect it with your Google account. Then the same for Google Calendar.
+15|First test: what's on my calendar this week? It gets all four, and then it flags that Jordan's email asks to move his call. It's already cross-checking.
+16|This is the most important setting in the video. Open Gmail's permissions, and set send, reply, and forward to Blocked. Now it can't send anything. Drafts are allowed, and only after I approve them. The rule in the file asks it not to send. This setting makes sure it can't.
+17|Skills are saved routines Claude can run on command. I ask it to build three: a daily brief, draft replies, and a weekly review, each with exactly what to read and what to give back.
+18|It writes them, and offers to save each one. One click each, and they're installed.
+19|It also zipped them into the folder, so you can share them. Here's the daily brief from the inside: read the files, check the calendar and the last day of email, answer in a fixed format, update the status file, and never send.
+20|Here's the payoff. A brand-new chat, four words: run my daily brief. It loads the skill and the files on its own.
+21|Top three: finish Jordan's logos, answer Sam, and sort out Hannah's refund. Then the schedule, who needs me, what's overdue, and a heads-up I would have missed: if Jordan's call moves to Thursday, it lands on restock day.
+22|Then: draft the replies. It writes three, to Jordan, Sam, and Hannah, in my voice, and it leaves a check marker wherever only I can decide, like the new price, or whether I have the file. It skipped Dana and Priya, because they didn't ask for anything. In Gmail: three drafts, zero sent.
+23|One more sentence makes it automatic: every weekday at eight, run my daily brief. It set it for seven forty-nine, so a busy server doesn't delay it.
+24|Two honest catches. Because it reads files on your computer, your laptop has to be awake, with the Claude app open, at that time. And open the task once, to make sure it's allowed into the folder.
+25|And on Friday: run my weekly review. What got done, what slipped, money in and owed, and next week's top three.
+26|So, the same question as the start. What should I focus on today? Before: generic advice. Now: reply to Sam, Jordan, and Hannah, and your drafts are already waiting.
+27|Everything I typed, the three skills, and the ready-made files are in The Exact Lab. The link is in the description. Set it up once, and every morning starts with a plan.
