@@ -1,0 +1,5 @@
+DM me LIMIT and I'll send you The Limit Fix (free). The opusplan setup is in section 05, page 6.
+
+Claude Code starts on Opus, so Opus does everything, even the typing. Check where your usage goes with /usage, then switch to /model opusplan: Opus plans, Sonnet does the work. Same plan, more work before the limit.
+
+#claudecode #claudeai #aiproductivity

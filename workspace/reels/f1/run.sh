@@ -1,0 +1,2 @@
+cd /home/claude/the-exact-method/workspace/reels/f1; python3 make_sheet.py; K=~/.claude/skills/real-sfx/scripts
+for p in ig tt; do python3 $K/mix.py sheet_$p.json --out out/f1_${p}_sfx.mp4 --voice-safe --voice-depth light --no-match-layer --sfx-trim-db -1.5 2>&1 | grep loudness || true; python3 $K/critique.py out/f1_${p}_sfx_resolved_cues.json out/f1_${p}_sfx_sfx_track.wav --voice --out critique_$p.md >/dev/null 2>&1; sed -n 3,30p critique_$p.md|cut -c1-260; done
