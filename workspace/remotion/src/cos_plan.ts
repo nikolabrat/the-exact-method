@@ -48,7 +48,7 @@ export const anchor = (ref: string, fb?: Box, t?: number): Box => {
 export const CHAPTERS: {from: string; title: string; color: string}[] = [
   {from: '01', title: 'What it does', color: '#D9534A'},
   {from: '04', title: 'One folder, three files', color: '#F2B632'},
-  {from: '12', title: 'Connect Gmail + Calendar safely', color: '#8FB8E8'},
+  {from: '12', title: 'Connect Gmail + Calendar', color: '#8FB8E8'},
   {from: '17', title: 'Build the three skills', color: '#6BE0A0'},
   {from: '20', title: 'Run it: brief + drafts', color: '#D97757'},
   {from: '23', title: 'Put it on autopilot', color: '#2F7A52'},
@@ -67,7 +67,7 @@ const DEVICE: Box = [1650, 120, 270, 360]; // right panel "Used in this session"
 export const SHOTS: Shot[] = [
   // CH1
   {id: 'S01', beat: '01', layout: 'card', sage: 'hidden',
-    segs: [{clip: 'brief', a: 55, b: 64, sp: 1, fit: true}],
+    segs: [{clip: 'brief', a: 55, b: 61.5, sp: 1, fit: true}],
     cam: [{at: 0, box: 'brief:TOP 3'}, {at: 'w:calendar', box: 'brief:NEEDS YOU'}],
     ov: [{k: 'pin', at: 20, until: 'w:calendar', p: 'brief:TOP 3', n: 1, label: 'what matters'}]},
   {id: 'S02', beat: '01', from: 'w:writes#2', layout: 'card', sage: 'hidden',
@@ -122,15 +122,6 @@ export const SHOTS: Shot[] = [
     segs: [{clip: 'calq', a: 0.5, b: 2.5}, {clip: 'calq', a: 2.5, b: 38, fit: true}, {clip: 'calq', a: 38, b: 50.3}],
     cam: [{at: 0, box: [130, 620, 1230, 330]}, {at: 'w:all', box: [380, 150, 1150, 560]}, {at: 'w:flags', box: 'calq:match'}],
     ov: [{k: 'scr', at: 'w:flags', box: 'calq:match', color: '#D9534A'}]},
-  {id: 'S17', beat: '16', layout: 'presenter', sage: 'full',
-    segs: [{clip: 'lock', a: 0, b: 3.5, sp: 0.55}, {clip: 'lock', a: 3.5, b: 3.6, freeze: true}],
-    cam: [{at: 0, box: 'full'}, {at: 'w:set', box: [190, 440, 760, 520]}, {at: 'w:Drafts', box: [190, 120, 760, 180]}],
-    ov: [
-      {k: 'stamp', at: 'w:send', xy: [0, 0], p: [640, 900, 200, 34], text: 'BLOCKED', color: '#D9534A', rot: -5, big: true, until: 'w:Drafts'},
-      {k: 'stamp', at: 'w:reply', xy: [0, 0], p: [640, 828, 200, 34], text: 'BLOCKED', color: '#D9534A', rot: 2, big: true, until: 'w:Drafts'},
-      {k: 'stamp', at: 'w:forward', xy: [0, 0], p: [640, 466, 200, 34], text: 'BLOCKED', color: '#D9534A', rot: 5, big: true, until: 'w:Drafts'},
-      {k: 'label', at: 'w:approve', xy: [1320, 860], text: '✓ drafts, with my OK', color: '#6BE0A0'},
-      {k: 'label', at: 'w:sure', xy: [1320, 960], text: 'It can\'t send.', color: '#181714'}]},
   // CH4
   {id: 'S18', beat: '17', layout: 'card', sage: 'corner', recall: 20,
     segs: [{clip: 'skills', a: 0.5, b: 3.5}, {clip: 'skills', a: 3.5, b: 68, fit: true}],
@@ -156,9 +147,9 @@ export const SHOTS: Shot[] = [
   {id: 'S22b', beat: '21', from: 'w:schedule', layout: 'card', sage: 'hidden',
     segs: [{clip: 'brief', a: 63.1, b: 63.3, freeze: true}],
     cam: [{at: 0, box: [110, 85, 1000, 140]}, {at: 'w:needs', box: [110, 190, 1000, 280]}, {at: 'w:overdue', box: [110, 470, 1000, 150]}, {at: 'w:heads', box: [110, 640, 1300, 240]}],
-    ov: [{k: 'scr', at: 'w:overdue', box: [540, 580, 190, 34], color: '#D9534A'}, {k: 'hl', at: 'w:Thursday', box: [140, 680, 1300, 60], color: '#D97757'}, {k: 'label', at: 'w:missed', xy: [1430, 985], text: 'I\'d have missed this', color: '#D97757'}]},
+    ov: [{k: 'scr', at: 'w:overdue', box: [540, 580, 190, 34], color: '#D9534A'}, {k: 'hl', at: 'w:Thursday', box: [140, 686, 1300, 40], color: '#D97757'}, {k: 'label', at: 'w:missed', xy: [1430, 985], text: 'I\'d have missed this', color: '#D97757'}]},
   {id: 'S23', beat: '22', layout: 'card', sage: 'corner-then-hidden',
-    segs: [{clip: 'drafts', a: 0.5, b: 45, fit: true}, {clip: 'drafts', a: 45, b: 60}, {clip: 'drafts', a: 67.2, b: 67.7}],
+    segs: [{clip: 'drafts', a: 4.0, b: 45, fit: true}, {clip: 'drafts', a: 45, b: 53}, {clip: 'drafts', a: 67.2, b: 67.7}],
     cam: [{at: 0, box: 'full'}, {at: 'w:three', box: 'drafts:DRAFTS READY'}, {at: 'w:skipped', box: 'drafts:Not drafted'}, {at: 'w:Gmail', box: 'drafts:Sam'}],
     ov: [{k: 'label', at: 'w:decide', until: 'w:skipped', xy: [1430, 985], text: 'only you decide these', color: '#F2B632'}, {k: 'stamp', at: 'w:zero', xy: [1350, 760], text: '3 drafts · 0 sent', color: '#2F7A52', rot: -4, fs: 52}]},
   // CH6

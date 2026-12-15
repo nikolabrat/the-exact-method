@@ -294,5 +294,6 @@ I post AI workflows like this several times a week. Follow so you don't miss the
 - Recorded 15 Dec (22 clips, test account alexmoore.mapleink, demo business Maple & Ink). Kit + inputs: workspace/youtube/cos/kit/. Plan: EDIT-PLAN.md + STORYBOARD.md (29 shots). Files → The Exact Lab only (user, 15 Dec).
 - Edit: data-driven Remotion comp `COS` (src/cos_plan.ts + COS.tsx), voice 27 lines (Sage), 186 SFX cues from the plan, pre-cut segments in public/cos/seg (Remotion seek on long clips was wrong → never startFrom+playbackRate on long clips). Render in 1200-frame chunks, 1 worker (full render OOMs). OCR blur sweep of render: 0 leaks.
 - 4 new skills (MIT): technical-video-script, youtube-scriptwriting, video-editing, screen-recording-demos (setup.sh).
+- v2 (15 Dec night): 1440p from the original recordings (deblock + lanczos, near-lossless segments, PNG frames, no re-encode), colour-matched patches instead of blur, Gmail-lock beat dropped (user: most people want Claude to send). 4:58. OCR leak scan clean. Chapters: 0:00, 0:33, 2:13, 2:52, 3:22, 4:04, 4:24.
 - Open: user cleanup → switch off "Maple & Ink daily brief" scheduled task (7:49 weekdays), name back from Alex, memory on. Then: title, description + chapters, thumbnail, Lab post with the kit, publish Fri 18.
 - F-1 published 15 Dec 20:00 (https://www.instagram.com/reel/Dg97yxgudPI/). Log stats 16 Dec.

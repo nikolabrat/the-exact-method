@@ -27,7 +27,7 @@ import {L2, L2_TOTAL, L2Cover} from './L2';
 import {M1, M1_TOTAL, M1Cover} from './M1';
 import {L3, L3_TOTAL, L3Cover} from './L3';
 import {F1, F1_TOTAL, F1Cover} from './F1';
-import {COS, COS_TOTAL} from './COS';
+import {COS, COS_TOTAL, COSHQ} from './COS';
 import {I1, I1_TOTAL, I1Cover} from './I1';
 import {A1, A1_TOTAL, A1Cover} from './A1';
 import {N10, N10_TOTAL, N10Cover} from './N10';
@@ -200,6 +200,7 @@ const Root: React.FC = () => (
   <Composition id="L3Cover" component={L3Cover} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="F1IG" component={F1 as any} durationInFrames={F1_TOTAL.ig} fps={30} width={1080} height={1920} defaultProps={{platform: 'ig'}} />
   <Composition id="F1TT" component={F1 as any} durationInFrames={F1_TOTAL.tt} fps={30} width={1080} height={1920} defaultProps={{platform: 'tt'}} />
+  <Composition id="COSHQ" component={COSHQ} durationInFrames={COS_TOTAL} fps={30} width={2560} height={1440} />
   <Composition id="COS" component={COS} durationInFrames={COS_TOTAL} fps={30} width={1920} height={1080} />
   <Composition id="F1Cover" component={F1Cover} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="I1IG" component={I1 as any} durationInFrames={I1_TOTAL.ig} fps={30} width={1080} height={1920} defaultProps={{platform: 'ig'}} />

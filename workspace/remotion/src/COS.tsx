@@ -24,7 +24,7 @@ const Fonts: React.FC = () => (
 );
 
 // ---------- layouts (frame px)
-const CARD: R4 = {x: 116, y: 64, w: 1688, h: 952};
+const CARD: R4 = {x: 72, y: 60, w: 1776, h: 999};
 const PRES: R4 = {x: 740, y: 190, w: 1120, h: 630};
 const SPL: R4 = {x: 80, y: 250, w: 860, h: 484};
 const SPR: R4 = {x: 980, y: 250, w: 860, h: 484};
@@ -37,7 +37,7 @@ const viewOf = (b: Box | 'full' | string, t?: number): R4 => {
   // a text anchor is one heading/word: frame it with the lines under it
   const box: Box = typeof b === 'string' ? [raw[0] - 40, raw[1] - 40, Math.max(raw[2], 980), raw[3] + 300] : raw;
   const [x, y, w, h] = box;
-  let vw = Math.max(w * 1.25, h * 1.25 * (16 / 9), BASE.w / 2.4);
+  let vw = Math.max(w * 1.25, h * 1.25 * (16 / 9), BASE.w / 1.8);
   vw = Math.min(vw, BASE.w);
   const vh = vw * (9 / 16);
   const cx = x + w / 2, cy = y + h / 2;
@@ -62,11 +62,11 @@ const camAt = (f: number, s: ShotT, cams: Cam[] | undefined, segs?: any[]): R4 =
 const toFrame = (card: R4, v: R4, sx: number, sy: number) => ({x: card.x + ((sx - v.x) * card.w) / v.w, y: card.y + ((sy - v.y) * card.h) / v.h, k: card.w / v.w});
 
 // ---------- blur (source px, by clip + source time)
-type BR = {clip: string; t_start: number; t_end: number; box: Box};
+type BR = {clip: string; t_start: number; t_end: number; box: Box; c?: string};
 const BL = (BLUR as unknown as BR[]);
 const CLAUDE_CLIPS = new Set(['b02a', 'b03', 'b04', 'b05', 'calq', 'skills', 'brief', 'drafts', 'sched', 'weekly', 'after', 'b01']);
-const blursFor = (clip: string, t: number, extraMenus: boolean): Box[] => {
-  const out: Box[] = BL.filter((b) => b.clip === clip && t >= b.t_start - 0.6 && t <= b.t_end + 0.6).map((b) => b.box);
+const blursFor = (clip: string, t: number, extraMenus: boolean): BR[] => {
+  const out: BR[] = BL.filter((b) => b.clip === clip && t >= b.t_start && t <= b.t_end);
   return out;
 };
 
@@ -84,10 +84,10 @@ const Footage: React.FC<{s: ShotT; f: number; card: R4; segs: any[]; cams?: Cam[
       <div style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transformOrigin: '0 0', transform: `scale(${k}) translate(${-v.x}px, ${-v.y}px)`}}>
         {plan.map((g, i) => (
           <Sequence key={i} from={s.a + g.from} durationInFrames={g.dur} layout="none">
-            <OffthreadVideo src={staticFile(`cos/seg/${s.id}_${side}_${i}.mp4`)} muted style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080}} />
+            <OffthreadVideo src={staticFile(`cos/hq/${s.id}_${side}_${i}.mp4`)} muted style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080}} />
           </Sequence>
         ))}
-        {blurs.map((b, i) => <div key={i} style={{position: 'absolute', left: b[0], top: b[1], width: b[2], height: b[3], backdropFilter: 'blur(14px)', background: 'rgba(40,38,34,0.35)', borderRadius: 8}} />)}
+        {blurs.map((b, i) => <div key={i} style={{position: 'absolute', left: b.box[0], top: b.box[1], width: b.box[2], height: b.box[3], background: b.c ?? '#1f1e1c'}} />)}
       </div>
       {cur.sp > 1.6 && (
         <div style={{position: 'absolute', right: 26, top: 22, background: C.card, border: `3px solid ${C.ink}`, borderRadius: 99, padding: '4px 16px', fontFamily: 'Plex', fontSize: 26, color: C.ink}}>{'⏩'} {Math.round(cur.sp)}×</div>
@@ -350,3 +350,9 @@ export const COS: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+export const COSHQ: React.FC = () => (
+  <AbsoluteFill style={{background: '#E9E5DA'}}>
+    <div style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transform: 'scale(1.3333333333)', transformOrigin: '0 0'}}><COS /></div>
+  </AbsoluteFill>
+);
