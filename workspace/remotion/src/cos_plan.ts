@@ -71,7 +71,7 @@ export const SHOTS: Shot[] = [
     cam: [{at: 0, box: 'brief:TOP 3'}, {at: 'w:calendar', box: 'brief:NEEDS YOU'}],
     ov: [{k: 'pin', at: 20, until: 'w:calendar', p: 'brief:TOP 3', n: 1, label: 'what matters'}]},
   {id: 'S02', beat: '01', from: 'w:writes#2', layout: 'card', sage: 'hidden',
-    segs: [{clip: 'drafts', a: 66.0, b: 67.7, fit: true}],
+    segs: [{clip: 'drafts', a: 67.2, b: 67.7, fit: true}],
     cam: [{at: 0, box: 'full'}, {at: 8, box: 'drafts:Sam'}],
     ov: [{k: 'hl', at: 26, box: 'drafts:Sam'}, {k: 'stamp', at: 'w:never', xy: [1300, 760], text: '0 emails sent', color: '#2F7A52', rot: -4, fs: 56}]},
   {id: 'S03', beat: '02', layout: 'split', sage: 'hidden',
@@ -158,7 +158,7 @@ export const SHOTS: Shot[] = [
     cam: [{at: 0, box: [110, 85, 1000, 140]}, {at: 'w:needs', box: [110, 190, 1000, 280]}, {at: 'w:overdue', box: [110, 470, 1000, 150]}, {at: 'w:heads', box: [110, 640, 1300, 240]}],
     ov: [{k: 'scr', at: 'w:overdue', box: [540, 580, 190, 34], color: '#D9534A'}, {k: 'hl', at: 'w:Thursday', box: [140, 680, 1300, 60], color: '#D97757'}, {k: 'label', at: 'w:missed', xy: [1430, 985], text: 'I\'d have missed this', color: '#D97757'}]},
   {id: 'S23', beat: '22', layout: 'card', sage: 'corner-then-hidden',
-    segs: [{clip: 'drafts', a: 0.5, b: 45, fit: true}, {clip: 'drafts', a: 45, b: 60}, {clip: 'drafts', a: 66.0, b: 67.7}],
+    segs: [{clip: 'drafts', a: 0.5, b: 45, fit: true}, {clip: 'drafts', a: 45, b: 60}, {clip: 'drafts', a: 67.2, b: 67.7}],
     cam: [{at: 0, box: 'full'}, {at: 'w:three', box: 'drafts:DRAFTS READY'}, {at: 'w:skipped', box: 'drafts:Not drafted'}, {at: 'w:Gmail', box: 'drafts:Sam'}],
     ov: [{k: 'label', at: 'w:decide', until: 'w:skipped', xy: [1430, 985], text: 'only you decide these', color: '#F2B632'}, {k: 'stamp', at: 'w:zero', xy: [1350, 760], text: '3 drafts · 0 sent', color: '#2F7A52', rot: -4, fs: 52}]},
   // CH6
