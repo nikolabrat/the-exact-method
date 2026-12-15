@@ -1,0 +1,15 @@
+01|Claude can now fix your usage limit, for absolutely free.
+02|Here's how it works. Open Claude Code and type slash usage.
+03|It shows you exactly what's eating your limit.
+04|Every skill, every subagent, every plugin, in percent.
+05|And if you never changed your model, that's Opus doing all of it.
+06|Even the easy part, where it just types out the code.
+07|And Anthropic says Opus costs several times more per turn than Sonnet.
+08|So type slash model, opusplan.
+09|Now press Shift Tab to plan, and Opus maps out the whole job.
+10|You approve the plan, and Sonnet takes over the typing.
+11|Opus only thinks. Sonnet does the work.
+12|Same plan. Way more work before you hit the wall.
+13|But the craziest part?
+14|It's already inside Claude Code. Nothing to install, nothing to buy.
+15|For the full setup, comment LIMIT, and I'll send you the guide that fixes your limit.
