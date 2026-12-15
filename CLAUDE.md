@@ -64,6 +64,7 @@ does not: IDs, file locations, tools and step-by-step workflows.
    For anything made for the audience (scripts, captions, pins, DMs, emails, offers, topic plans), apply the
    **growth-system** skill (`skills/growth-system/SKILL.md`, installed by setup.sh). Update it after every email
    of the Short Form Growth System course the user sends, and log the email in its source table.
+   **Long-video skills (15 Dec, MIT, YouTube tutorials):** technical-video-script + youtube-scriptwriting (script, hook, beats), video-editing + screen-recording-demos (cuts, zooms, cursor focus, speed-ups on screen recordings).
    **Limit Fix setup (user rule 14 Dec, every task):** setup.sh installs `agents/chore-helper.md` and `agents/Explore.md` (both `model: haiku`) into ~/.claude/agents. Send file searches, log/long-output reading, page reads and transcripts to chore-helper (Haiku); legwork to Sonnet agents (point 4); the main model only judges and writes. Keep big outputs out of the main chat (summaries only).
 4. **Usage split (from 3 Dec, every chat, everything): the main model judges, cheaper agents do the legwork.**
    Main model (this chat): audits, scripts, creative/build decisions, composition code, final QA, every message to the user.

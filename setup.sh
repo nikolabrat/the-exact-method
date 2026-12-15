@@ -105,6 +105,8 @@ python3 -c "import pandas" 2>/dev/null || pip install -q --break-system-packages
 [ -d "$SK/reddit-automation" ] || cp -R "$REPO/skills/reddit-automation" "$SK/"; [ -f "$SK/reddit-automation/SKILL.md" ] && ok "reddit-automation"
 # hand-raisers (ToolMonsters/hand-raisers @0d11fe1, MIT): this week's Reddit posts asking for what we sell, qualified, reply drafted (human posts).
 [ -d "$SK/hand-raisers" ] || cp -R "$REPO/skills/hand-raisers" "$SK/"; [ -f "$SK/hand-raisers/SKILL.md" ] && ok "hand-raisers"
+# Long-video skills (15 Dec, all MIT, copies in skills/): technical-video-script (samber), youtube-scriptwriting (cdeistopened), video-editing (affaan-m/ecc), screen-recording-demos (iamaanahmad).
+for s in technical-video-script youtube-scriptwriting video-editing screen-recording-demos; do [ -d "$SK/$s" ] || cp -R "$REPO/skills/$s" "$SK/"; [ -f "$SK/$s/SKILL.md" ] && ok "$s"; done
 
 # Limit Fix setup (user rule 14 Dec, from our own PDF The Limit Fix section 03): chores run on Haiku.
 mkdir -p "$HOME/.claude/agents"
