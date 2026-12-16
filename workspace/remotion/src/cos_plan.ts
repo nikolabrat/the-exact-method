@@ -208,7 +208,10 @@ export const SHOT_T: ShotT[] = SHOTS.map((s, i) => {
   const nxt = SHOTS[i + 1];
   const b = nxt ? (nxt.beat === s.beat ? resolve(nxt.beat, nxt.from!, bt.start) : bt.end) : bt.end;
   const fix = (g?: Seg[]) => g?.map((x) => (x.until !== undefined ? {...x, untilF: resolve(s.beat, x.until, a) - a} : x));
-  return {...s, a, b, segs: fix(s.segs), segsR: fix(s.segsR)};
+  // highlights that sit on moving footage drift: keep them only on still frames; labels/stamps are frame-fixed
+  const STILL = new Set(['S09', 'S10', 'S14', 'S22', 'S22b']);
+  const ov = STILL.has(s.id) ? s.ov : (s.ov ?? []).filter((o) => o.k === 'label' || o.k === 'stamp');
+  return {...s, a, b, ov, segs: fix(s.segs), segsR: fix(s.segsR)};
 });
 
 // footage: frame-in-shot -> {clip, t (source sec), seg index}

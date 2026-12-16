@@ -33,7 +33,7 @@ for (const s of SHOT_T) {
   if (s.layout === 'split') { add(s.a + 12, 'l3_cardboard_thud', -22, s.id + ' split lands'); if (s.id === 'S27') add(s.b - 60, 'f1_chime', -20, 'after highlight'); }
   if (s.layout === 'title') { add(s.a + 8, 'f1_card_slide', -22, 'title'); ['paid', 'desktop', 'Gmail', 'code', 'Lab'].forEach((x) => pop(w(x), 'title chip ' + x)); }
   if (s.layout === 'map') { pop(w('folder'), 'map folder'); [0, 10, 20].forEach((d) => pop(w('Three') + d, 'map file')); add(w('rules'), 'f1_stamp_ink', -22, 'map rules'); add(w('Gmail'), 'click', -26, 'plug'); add(w('Gmail') + 8, 'click', -26, 'plug'); add(w('skills'), 'f1_card_slide', -24, 'map skills'); add(w("That's"), 'tick', -24, 'clock'); add(w("That's") + 8, 'f1_chime', -21, 'map pulse'); }
-  if (s.layout === 'demo') { pop(s.a + 6, 'demo card'); pop(s.a + 14, 'demo sub'); }
+  if (s.layout === 'demo') { pop(s.a + 6, 'demo card'); pop(s.a + 14, 'demo sub'); add(w('purpose'), 'f1_stamp_ink', -22, 'never send'); pop(w('proof'), 'proof label', -22); }
   if (s.layout === 'rehook') { add(s.a + 4, 'f1_card_slide', -22, 'rehook'); add(w('inbox'), 'l3_wood_block', -24, 'shake'); add(w('inbox') + 7, 'l3_wood_block', -27, 'shake 2'); }
   if (s.layout === 'catches') { pop(w('laptop'), 'catch 1', -22); pop(w('open'), 'catch 2', -22); }
   if (s.layout === 'outro') { pop(w('Everything'), 'outro card'); add(w('Lab'), 'f1_stamp_ink', -22, 'outro lab'); add(s.b - 20, 'f1_chime', -22, 'end'); }

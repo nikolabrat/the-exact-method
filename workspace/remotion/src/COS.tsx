@@ -286,11 +286,16 @@ const Rehook: React.FC<{f: number; s: ShotT}> = ({f, s}) => {
 };
 const Demo: React.FC<{f: number; s: ShotT}> = ({f, s}) => (
   <>
-    <div style={{position: 'absolute', inset: 0, filter: `blur(${lerp(12, 0, r(f, s.b - 50, s.b))}px)`, opacity: 0.55}}>
+    <div style={{position: 'absolute', inset: 0, filter: `blur(${lerp(12, 0, r(f, s.b - 14, s.b))}px)`, opacity: 0.55}}>
       <Footage s={s} f={f} card={CARD} segs={s.segs!} />
     </div>
     <Label x={960} y={480} text={<span>Demo business: <span style={{fontFamily: 'Newsreader', fontStyle: 'italic', color: C.red}}>Maple &amp; Ink</span></span>} color={C.card} s={r(f, s.a + 4, s.a + 14, BACK)} fs={64} />
     <Label x={960} y={600} text="Alex · printable planners + design work" color={C.soft} s={r(f, s.a + 12, s.a + 22, BACK)} fs={32} />
+    {(() => { const t1 = resolve(s.beat, 'w:purpose', s.a), t2 = resolve(s.beat, 'w:proof', s.a);
+      return <>
+        <Label x={960} y={760} text="Set to never send email (on purpose)" color={C.orange} s={r(f, t1, t1 + 9, BACK)} fs={38} rot={-2} />
+        <Label x={960} y={880} text={'"0 sent" = proof it follows your rules'} color={C.mint} s={r(f, t2, t2 + 9, BACK)} fs={34} rot={1} />
+      </>; })()}
   </>
 );
 const Catches: React.FC<{f: number; s: ShotT}> = ({f, s}) => {
