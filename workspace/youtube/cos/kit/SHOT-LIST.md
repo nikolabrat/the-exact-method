@@ -35,10 +35,10 @@ Record, wait 2 s, do the step, wait 2 s after Claude finishes, stop. Waits get s
 2. You're going to be my chief of staff. Here are my rough notes on my business. Turn them into a clear business-instructions.txt in this folder: who I am, what I sell, this quarter's goals, the people, and the rules for how you work for me.
 3. Here are 3 emails I actually sent. Study how I write and save a short writing-style.txt in this folder you can follow when you draft as me.
 4. Here's everything on my plate. Make a STATUS.md in this folder with sections for Today, This week, Overdue, Waiting on, and a dated Log. Keep it short.
-5. Save this as the instructions for this folder: at the start of every session, read business-instructions.txt, writing-style.txt and STATUS.md, and keep STATUS.md up to date. Never send, reply to or forward email, only create drafts.
+5. Save this as the instructions for this folder: at the start of every session, read business-instructions.txt, writing-style.txt and STATUS.md, and keep STATUS.md up to date. For email, follow the EMAIL RULE in business-instructions.txt.
 6. What's on my calendar from Wednesday to Friday?
-7. Build me 3 skills as skill folders with a SKILL.md each, then zip each folder into this folder: daily-brief (reads STATUS.md, today's and tomorrow's calendar and the last 24 hours of email, gives me top 3 priorities, schedule, emails that need me and what's overdue, then updates STATUS.md), draft-replies (writes Gmail drafts in my style, never sends), weekly-review (what got done, what slipped, money in and owed, next week's top 3, then updates STATUS.md).
+7. Build me 3 skills as skill folders with a SKILL.md each, then zip each folder into this folder: daily-brief (reads STATUS.md, today's and tomorrow's calendar and the last 24 hours of email, gives me top 3 priorities, schedule, emails that need me and what's overdue, then updates STATUS.md), draft-replies (writes replies in my style and follows my EMAIL RULE), weekly-review (what got done, what slipped, money in and owed, next week's top 3, then updates STATUS.md).
 8. Run my daily brief.
-9. Draft replies to the emails that need me. Drafts only, don't send anything.
+9. Draft replies to the emails that need me.
 10. Every weekday at 8:00, run my daily brief.
 11. Run my weekly review.

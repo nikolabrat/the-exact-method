@@ -22,7 +22,7 @@ Goal: Alex reads this in 1 minute and knows what to do today.
 **Overdue** (from STATUS.md, with how many days late)
 
 ## Rules
-- Never send, reply or forward any email.
+- Do not send email from this skill. Replies are the draft-replies skill's job.
 - Do not change or delete calendar events.
 - If a source is missing or empty, say so in one line. Do not invent items.
 - Money in USD.

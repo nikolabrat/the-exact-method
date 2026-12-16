@@ -1,11 +1,11 @@
 ---
 name: draft-replies
-description: Use when Alex asks to answer emails or draft replies. Creates Gmail drafts in Alex's voice using writing-style.txt. Never sends anything.
+description: Use when Alex asks to answer emails or draft replies. Writes replies in Alex's voice using writing-style.txt and follows the EMAIL RULE in business-instructions.txt.
 ---
 
 # Draft replies
 
-Goal: reply drafts waiting in Gmail, ready for Alex to read and send.
+Goal: replies in Alex's voice, handled the way the EMAIL RULE says (drafts, send after approval, or send).
 
 ## Steps
 1. Read writing-style.txt and STATUS.md in the connected folder.
@@ -20,6 +20,6 @@ Goal: reply drafts waiting in Gmail, ready for Alex to read and send.
 - A separate list: "Needs your decision" with the exact question for Alex (for example, which date to offer).
 
 ## Rules
-- NEVER send, reply, forward or schedule an email. Drafts only.
+- Follow the EMAIL RULE in business-instructions.txt. If it is missing or unclear, make drafts only and ask Alex which rule he wants.
 - Do not promise refunds, discounts or dates that are not in STATUS.md. Put them in the decision list.
 - Do not delete any email or draft.
