@@ -247,7 +247,9 @@ async function sendFinal(env, auth, igsid, st) {
     const r0 = await send(auth, igsid, { text: f.pre });
     if (!r0.ok) await log(env, { kind: "step4-pre-failed", user: mask(st.user), kw: st.kw, err: r0.error });
   }
-  const r = await send(auth, igsid, buttons(f.text, [{ type: "web_url", title: f.btn, url: f.url }, { type: "web_url", title: f.lab.btn, url: f.lab.url }]));
+  const btns = [{ type: "web_url", title: f.btn, url: f.url }];
+  if (f.lab && f.lab.btn && f.lab.url) btns.push({ type: "web_url", title: f.lab.btn, url: f.lab.url });
+  const r = await send(auth, igsid, buttons(f.text, btns));
   await log(env, { kind: "step4-delivered", user: mask(st.user), kw: st.kw, ok: r.ok, err: r.error });
 }
 
