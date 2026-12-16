@@ -2,7 +2,7 @@
 // A comment qualifies when its text contains one of KEYWORDS as a whole word (case-insensitive).
 // If several appear, the first one in the text wins.
 
-export const KEYWORDS = ["NARROW", "PLAIN", "VIDEO", "METHOD", "PROMPT", "LIMIT", "BOT", "INSTALL"];
+export const KEYWORDS = ["NARROW", "PLAIN", "VIDEO", "METHOD", "PROMPT", "LIMIT", "BOT", "INSTALL", "BRIEF"];
 
 export const GUIDES = {
   NARROW: { name: "The Narrowing Method", link: "https://theexactmethod.gumroad.com/l/bwydhs" },
@@ -12,6 +12,7 @@ export const GUIDES = {
   LIMIT: { name: "The Limit Fix", link: "https://theexactmethod.gumroad.com/l/xjvwrn" },
   BOT: { name: "Your Own Comment-to-DM Bot: How It Works", link: "https://theexactmethod.gumroad.com/l/qylpo" },
   INSTALL: { name: "The 4 Installs", link: "https://theexactmethod.gumroad.com/l/the-4-installs" },
+  BRIEF: { name: "The AI chief of staff kit", link: "https://www.skool.com/the-exact-lab-8575/about", lab: true },
 };
 
 // Pointer line: where in the PDF the thing the Reel promised is. First match wins.
@@ -93,6 +94,7 @@ export const WHAT = {
   LIMIT: "the setup from the video, a ready-to-paste Haiku helper file",
   BOT: "how the bot works, what it costs and what broke, in 5 pages",
   INSTALL: "the setup steps for Composio, Claude in Chrome, find-skills and Caveman, plus one prompt that installs three of them",
+  BRIEF: "the prompts I typed, the 3 skills (daily brief, draft replies, weekly review) and the ready-made files from the video",
 };
 
 export const BTN = { send: "Send it 📩", following: "I'm following ✅", followingAgain: "Done, following ✅", guide: "Get the guide", pack: "Get the pack" };
@@ -114,11 +116,13 @@ export const PACK = { name: "20 Zero-Ambiguity Prompts", link: "https://theexact
 export const LAB = { link: "https://www.skool.com/the-exact-lab-8575/about", btn: "Weekly AI setups", line: "Want a new tested setup every week? Join The Exact Lab (free to join)." };
 export function finalMessage(kw, caption) {
   const f = baseFinal(kw, caption);
+  if (GUIDES[kw] && GUIDES[kw].lab) return f;
   return { ...f, text: `${f.text}\n\n${LAB.line}`, lab: { url: LAB.link, btn: LAB.btn } };
 }
 function baseFinal(kw, caption) {
   if (kw === "PROMPT") { const ps = promptSet(caption); return { pre: ps.text, text: ps.final, url: PACK.link, btn: BTN.pack }; }
   const g = GUIDES[kw];
+  if (g.lab) return { text: `Here's ${g.name} 👇 it's free in The Exact Lab: join for free, then open Classroom. You pick how it handles email: drafts only, send after you approve, or send on its own.`, url: g.link, btn: BTN.guide };
   const cap = (caption || "").toLowerCase();
   const p = POINTERS.find((r) => r.kw === kw && (!r.contains || cap.includes(r.contains)));
   return { text: `Here's ${g.name} 👇 it's free, just enter $0 at checkout.\n\n${p.text}`, url: g.link, btn: BTN.guide };
