@@ -218,8 +218,11 @@ export const B1: React.FC<{platform: 'ig' | 'tt'}> = ({platform}) => {
   const ctaOn = g >= s['14'] - 4 && !loop;
   const B = {rx: 200, ry: 54, rw: 2150};
   const shots: Shot[] = [
-    {clip: 'brief', at: 0, ...B},
-    {clip: 'drafts', at: E.replies3 - 4, from: 100, rx: 220, ry: 120, rw: 2000},
+    {clip: 'brief', at: 0, ...B, to: {rx: 330, ry: 240, rw: 1750, a: 0, b: E.inbox2}},
+    {clip: 'gmail', at: E.inbox2 - 2, rx: 150, ry: 200, rw: 2250, to: {rx: 480, ry: 330, rw: 1500, a: E.inbox2, b: E.cal2}},
+    {clip: 'gcal', at: E.cal2 - 2, rx: 150, ry: 260, rw: 2100, to: {rx: 800, ry: 480, rw: 1450, a: E.cal2, b: E.day2}},
+    {clip: 'brief', at: E.day2 - 2, from: 20, rx: 330, ry: 240, rw: 1750, to: {rx: 200, ry: 54, rw: 2150, a: E.day2, b: E.day2 + 20}},
+    {clip: 'drafts', at: E.replies3 - 4, from: 140, rx: 220, ry: 120, rw: 2000},
     {clip: 'plugins', at: s['04'], rx: 100, ry: 100, rw: 1950},
     {clip: 'cal', at: E.switch5 - 6, rx: 80, ry: 60, rw: 2000},
     {clip: 'notes', at: s['06'], rx: 250, ry: 90, rw: 1850, to: {rx: 330, ry: 300, rw: 1700, a: E.typos7, b: E.typos7 + 40}},
@@ -232,7 +235,7 @@ export const B1: React.FC<{platform: 'ig' | 'tt'}> = ({platform}) => {
     {clip: 'brief', at: s['12'], from: 10, ...B},
     {clip: 'notes', at: s['12'] + 24, from: 30, rx: 250, ry: 90, rw: 1850},
     {clip: 'plugins', at: s['12'] + 48, from: 40, rx: 100, ry: 100, rw: 1950},
-    {clip: 'skills', at: s['12'] + 72, from: 90, rx: 100, ry: 80, rw: 2100},
+    {clip: 'style', at: s['12'] + 72, from: 40, rx: 120, ry: 40, rw: 2050},
     {clip: 'drafts', at: s['13'], from: 100, rx: 220, ry: 120, rw: 2000},
   ];
   const loopShots: Shot[] = [{clip: 'brief', at: 0, ...B, freeze: true}];
@@ -260,7 +263,7 @@ export const B1: React.FC<{platform: 'ig' | 'tt'}> = ({platform}) => {
       <AbsoluteFill style={{backgroundImage: 'radial-gradient(#cfc8b8 1.8px, transparent 1.9px)', backgroundSize: '30px 30px', opacity: 0.65}} />
 
       {hookO > 0 || loop ? (
-        <div style={{opacity: loop ? 1 : hookO}}>
+        <div style={{opacity: loop ? 1 : hookO, transformOrigin: '540px 330px', transform: loop ? 'none' : `translate(${g >= E.killed && g < E.killed + 10 ? Math.sin(g * 2.7) * 9 * (1 - (g - E.killed) / 10) : 0}px, ${g >= E.killed && g < E.killed + 10 ? Math.cos(g * 3.1) * 6 * (1 - (g - E.killed) / 10) : 0}px) scale(${1 + 0.06 * Math.sin(r(g, E.killed, E.killed + 10) * Math.PI) + 0.05 * Math.sin(r(g, E.assist, E.assist + 10) * Math.PI)})`}}>
           <Kicker text="Claude just killed" o={1} />
           <div style={{position: 'absolute', left: 0, width: 1080, top: 280, textAlign: 'center', fontFamily: 'Newsreader', fontStyle: 'italic', fontWeight: 700, fontSize: 124, color: C.red, letterSpacing: -3, lineHeight: 0.95}}>
             executive<br />assistants.
@@ -305,7 +308,8 @@ export const B1: React.FC<{platform: 'ig' | 'tt'}> = ({platform}) => {
       <Footage f={g} shots={loop ? loopShots : shots} hide={hideCard} />
       <CardChip o={chipO} />
 
-      <Stamp f={g} at={E['749a']} until={E.replies3 - 4} x={820} y={CARD.y - 12} text="7:49 every weekday" rot={4} />
+      <Stamp f={g} at={E.inbox2} until={E.cal2 - 2} x={800} y={CARD.y - 12} text="your inbox" rot={4} />
+      <Stamp f={g} at={E.cal2} until={E.day2 - 2} x={790} y={CARD.y - 12} text="your week" bg={C.mint} rot={-4} />
       <Stamp f={g} at={E.day2} until={E.replies3 - 4} x={790} y={CARD.y + CARD.h + 4} text="top 3 for today" bg={C.ink} fg={C.card} rot={-3} fs={40} />
       <Stamp f={g} at={E.replies3} until={s['04']} x={300} y={CARD.y + CARD.h + 4} text="replies in your voice" bg={C.mint} rot={-4} fs={40} />
       <Stamp f={g} at={E.plus5} until={s['06']} x={800} y={CARD.y - 10} text="+ menu → Plugins" rot={5} />
@@ -316,7 +320,6 @@ export const B1: React.FC<{platform: 'ig' | 'tt'}> = ({platform}) => {
       <Stamp f={g} at={E.brief11} until={s['12']} x={250} y={CARD.y - 10} text="daily brief" rot={-5} fs={36} />
       <Stamp f={g} at={E.drafts11} until={s['12']} x={540} y={CARD.y - 22} text="draft replies" rot={2} fs={36} />
       <Stamp f={g} at={E.weekly11} until={s['12']} x={840} y={CARD.y - 6} text="weekly review" rot={-3} fs={36} />
-      <Stamp f={g} at={E.eight11 + 14} until={s['12']} x={760} y={CARD.y + CARD.h + 2} text="asked 8:00 · it chose 7:49" rot={-3} fs={38} />
       <Stamp f={g} at={E.drafts13} until={s['14'] - 4} x={760} y={CARD.y - 10} text="0 sent" bg={C.mint} rot={5} fs={46} />
       <Stamp f={g} at={E.decide13} until={s['14'] - 4} x={330} y={CARD.y + CARD.h + 4} text="you decide what's sent" bg={C.gold} rot={-4} fs={40} />
 

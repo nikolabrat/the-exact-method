@@ -36,9 +36,9 @@ for p in ['ig','tt']:
     E=ev
     c(1,'pop2','hook headline pop',2); c(2,'card','brief card in',-2); c(E['killed'],'stamp2','killed thud',0); c(E['killed']+1,'k1w','burst',-4)
     c(E['assist']+4,'scribble','squiggle draw',-3)
-    c(E['749a'],'nstamp','7:49 stamp',-4); c(E['day2'],'st1','top 3 stamp',-2); c(E['replies3'],'pill2','replies pill',0)
-    swaps=[E['replies3']-4,s['04'],E['switch5']-6,s['06'],E['instr7'],s['08'],E['inv8']-8,s['10'],E['then11'],E['eight11']+14,s['12'],s['12']+24,s['12']+48,s['12']+72,s['13']]
-    SW=['ncard','pw1','pi1','slide','pw2','pi2','card','pw3','pi3','stack','pw4','wk2','pw5','lz1','paste']
+    c(E['inbox2'],'nstamp','your inbox stamp',-4); c(E['cal2'],'v6','your week stamp',-4); c(E['day2'],'st1','top 3 stamp',-2); c(E['replies3'],'pill2','replies pill',0)
+    swaps=[E['inbox2']-2,E['cal2']-2,E['day2']-2,E['replies3']-4,s['04'],E['switch5']-6,s['06'],E['instr7'],s['08'],E['inv8']-8,s['10'],E['then11'],E['eight11']+14,s['12'],s['12']+24,s['12']+48,s['12']+72,s['13']]
+    SW=['wb','ncard','pw1','pi1','slide','pw2','pi2','card','pw3','pi3','stack','pw4','wk2','pw5','lz1','paste','lz2','cw']
     for i,f in enumerate(swaps): c(f,SW[i%len(SW)],'card swap %d'%i,-2)
     for i,k in enumerate(['04','06','08','10']):
         c(s[k],['tick','o1','o2','o3'][i],'rail step %d'%(i+1),1,False,[0,2,4,6][i]); c(s[k]+3,['po1','po2','po3','bu2'][i],'step title %d'%(i+1),-2)
@@ -46,7 +46,6 @@ for p in ['ig','tt']:
     STP=['nstamp','stamp','st2','sign','pin','st3','stamp2','tap','ok','st1','sign']
     for k,lab in [('plus5','plus menu stamp'),('typos7','typos stamp'),('instr7','instructions stamp'),('voice8','your voice stamp'),('inv8','overdue stamp'),('brief11','daily brief stamp'),('drafts11','draft replies stamp'),('weekly11','weekly review stamp'),('drafts13','0 sent stamp'),('decide13','you decide stamp')]:
         c(E[k],STP.pop(0),lab,-3)
-    c(E['eight11']+14,'wooden','chose 7:49 stamp',-4)
     c(s['09']-2,'pout','card out',-3); c(E['but9'],'chip','But word',-1); c(E['but9']+12,'stampbig','step 4 slam',0); c(E['but9']+14,'kf1','step 4 burst',-4); c(E['work9']-10,'pill','actually work pill',-2)
     c(E['real12'],'chime2','real run shimmer',-4)
     c(s['14']-4,'ncard','comment box in',0)

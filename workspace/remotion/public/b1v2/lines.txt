@@ -1,5 +1,5 @@
 01|Claude just killed executive assistants.
-02|Claude can now read your inbox and calendar, and plan your whole day, every weekday at seven forty-nine.
+02|Claude can now read your inbox and calendar, and plan your whole day.
 03|Then write your replies for you. Here's exactly how.
 04|Step one.
 05|Connect Gmail and Google Calendar. Both sit in the plus menu. Add them and switch them on.

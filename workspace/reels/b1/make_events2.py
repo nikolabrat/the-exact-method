@@ -9,7 +9,7 @@ for p in ['ig','tt']:
     s={i:L[i]['start'] for i in L}; e={i:L[i]['end'] for i in L}
     E={'s':s,'e':e,'T':T['total'],'LS':T['total']-22}
     E['killed']=w('01','killed'); E['assist']=w('01','assistants')
-    E['inbox2']=w('02','inbox'); E['day2']=w('02','day'); E['749a']=w('02','seven')
+    E['inbox2']=w('02','inbox'); E['cal2']=w('02','calendar'); E['day2']=w('02','whole')
     E['replies3']=w('03','replies'); E['how3']=w('03','how')
     E['gmail5']=w('05','gmail'); E['cal5']=w('05','calendar'); E['plus5']=w('05','plus'); E['switch5']=w('05','switch')
     E['business7']=w('07','business'); E['typos7']=w('07','typos'); E['instr7']=w('07','instructions')
