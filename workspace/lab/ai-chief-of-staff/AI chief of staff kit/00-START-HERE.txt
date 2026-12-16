@@ -1,0 +1,34 @@
+AI CHIEF OF STAFF KIT (free, The Exact Lab)
+Every weekday morning Claude reads your inbox, calendar and to-do file, gives you the top 3 for today and handles your replies the way you choose.
+Watch first: https://youtu.be/9AssBLZ8fjg (5 min)
+
+You need: a paid Claude plan (Pro or higher), the Claude desktop app, Gmail and Google Calendar.
+
+WHAT'S IN HERE
+1-your-notes/       3 fill-in files. Write them in your own words, typos and all.
+2-skills/           daily-brief.zip, draft-replies.zip, weekly-review.zip. Ready to upload if you'd rather not have Claude build them.
+3-example-maple-ink/ The finished files from the video (demo business), so you can see what "good" looks like.
+                    Want to practise first? Import maple-ink-calendar.ics into a test Google Calendar and send the 6 emails in demo-emails.json to a test inbox.
+prompts.txt         The 8 prompts, in order. Paste them one by one.
+
+THE STEPS (about 5 minutes of your own clicks and pastes; Claude needs a little longer to write)
+1. Connect Gmail and Google Calendar: in the Claude desktop app, + menu > Plugins (Connectors). Add both and switch them on.
+2. Make an empty folder (for example "Chief of staff") and start a session with that folder connected.
+3. Prompt 1 + your 1-business-notes.txt. Claude writes business-instructions.txt.
+4. Prompt 2 + your 2-emails-i-sent.txt. Claude writes writing-style.txt.
+5. Prompt 3 + your 3-todo-dump.txt. Claude writes STATUS.md.
+6. Prompt 4: the folder instructions (read the 3 files every session, follow your EMAIL RULE).
+7. Turn on Settings > Capabilities > "Code execution and file creation". Prompt 5: Claude builds the 3 skills as zips. Upload them in Settings > Skills (or use the ready ones in 2-skills).
+8. Prompt 6: "Run my daily brief." Check the top 3.
+9. Prompt 8: "Every weekday at 8:00, run my daily brief." Approve the scheduled task.
+
+YOUR EMAIL RULE
+You choose it in your business notes: drafts only, send after you approve, or send on its own.
+Drafts only? Also set send, reply and forward to Blocked in the Gmail connector's tool permissions, so it can't send even by mistake.
+In the video it's drafts only because Maple & Ink is a demo business.
+
+TWO HONEST CATCHES
+- The scheduled brief runs on your computer: the laptop must be awake and the Claude app open at that time.
+- Open the scheduled task once after you create it, so it can get into the folder.
+
+Stuck? Post in Wins & Questions with the step number and a screenshot.
