@@ -2,7 +2,7 @@
 02|Same question, same Claude. On the left, it knows nothing about me. On the right, it knows my business, my week, and my inbox.
 03|You need a paid Claude plan, the desktop app, and Gmail with Google Calendar. No code. I'll build the whole thing in front of you in a few minutes, and every file I use is in The Exact Lab. The link is in the description.
 04|Here's the whole system. One folder on your computer. Three files that tell Claude who you are, how you write, and what's on your plate. A rules file, so it reads them every time. Then Gmail, Calendar, and three skills. That's it.
-05|For this video I'm using a demo business, Maple and Ink, run by Alex. Real emails, a real calendar, but nobody's private inbox.
+05|For this video I'm using a demo business, Maple and Ink, run by Alex. Real emails, a real calendar, but nobody's private inbox. And because it's a demo, I told it on purpose never to send an email. So every time you see zero sent, that's proof it follows the rules you give it.
 06|Step one: give Claude the business. I start a new chat, connect an empty folder, and paste my rough notes, typos and all. I ask it to turn them into a clean instructions file: who I am, what I sell, this quarter's goals, the people, and the rules.
 07|Notice it didn't just tidy up. It worked out that Priya's invoice is thirteen days late, and that the restock is due Thursday.
 08|Step two: how you write. I paste three emails I actually sent, and ask it to study them. It picks up the details: short sentences, "Hi" for clients and "Hey" for suppliers, and I sign off with just "Alex". Every draft it writes later follows this file.
