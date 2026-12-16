@@ -1,8 +1,8 @@
 {
-"duration": 74.579,
+"duration": 59.581,
 "keep_audio": "yes",
 "base_audio": [
-"/home/claude/the-exact-method/workspace/remotion/public/b1v/mix_ig.wav"
+"/home/claude/the-exact-method/workspace/remotion/public/b1v2/mix_ig.wav"
 ],
 "cues": [
 {
@@ -28,7 +28,7 @@
 ]
 },
 {
-"t": 0.8,
+"t": 0.767,
 "label": "killed thud",
 "file": "/root/sfx-library/elevenlabs/stamp.wav",
 "role": "hit",
@@ -36,15 +36,30 @@
 "highpass": 380
 },
 {
-"t": 3.767,
-"label": "7:49 stamp",
-"file": "/root/sfx-library/elevenlabs/f1_stamp_ink.wav",
+"t": 0.8,
+"label": "burst",
+"file": "/root/sfx-library/openverse-cc0/drop/drop_wood-knock-clean-close-wav_47aa1d50.mp3",
 "role": "hit",
-"gain_db": -14,
+"gain_db": -16,
+"slice": [
+0,
+0.3
+],
 "highpass": 380
 },
 {
-"t": 7.533,
+"t": 1.8,
+"label": "squiggle draw",
+"file": "/root/sfx-library/openverse-cc0/pencil_scratch/pencil_scratch_scribbling-1-2-aif_4f0d6117.mp3",
+"role": "foley",
+"gain_db": -13,
+"slice": [
+0,
+0.5
+]
+},
+{
+"t": 5.967,
 "label": "top 3 stamp",
 "file": "/root/sfx-library/openverse-cc0/tap/tap_steps1-wav_a0f1b40b.mp3",
 "role": "hit",
@@ -56,39 +71,29 @@
 "highpass": 380
 },
 {
-"t": 10.3,
+"t": 7.467,
+"label": "7:49 stamp",
+"file": "/root/sfx-library/elevenlabs/f1_stamp_ink.wav",
+"role": "hit",
+"gain_db": -14,
+"highpass": 380
+},
+{
+"t": 9.267,
 "label": "card swap 0",
 "file": "/root/sfx-library/elevenlabs/f1_card_slide.wav",
 "role": "foley",
 "gain_db": -13
 },
 {
-"t": 10.433,
-"label": "drafts pill",
+"t": 9.4,
+"label": "replies pill",
 "file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/badge.mp3",
 "role": "ui",
 "gain_db": -17
 },
 {
-"t": 12.933,
-"label": "rail step 1",
-"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/check.mp3",
-"role": "ui",
-"gain_db": -15
-},
-{
-"t": 13.033,
-"label": "step title 1",
-"file": "/root/sfx-library/openverse-cc0/swish/swish_funny-swish_19731735.mp3",
-"role": "foley",
-"gain_db": -16,
-"slice": [
-0,
-0.35
-]
-},
-{
-"t": 14.067,
+"t": 12.1,
 "label": "card swap 1",
 "file": "/root/sfx-library/openverse-cc0/paper_slide/paper_slide_paper-slide-wav_05745fd2.mp3",
 "role": "foley",
@@ -99,15 +104,33 @@
 ]
 },
 {
-"t": 17.4,
-"label": "typos stamp",
+"t": 12.1,
+"label": "rail step 1",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/check.mp3",
+"role": "ui",
+"gain_db": -15
+},
+{
+"t": 12.2,
+"label": "step title 1",
+"file": "/root/sfx-library/openverse-cc0/swish/swish_funny-swish_19731735.mp3",
+"role": "foley",
+"gain_db": -16,
+"slice": [
+0,
+0.35
+]
+},
+{
+"t": 16.1,
+"label": "plus menu stamp",
 "file": "/root/sfx-library/elevenlabs/f1_stamp_ink.wav",
 "role": "hit",
 "gain_db": -13,
 "highpass": 380
 },
 {
-"t": 20.7,
+"t": 17.433,
 "label": "card swap 2",
 "file": "/root/sfx-library/openverse-cc0/whoosh/whoosh_wooden-stick-swing-1-3_4a28c24e.mp3",
 "role": "foley",
@@ -118,19 +141,14 @@
 ]
 },
 {
-"t": 21.6,
-"label": "overdue stamp",
-"file": "/root/sfx-library/openverse-cc0/stamp/stamp_thump-mp3_f65de1b6.mp3",
-"role": "hit",
-"gain_db": -14,
-"slice": [
-0,
-0.3
-],
-"highpass": 380
+"t": 18.8,
+"label": "card swap 3",
+"file": "/root/sfx-library/elevenlabs/slide.wav",
+"role": "foley",
+"gain_db": -14
 },
 {
-"t": 23.3,
+"t": 18.8,
 "label": "rail step 2",
 "file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/check.mp3",
 "role": "ui",
@@ -142,7 +160,7 @@
 "pitch": 2
 },
 {
-"t": 23.4,
+"t": 18.9,
 "label": "step title 2",
 "file": "/root/sfx-library/openverse-cc0/swish/swish_swish-bamboo-pole-w-insect-net-12-wav_ca936844.mp3",
 "role": "foley",
@@ -153,16 +171,9 @@
 ]
 },
 {
-"t": 24.5,
-"label": "card swap 3",
-"file": "/root/sfx-library/elevenlabs/slide.wav",
-"role": "foley",
-"gain_db": -14
-},
-{
-"t": 28.2,
-"label": "your voice stamp",
-"file": "/root/sfx-library/openverse-cc0/tap/tap_steps1-wav_a0f1b40b.mp3",
+"t": 23.5,
+"label": "typos stamp",
+"file": "/root/sfx-library/openverse-cc0/stamp/stamp_thump-mp3_f65de1b6.mp3",
 "role": "hit",
 "gain_db": -14,
 "slice": [
@@ -172,7 +183,41 @@
 "highpass": 380
 },
 {
-"t": 30.033,
+"t": 25.367,
+"label": "card swap 4",
+"file": "/root/sfx-library/openverse-cc0/paper_flip/paper_flip_page-turn-02-wav_82f0a358.mp3",
+"role": "foley",
+"gain_db": -18,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 25.367,
+"label": "instructions stamp",
+"file": "/root/sfx-library/openverse-cc0/tap/tap_steps2-wav_9a27c167.mp3",
+"role": "hit",
+"gain_db": -14,
+"slice": [
+0,
+0.3
+],
+"highpass": 380
+},
+{
+"t": 27.167,
+"label": "card swap 5",
+"file": "/root/sfx-library/openverse-cc0/whoosh/whoosh_digital-whoosh-soft-wav_70ebf580.mp3",
+"role": "foley",
+"gain_db": -14,
+"slice": [
+0,
+0.22
+]
+},
+{
+"t": 27.167,
 "label": "rail step 3",
 "file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/check.mp3",
 "role": "ui",
@@ -184,37 +229,15 @@
 "pitch": 4
 },
 {
-"t": 30.133,
+"t": 27.267,
 "label": "step title 3",
 "file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/organic/swipe.mp3",
 "role": "ui",
 "gain_db": -15
 },
 {
-"t": 31.2,
-"label": "card swap 4",
-"file": "/root/sfx-library/openverse-cc0/paper_flip/paper_flip_page-turn-02-wav_82f0a358.mp3",
-"role": "foley",
-"gain_db": -18,
-"slice": [
-0,
-0.4
-]
-},
-{
-"t": 33.533,
-"label": "card swap 5",
-"file": "/root/sfx-library/openverse-cc0/whoosh/whoosh_digital-whoosh-soft-wav_70ebf580.mp3",
-"role": "foley",
-"gain_db": -14,
-"slice": [
-0,
-0.22
-]
-},
-{
-"t": 34.433,
-"label": "1 minute stamp",
+"t": 30.6,
+"label": "your voice stamp",
 "file": "/root/sfx-library/openverse-cc0/pencil_scratch/pencil_scratch_pen-signature-signing-2-wav_97e433f8.mp3",
 "role": "foley",
 "gain_db": -14,
@@ -224,7 +247,29 @@
 ]
 },
 {
-"t": 36.1,
+"t": 32.033,
+"label": "card swap 6",
+"file": "/root/sfx-library/openverse-cc0/paper_flip/paper_flip_page-turn-04-wav_9837be9e.mp3",
+"role": "foley",
+"gain_db": -14,
+"slice": [
+0,
+0.5
+]
+},
+{
+"t": 32.3,
+"label": "overdue stamp",
+"file": "/root/sfx-library/openverse-cc0/whoosh/whoosh_swing-1-9_84da624a.mp3",
+"role": "foley",
+"gain_db": -14,
+"slice": [
+0,
+0.22
+]
+},
+{
+"t": 33.833,
 "label": "card out",
 "file": "/root/sfx-library/openverse-cc0/swish/swish_swish-5_45227812.mp3",
 "role": "foley",
@@ -235,14 +280,14 @@
 ]
 },
 {
-"t": 36.167,
+"t": 33.9,
 "label": "But word",
 "file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/progress-step.mp3",
 "role": "ui",
 "gain_db": -17
 },
 {
-"t": 36.567,
+"t": 34.3,
 "label": "step 4 slam",
 "file": "/root/sfx-library/elevenlabs/l3n_v6_thud.wav",
 "role": "hit",
@@ -250,14 +295,36 @@
 "highpass": 380
 },
 {
-"t": 38.367,
+"t": 34.367,
+"label": "step 4 burst",
+"file": "/root/sfx-library/openverse-cc0/swish/swish_knife-swish-1-wav_79e34036.mp3",
+"role": "foley",
+"gain_db": -15,
+"slice": [
+0,
+0.35
+]
+},
+{
+"t": 36.133,
 "label": "actually work pill",
 "file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/badge.mp3",
 "role": "ui",
 "gain_db": -18
 },
 {
-"t": 39.567,
+"t": 37.333,
+"label": "card swap 7",
+"file": "/root/sfx-library/openverse-cc0/paper_slide/paper_slide_sliding-envelope-wav_224c60fe.mp3",
+"role": "foley",
+"gain_db": -18,
+"slice": [
+0,
+0.4
+]
+},
+{
+"t": 37.333,
 "label": "rail step 4",
 "file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/minimal/check.mp3",
 "role": "ui",
@@ -269,49 +336,15 @@
 "pitch": 6
 },
 {
-"t": 39.667,
+"t": 37.433,
 "label": "step title 4",
 "file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/select.mp3",
 "role": "ui",
 "gain_db": -16
 },
 {
-"t": 39.7,
-"label": "card swap 6",
-"file": "/root/sfx-library/openverse-cc0/paper_flip/paper_flip_page-turn-04-wav_9837be9e.mp3",
-"role": "foley",
-"gain_db": -14,
-"slice": [
-0,
-0.5
-]
-},
-{
-"t": 42.367,
+"t": 40.067,
 "label": "daily brief stamp",
-"file": "/root/sfx-library/openverse-cc0/tap/tap_steps2-wav_9a27c167.mp3",
-"role": "hit",
-"gain_db": -14,
-"slice": [
-0,
-0.3
-],
-"highpass": 380
-},
-{
-"t": 43.5,
-"label": "draft replies stamp",
-"file": "/root/sfx-library/openverse-cc0/whoosh/whoosh_swing-1-9_84da624a.mp3",
-"role": "foley",
-"gain_db": -14,
-"slice": [
-0,
-0.22
-]
-},
-{
-"t": 44.467,
-"label": "weekly review stamp",
 "file": "/root/sfx-library/openverse-cc0/tap/tap_steps3-wav_364d09b5.mp3",
 "role": "hit",
 "gain_db": -14,
@@ -322,33 +355,29 @@
 "highpass": 380
 },
 {
-"t": 45.6,
-"label": "card swap 7",
-"file": "/root/sfx-library/openverse-cc0/paper_slide/paper_slide_sliding-envelope-wav_224c60fe.mp3",
-"role": "foley",
-"gain_db": -18,
-"slice": [
-0,
-0.4
-]
-},
-{
-"t": 49.533,
-"label": "card swap 8",
-"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/swipe.mp3",
-"role": "ui",
-"gain_db": -13
-},
-{
-"t": 49.9,
-"label": "chose 7:49 stamp",
+"t": 41.233,
+"label": "draft replies stamp",
 "file": "/root/sfx-library/elevenlabs/stamp.wav",
 "role": "hit",
 "gain_db": -14,
 "highpass": 380
 },
 {
-"t": 53.633,
+"t": 42.167,
+"label": "weekly review stamp",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/press.mp3",
+"role": "ui",
+"gain_db": -18
+},
+{
+"t": 43.333,
+"label": "card swap 8",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/swipe.mp3",
+"role": "ui",
+"gain_db": -13
+},
+{
+"t": 45.667,
 "label": "card swap 9",
 "file": "/root/sfx-library/elevenlabs/stack.wav",
 "role": "hit",
@@ -360,47 +389,19 @@
 "highpass": 380
 },
 {
-"t": 53.7,
-"label": "title 15",
-"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/select.mp3",
-"role": "ui",
-"gain_db": -16
-},
-{
-"t": 56.133,
-"label": "pin logos15",
-"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/check.mp3",
-"role": "ui",
-"gain_db": -15,
+"t": 45.667,
+"label": "chose 7:49 stamp",
+"file": "/root/sfx-library/openverse-cc0/drop/drop_wood-knock-clean-close-wav_47aa1d50.mp3",
+"role": "hit",
+"gain_db": -14,
 "slice": [
 0,
-0.18
-]
+0.3
+],
+"highpass": 380
 },
 {
-"t": 57.8,
-"label": "pin sam15",
-"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/check.mp3",
-"role": "ui",
-"gain_db": -15,
-"slice": [
-0,
-0.18
-]
-},
-{
-"t": 58.967,
-"label": "pin refund15",
-"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/minimal/check.mp3",
-"role": "ui",
-"gain_db": -15,
-"slice": [
-0,
-0.18
-]
-},
-{
-"t": 60.433,
+"t": 47.333,
 "label": "card swap 10",
 "file": "/root/sfx-library/openverse-cc0/paper_flip/paper_flip_page-turn-1_62466ac3.mp3",
 "role": "foley",
@@ -411,28 +412,33 @@
 ]
 },
 {
-"t": 60.5,
-"label": "title 16",
-"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/organic/select.mp3",
+"t": 47.4,
+"label": "title 12",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/select.mp3",
 "role": "ui",
 "gain_db": -16
 },
 {
-"t": 61.3,
+"t": 48.133,
 "label": "card swap 11",
-"file": "/root/sfx-library/elevenlabs/f1_card_slide.wav",
-"role": "foley",
-"gain_db": -13
+"file": "/root/sfx-library/openverse-cc0/drop/drop_wood-knock_4f353076.mp3",
+"role": "hit",
+"gain_db": -13,
+"slice": [
+0,
+0.3
+],
+"highpass": 380
 },
 {
-"t": 61.8,
+"t": 48.7,
 "label": "real run shimmer",
 "file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/progress-step.mp3",
 "role": "foley",
 "gain_db": -15
 },
 {
-"t": 62.167,
+"t": 48.933,
 "label": "card swap 12",
 "file": "/root/sfx-library/openverse-cc0/paper_slide/paper_slide_paper-slide_7092906e.mp3",
 "role": "foley",
@@ -443,40 +449,30 @@
 ]
 },
 {
-"t": 63.033,
+"t": 49.733,
 "label": "card swap 13",
-"file": "/root/sfx-library/elevenlabs/slide.wav",
-"role": "foley",
-"gain_db": -14
-},
-{
-"t": 63.967,
-"label": "card swap 14",
-"file": "/root/sfx-library/openverse-cc0/whoosh/whoosh_wooden-stick-swing-1-3_4a28c24e.mp3",
-"role": "foley",
+"file": "/root/sfx-library/elevenlabs/l3n_laser_zap.wav",
+"role": "hit",
 "gain_db": -13,
-"slice": [
-0,
-0.22
-]
+"highpass": 380
 },
 {
-"t": 64.033,
-"label": "title 17",
-"file": "/root/sfx-library/elevenlabs/l3n_paper_pop.wav",
-"role": "foley",
+"t": 50.833,
+"label": "card swap 14",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/soft/paste.mp3",
+"role": "ui",
 "gain_db": -15
 },
 {
-"t": 66.033,
-"label": "0 sent stamp",
-"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/press.mp3",
+"t": 50.9,
+"label": "title 13",
+"file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/organic/select.mp3",
 "role": "ui",
-"gain_db": -18
+"gain_db": -16
 },
 {
-"t": 68.433,
-"label": "you hit send stamp",
+"t": 52.433,
+"label": "0 sent stamp",
 "file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/organic/check.mp3",
 "role": "ui",
 "gain_db": -18,
@@ -486,61 +482,69 @@
 ]
 },
 {
-"t": 69.233,
+"t": 53.433,
+"label": "you decide stamp",
+"file": "/root/sfx-library/openverse-cc0/tap/tap_steps1-wav_a0f1b40b.mp3",
+"role": "hit",
+"gain_db": -14,
+"slice": [
+0,
+0.3
+],
+"highpass": 380
+},
+{
+"t": 54.933,
 "label": "comment box in",
 "file": "/root/sfx-library/elevenlabs/f1_card_slide.wav",
 "role": "foley",
 "gain_db": -11
 },
 {
-"t": 69.433,
-"label": "title 18",
-"file": "/root/sfx-library/openverse-cc0/pop/pop_3-popping-pops_fa52a6b1.mp3",
+"t": 55.133,
+"label": "title 14",
+"file": "/root/sfx-library/elevenlabs/l3n_paper_pop.wav",
 "role": "foley",
-"gain_db": -15,
-"slice": [
-0,
-0.4
-]
+"gain_db": -15
 },
 {
-"t": 69.567,
+"t": 55.267,
 "label": "key BRIEF 0",
 "file": "/home/claude/the-exact-method/workspace/reels/m1/keys/key3.wav",
 "role": "foley",
 "gain_db": -8
 },
 {
-"t": 69.667,
+"t": 55.367,
 "label": "key BRIEF 1",
 "file": "/home/claude/the-exact-method/workspace/reels/m1/keys/key4.wav",
 "role": "foley",
 "gain_db": -9
 },
 {
-"t": 69.767,
+"t": 55.467,
 "label": "key BRIEF 2",
 "file": "/home/claude/the-exact-method/workspace/reels/m1/keys/key1.wav",
 "role": "foley",
 "gain_db": -8
 },
 {
-"t": 69.867,
+"t": 55.567,
 "label": "key BRIEF 3",
 "file": "/home/claude/the-exact-method/workspace/reels/m1/keys/key6.wav",
 "role": "foley",
 "gain_db": -9
 },
 {
-"t": 69.967,
+"t": 55.667,
 "label": "key BRIEF 4",
 "file": "/home/claude/the-exact-method/workspace/reels/m1/keys/key0.wav",
 "role": "foley",
 "gain_db": -8
 },
 {
-"t": 72.033,
-"label": "free chime",
+"t": 56.933,
+"label": "setup chime",
 "file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/check.mp3",
 "role": "foley",
 "gain_db": -11,
@@ -550,7 +554,7 @@
 ]
 },
 {
-"t": 72.933,
+"t": 57.9,
 "label": "loop fade",
 "file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/cinematic/swipe.mp3",
 "role": "ui",

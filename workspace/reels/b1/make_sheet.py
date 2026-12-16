@@ -1,5 +1,5 @@
 # B-1 sound sheet: copy of L-3's process. Real library sounds only, a sound on everything new, on the exact frame
-# events: ../../remotion/src/b1events_<p>.json  ; voice: ../../remotion/public/b1v/mix_<p>.wav
+# events: ../../remotion/src/b1events_<p>.json  ; voice: ../../remotion/public/b1v2/mix_<p>.wav
 import json,os,random,re,glob,wave
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'_sounds_l3.py')).read())   # L-3 sound table S, HIT, UIK, PRI, helpers
 EL=os.path.expanduser('~/sfx-library/elevenlabs/')
@@ -18,7 +18,7 @@ PRI.update({'sign':3,'stS':4,'stR':3})
 base='../../remotion/'
 for p in ['ig','tt']:
     ev=json.load(open(f'{base}src/b1events_{p}.json')); s=ev['s']
-    T=round(wave.open(f'{base}public/b1v/mix_{p}.wav').getnframes()/48000,3)
+    T=round(wave.open(f'{base}public/b1v2/mix_{p}.wav').getnframes()/48000,3)
     C=[]; rnd=random.Random(11); n={}; lastk=-1
     def nx(key): n[key]=n.get(key,-1)+1; return n[key]
     def c(fr,k,label,dg=0,typing=False,pitch=0):
@@ -34,29 +34,24 @@ for p in ['ig','tt']:
     def term(fr,tag):   # terminal card pops
         c(fr,'openbig',tag+' terminal open',1); c(fr+2,'pcab',tag+' terminal paper',-3); c(fr+6,'chime2',tag+' glow',-6)
     E=ev
-    # hook: headline + card + kicker
-    c(1,'pop2','hook headline pop',2); c(2,'card','brief card in',-2); c(E['killed'],'stamp2','killed thud',0)
-    c(E['749a'],'nstamp','7:49 stamp',-4); c(E['three2'],'st1','top 3 stamp',-2); c(E['drafts3'],'pill2','drafts pill',0)
-    # card swaps
-    swaps=[E['drafts3']-4,s['05'],s['06'],s['08'],s['10'],E['cal10']+4,s['12']+4,E['sent13'],s['14'],s['15'],s['16'],s['16']+26,s['16']+52,s['16']+78,s['17']]
-    SW=['ncard','pw1','pi1','slide','pw2','pi2','card','pw3','pi3','stack','pw4','ncard','pw5','slide','pi1']
+    c(1,'pop2','hook headline pop',2); c(2,'card','brief card in',-2); c(E['killed'],'stamp2','killed thud',0); c(E['killed']+1,'k1w','burst',-4)
+    c(E['assist']+4,'scribble','squiggle draw',-3)
+    c(E['749a'],'nstamp','7:49 stamp',-4); c(E['day2'],'st1','top 3 stamp',-2); c(E['replies3'],'pill2','replies pill',0)
+    swaps=[E['replies3']-4,s['04'],E['switch5']-6,s['06'],E['instr7'],s['08'],E['inv8']-8,s['10'],E['then11'],E['eight11']+14,s['12'],s['12']+24,s['12']+48,s['12']+72,s['13']]
+    SW=['ncard','pw1','pi1','slide','pw2','pi2','card','pw3','pi3','stack','pw4','wk2','pw5','lz1','paste']
     for i,f in enumerate(swaps): c(f,SW[i%len(SW)],'card swap %d'%i,-2)
-    # rail + step titles
-    for i,k in enumerate(['04','07','09','12']):
+    for i,k in enumerate(['04','06','08','10']):
         c(s[k],['tick','o1','o2','o3'][i],'rail step %d'%(i+1),1,False,[0,2,4,6][i]); c(s[k]+3,['po1','po2','po3','bu2'][i],'step title %d'%(i+1),-2)
-    for j,k in enumerate(['15','16','17','18']): c(s[k]+2,['bu1','bu3','ppop','pp3'][j],'title '+k,-3)
-    # stamps
-    STP=['nstamp','stamp','st1','sign','st2','pin','st3','stamp2','tap','ok']
-    for k,lab in [('typos5','typos stamp'),('inv6','overdue stamp'),('every8','your voice stamp'),('min10','1 minute stamp'),('brief13','daily brief stamp'),('drafts13','draft replies stamp'),('weekly13','weekly review stamp'),('749b','chose 7:49 stamp'),('drafts17','0 sent stamp'),('send17','you hit send stamp')]:
+    for j,k in enumerate(['12','13','14']): c(s[k]+2,['bu1','bu3','ppop'][j],'title '+k,-3)
+    STP=['nstamp','stamp','st2','sign','pin','st3','stamp2','tap','ok','st1','sign']
+    for k,lab in [('plus5','plus menu stamp'),('typos7','typos stamp'),('instr7','instructions stamp'),('voice8','your voice stamp'),('inv8','overdue stamp'),('brief11','daily brief stamp'),('drafts11','draft replies stamp'),('weekly11','weekly review stamp'),('drafts13','0 sent stamp'),('decide13','you decide stamp')]:
         c(E[k],STP.pop(0),lab,-3)
-    for k in ['logos15','sam15','refund15']: c(E[k],['o1','o2','o3'][['logos15','sam15','refund15'].index(k)],'pin '+k,0)
-    # But / step 4
-    c(s['11']-2,'pout','card out',-3); c(E['but11'],'chip','But word',-1); c(E['but11']+12,'stampbig','step 4 slam',0); c(E['work11']-10,'pill','actually work pill',-2)
-    c(E['real16'],'chime2','real run shimmer',-4)
-    # CTA
-    c(s['18']-4,'ncard','comment box in',0)
-    for i in range(5): key(s['18']+6+3*i,'key BRIEF %d'%i,0)
-    c(E['free18'],'chime','free chime',-2)
+    c(E['eight11']+14,'wooden','chose 7:49 stamp',-4)
+    c(s['09']-2,'pout','card out',-3); c(E['but9'],'chip','But word',-1); c(E['but9']+12,'stampbig','step 4 slam',0); c(E['but9']+14,'kf1','step 4 burst',-4); c(E['work9']-10,'pill','actually work pill',-2)
+    c(E['real12'],'chime2','real run shimmer',-4)
+    c(s['14']-4,'ncard','comment box in',0)
+    for i in range(5): key(s['14']+6+3*i,'key BRIEF %d'%i,0)
+    c(E['setup14'],'chime','setup chime',-2)
     c(ev['LS'],'loop','loop fade',-2)
     # status chip flips: skip where another non-chip sound lands within 3 frames
     others=[x['_fr'] for x in C]
@@ -79,5 +74,5 @@ for p in ['ig','tt']:
         if d['label'].startswith('scale tips'): d['keep_level']=True
     for d in C:
         for k in ['_fr','_typing','_pri']: d.pop(k,None)
-    json.dump({'duration':round(T+1,3),'keep_audio':'yes','base_audio':[os.path.abspath(f'{base}public/b1v/mix_{p}.wav')],'cues':C},open(f'sheet_{p}.json','w'),indent=0)
+    json.dump({'duration':round(T+1,3),'keep_audio':'yes','base_audio':[os.path.abspath(f'{base}public/b1v2/mix_{p}.wav')],'cues':C},open(f'sheet_{p}.json','w'),indent=0)
     print(p,len(C),'cues; dropped',len(dropped),dropped)

@@ -1,10 +1,10 @@
 Comment BRIEF and I'll send you the full setup, free: the prompts I typed, the 3 skills and the ready-made files.
 
-Every weekday at 7:49, Claude reads the inbox and the calendar, gives a top 3 for the day and writes the replies as drafts. You still decide and hit send.
+Every weekday at 7:49, Claude reads the inbox and the calendar, gives a top 3 for the day and writes the replies in your voice. You decide what gets sent.
 
-1. Give it the business: one folder, your rough notes
-2. Teach it how you write: 3 emails you sent
-3. Connect Gmail and Google Calendar
+1. Connect Gmail and Google Calendar
+2. Give it the business: your rough notes, typos and all
+3. Let it learn you: 3 emails you sent
 4. Turn it into skills, then schedule the daily brief
 
 Real run on a demo business, Claude Opus 5.5. Needs a paid Claude plan and the desktop app.

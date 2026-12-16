@@ -4,6 +4,8 @@
 // Footage = our real 15 Dec run (cos_hq.mp4, already redacted + OCR-clean). Our style: paper, ink cards, Sage.
 import React from 'react';
 import {AbsoluteFill, Easing, Freeze, Img, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame} from 'remotion';
+import {TrimBurst} from './components/remocn/trim-burst';
+import {Squiggle} from './components/remocn/squiggle';
 import TIG from './b1timing_ig.json';
 import TTT from './b1timing_tt.json';
 import MIG from './b1mouth_ig.json';
@@ -171,9 +173,9 @@ const Stamp: React.FC<{x: number; y: number; text: React.ReactNode; at: number; 
 const RunTag: React.FC<{o: number}> = ({o}) => (
   <div style={{position: 'absolute', right: 44, top: 1560, opacity: o, textAlign: 'right'}}>
     <div style={{display: 'inline-block', background: C.card, border: `4px solid ${C.ink}`, borderRadius: 14, boxShadow: `6px 6px 0 ${C.ink}`, padding: '12px 22px'}}>
-      <div style={{fontFamily: 'Plex', fontSize: 26, color: C.muted, letterSpacing: 1}}>REAL RUN · 15 DEC</div>
-      <div style={{fontFamily: 'Archivo', fontWeight: 900, fontSize: 38, color: C.ink, marginTop: 2}}>Claude Opus 5.5</div>
-      <div style={{fontFamily: 'Archivo', fontWeight: 700, fontSize: 28, color: C.ink, marginTop: 2}}>demo business: Maple &amp; Ink</div>
+      <div style={{fontFamily: 'Plex', fontSize: 26, color: C.muted, letterSpacing: 1}}>DEMO BUSINESS</div>
+      <div style={{fontFamily: 'Archivo', fontWeight: 900, fontSize: 44, color: C.ink, marginTop: 2}}>Maple &amp; Ink</div>
+      <div style={{fontFamily: 'Archivo', fontWeight: 700, fontSize: 28, color: C.ink, marginTop: 2}}>real inbox, real calendar</div>
     </div>
   </div>
 );
@@ -198,109 +200,129 @@ const Cta: React.FC<{f: number; at: number; tt: boolean}> = ({f, at, tt}) => {
 };
 
 // ---------- scene ----------
+// card chip, like the reference's "REPLAY · REAL BUILD ORDER"
+const CardChip: React.FC<{o: number}> = ({o}) => (
+  <div style={{position: 'absolute', left: CARD.x + 22, top: CARD.y + 20, opacity: o, background: 'rgba(24,23,20,0.86)', color: C.card, fontFamily: 'Plex', fontSize: 24, letterSpacing: 1.5, padding: '6px 14px', borderRadius: 8, border: `2px solid ${C.card}`}}>REAL RUN · 15 DEC · OPUS 5.5</div>
+);
+
 export const B1: React.FC<{platform: 'ig' | 'tt'}> = ({platform}) => {
   const f = useCurrentFrame();
   const q = Q[platform];
   const E = q.E as any;
   const s = E.s, T = q.TOTAL, LS = E.LS;
   const mouth = (platform === 'ig' ? MIG : MTT) as number[];
-  const loop = f >= LS; // last frames = frame 0 layout
+  const loop = f >= LS;
   const g = loop ? 0 : f;
-  const butA = s['11'], butB = s['12'];
+  const butA = s['09'], butB = s['10'];
   const inBut = g >= butA - 2 && g < butB;
-  const ctaOn = g >= s['18'] - 4 && !loop;
-
+  const ctaOn = g >= s['14'] - 4 && !loop;
+  const B = {rx: 200, ry: 54, rw: 2150};
   const shots: Shot[] = [
-    {clip: 'brief', at: 0, rx: 200, ry: 54, rw: 2150},
-    {clip: 'drafts', at: E.drafts3 - 4, from: 100, rx: 220, ry: 120, rw: 2000},
-    {clip: 'notes', at: s['05'], rx: 250, ry: 90, rw: 1850, to: {rx: 330, ry: 300, rw: 1700, a: E.typos5, b: E.typos5 + 40}},
-    {clip: 'invoice', at: s['06'], rx: 220, ry: 60, rw: 2150},
+    {clip: 'brief', at: 0, ...B},
+    {clip: 'drafts', at: E.replies3 - 4, from: 100, rx: 220, ry: 120, rw: 2000},
+    {clip: 'plugins', at: s['04'], rx: 100, ry: 100, rw: 1950},
+    {clip: 'cal', at: E.switch5 - 6, rx: 80, ry: 60, rw: 2000},
+    {clip: 'notes', at: s['06'], rx: 250, ry: 90, rw: 1850, to: {rx: 330, ry: 300, rw: 1700, a: E.typos7, b: E.typos7 + 40}},
+    {clip: 'invoice', at: E.instr7, rx: 220, ry: 60, rw: 2150},
     {clip: 'style', at: s['08'], rx: 120, ry: 40, rw: 2050},
-    {clip: 'plugins', at: s['10'], rx: 100, ry: 100, rw: 1950},
-    {clip: 'cal', at: E.cal10 + 4, rx: 80, ry: 60, rw: 2000},
-    {clip: 'skills', at: s['12'] + 4, rx: 100, ry: 80, rw: 2100},
-    {clip: 'sched', at: E.sent13, rx: 150, ry: 391, rw: 1500},
-    {clip: 'sched', at: s['14'], from: 100, rx: 110, ry: 260, rw: 1300},
-    {clip: 'brief', at: s['15'], rx: 200, ry: 54, rw: 2150},
-    {clip: 'notes', at: s['16'], from: 30, rx: 250, ry: 90, rw: 1850},
-    {clip: 'plugins', at: s['16'] + 26, from: 40, rx: 100, ry: 100, rw: 1950},
-    {clip: 'skills', at: s['16'] + 52, from: 90, rx: 100, ry: 80, rw: 2100},
-    {clip: 'brief', at: s['16'] + 78, from: 20, rx: 200, ry: 54, rw: 2150},
-    {clip: 'drafts', at: s['17'], from: 100, rx: 220, ry: 120, rw: 2000},
+    {clip: 'invoice', at: E.inv8 - 8, from: 30, rx: 220, ry: 60, rw: 2150, to: {rx: 260, ry: 280, rw: 1500, a: E.inv8 - 8, b: E.inv8 + 14}},
+    {clip: 'skills', at: s['10'], rx: 100, ry: 80, rw: 2100},
+    {clip: 'sched', at: E.then11, rx: 150, ry: 391, rw: 1500},
+    {clip: 'sched', at: E.eight11 + 14, from: 100, rx: 110, ry: 260, rw: 1300},
+    {clip: 'brief', at: s['12'], from: 10, ...B},
+    {clip: 'notes', at: s['12'] + 24, from: 30, rx: 250, ry: 90, rw: 1850},
+    {clip: 'plugins', at: s['12'] + 48, from: 40, rx: 100, ry: 100, rw: 1950},
+    {clip: 'skills', at: s['12'] + 72, from: 90, rx: 100, ry: 80, rw: 2100},
+    {clip: 'drafts', at: s['13'], from: 100, rx: 220, ry: 120, rw: 2000},
   ];
-  const loopShots: Shot[] = [{clip: 'brief', at: 0, rx: 200, ry: 54, rw: 2150, freeze: true}];
-  const hideCard = (x: number) => (loop ? 0 : Math.max(x >= butA - 2 && x < butB ? r(x, butA - 2, butA + 6) * (1 - r(x, butB - 6, butB)) : 0, ctaOn ? r(x, s['18'] - 4, s['18'] + 4) : 0));
+  const loopShots: Shot[] = [{clip: 'brief', at: 0, ...B, freeze: true}];
+  const hideCard = (x: number) => (loop ? 0 : Math.max(x >= butA - 2 && x < butB ? r(x, butA - 2, butA + 6) * (1 - r(x, butB - 6, butB)) : 0, ctaOn ? r(x, s['14'] - 4, s['14'] + 4) : 0));
 
-  // title per beat
   const title = (() => {
     if (g < s['04']) return null;
-    if (g < s['07']) return <Big f={g} at={s['04']}>Give it the <Em>business.</Em></Big>;
-    if (g < s['09']) return <Big f={g} at={s['07']}>Teach it how <Em>you write.</Em></Big>;
-    if (g < s['11']) return <Big f={g} at={s['09']}>Give it your <Em>inbox.</Em></Big>;
-    if (g < s['12']) return null;
-    if (g < s['15']) return <Big f={g} at={s['12']}>Turn it into <Em>skills.</Em></Big>;
-    if (g < s['16']) return <Big f={g} at={s['15']}>Your morning, <Em>at 7:49.</Em></Big>;
-    if (g < s['17']) return <Big f={g} at={s['16']}>Real run. <Em>Not a mockup.</Em></Big>;
-    if (g < s['18']) return <Big f={g} at={s['17']}>Assistants <Em>aren't dead.</Em></Big>;
-    return <Big f={g} at={s['18']}>{platform === 'tt' ? 'DM me' : 'Comment'} <Em>BRIEF.</Em></Big>;
+    if (g < s['06']) return <Big f={g} at={s['04']}>Connect your <Em>inbox.</Em></Big>;
+    if (g < s['08']) return <Big f={g} at={s['06']}>Give it the <Em>business.</Em></Big>;
+    if (g < s['09']) return <Big f={g} at={s['08']}>Let it <Em>learn you.</Em></Big>;
+    if (g < s['10']) return null;
+    if (g < s['12']) return <Big f={g} at={s['10']}>Turn it into <Em>skills.</Em></Big>;
+    if (g < s['13']) return <Big f={g} at={s['12']} fs={96}>Real run. <Em>Not a mockup.</Em></Big>;
+    if (g < s['14']) return <Big f={g} at={s['13']}>Assistants <Em>aren't dead.</Em></Big>;
+    return <Big f={g} at={s['14']}>{platform === 'tt' ? 'DM me' : 'Comment'} <Em>BRIEF.</Em></Big>;
   })();
   const hookO = g < s['04'] ? 1 - r(g, s['04'] - 6, s['04']) : 0;
-  const railO = g >= s['04'] - 6 && g < s['15'] && !inBut ? r(g, s['04'] - 6, s['04']) : 0;
-  const steps = [s['04'], s['07'], s['09'], s['12']];
+  const railO = g >= s['04'] - 6 && g < s['12'] && !inBut ? r(g, s['04'] - 6, s['04']) : 0;
+  const steps = [s['04'], s['06'], s['08'], s['10']];
+  const chipO = ctaOn ? 1 - r(g, s['14'] - 4, s['14']) : inBut ? 0 : 1;
 
   return (
     <AbsoluteFill style={{background: C.paper}}>
       <Fonts />
       <AbsoluteFill style={{backgroundImage: 'radial-gradient(#cfc8b8 1.8px, transparent 1.9px)', backgroundSize: '30px 30px', opacity: 0.65}} />
-      
 
-      {/* hook */}
       {hookO > 0 || loop ? (
         <div style={{opacity: loop ? 1 : hookO}}>
           <Kicker text="Claude just killed" o={1} />
-          <div style={{position: 'absolute', left: 0, width: 1080, top: 280, textAlign: 'center', fontFamily: 'Newsreader', fontStyle: 'italic', fontWeight: 700, fontSize: 118, color: C.red, letterSpacing: -3, lineHeight: 0.95}}>
-            the executive<br />assistant.
+          <div style={{position: 'absolute', left: 0, width: 1080, top: 280, textAlign: 'center', fontFamily: 'Newsreader', fontStyle: 'italic', fontWeight: 700, fontSize: 124, color: C.red, letterSpacing: -3, lineHeight: 0.95}}>
+            executive<br />assistants.
           </div>
+          {!loop && g >= E.killed ? (
+            <Sequence from={E.killed} layout="none">
+              <AbsoluteFill>
+                <TrimBurst width={1080} height={1920} x={0.5} y={0.128} count={12} innerRadius={78} reach={14} strokeLength={11} weight={2.6} color={C.ink} seed={4} />
+              </AbsoluteFill>
+            </Sequence>
+          ) : null}
+          {!loop && g >= E.assist + 4 ? (
+            <Sequence from={E.assist + 4} layout="none">
+              <AbsoluteFill>
+                <Squiggle width={1080} height={1920} shape="wave" x={0.262} y={0.272} length={190} amplitude={3.4} wavelength={17} weight={3} color={C.ink} hold={600} erase={false} />
+              </AbsoluteFill>
+            </Sequence>
+          ) : null}
         </div>
       ) : null}
       <Rail f={g} steps={steps} o={railO} />
       {title}
 
-      {/* "But step 4" */}
       {inBut ? (
         <AbsoluteFill>
           <div style={{position: 'absolute', left: 0, width: 1080, top: 640, textAlign: 'center', fontFamily: 'Archivo', fontWeight: 800, fontSize: 70, color: C.ink, opacity: r(g, butA, butA + 4)}}>But</div>
           <div style={{position: 'absolute', left: 0, width: 1080, top: 730, textAlign: 'center', fontFamily: 'Archivo', fontWeight: 900, fontSize: 250, letterSpacing: -10, color: C.red,
-            opacity: r(g, E.but11 + 12, E.but11 + 16), transform: `scale(${lerp(1.3, 1, r(g, E.but11 + 12, E.but11 + 22, BACK))})`}}>step 4</div>
-          <div style={{position: 'absolute', left: 0, width: 1080, top: 1040, textAlign: 'center', fontFamily: 'Archivo', fontWeight: 800, fontSize: 52, color: C.ink, opacity: r(g, E.work11 - 10, E.work11)}}>
+            opacity: r(g, E.but9 + 12, E.but9 + 16), transform: `scale(${lerp(1.3, 1, r(g, E.but9 + 12, E.but9 + 22, BACK))})`}}>step 4</div>
+          {g >= E.but9 + 14 ? (
+            <Sequence from={E.but9 + 14} layout="none">
+              <AbsoluteFill>
+                <TrimBurst width={1080} height={1920} x={0.5} y={0.452} count={12} innerRadius={120} reach={16} strokeLength={12} weight={2.8} color={C.red} seed={7} />
+              </AbsoluteFill>
+            </Sequence>
+          ) : null}
+          <div style={{position: 'absolute', left: 0, width: 1080, top: 1040, textAlign: 'center', fontFamily: 'Archivo', fontWeight: 800, fontSize: 52, color: C.ink, opacity: r(g, E.work9 - 10, E.work9)}}>
             makes it <span style={{background: C.mint, padding: '0 12px', borderRadius: 10}}>actually work</span>
           </div>
         </AbsoluteFill>
       ) : null}
 
       <Footage f={g} shots={loop ? loopShots : shots} hide={hideCard} />
+      <CardChip o={chipO} />
 
-      {/* stamps (outside or on the card edge, never on moving text) */}
-      <Stamp f={g} at={E['749a']} until={s['04']} x={820} y={CARD.y - 12} text="7:49 every weekday" rot={4} />
-      <Stamp f={g} at={E.three2} until={E.drafts3 - 4} x={790} y={CARD.y + CARD.h + 4} text="top 3 for today" bg={C.ink} fg={C.card} rot={-3} fs={40} />
-      <Stamp f={g} at={E.drafts3} until={s['04']} x={300} y={CARD.y + CARD.h + 4} text="drafts, not sent" bg={C.mint} rot={-4} fs={40} />
-      <Stamp f={g} at={E.typos5} until={s['06']} x={800} y={CARD.y - 10} text="typos and all" rot={5} />
-      <Stamp f={g} at={E.inv6} until={s['07']} x={540} y={CARD.y + CARD.h + 2} text="13 days overdue: caught it" bg={C.red} fg={C.card} rot={-3} />
-      <Stamp f={g} at={E.every8} until={s['09']} x={780} y={CARD.y - 10} text="your voice" bg={C.mint} rot={4} />
-      <Stamp f={g} at={E.min10} until={s['11']} x={790} y={CARD.y - 10} text="1 minute" rot={5} />
-      <Stamp f={g} at={E.brief13} until={s['14']} x={250} y={CARD.y - 10} text="daily brief" rot={-5} fs={36} />
-      <Stamp f={g} at={E.drafts13} until={s['14']} x={540} y={CARD.y - 22} text="draft replies" rot={2} fs={36} />
-      <Stamp f={g} at={E.weekly13} until={s['14']} x={840} y={CARD.y - 6} text="weekly review" rot={-3} fs={36} />
-      <Stamp f={g} at={E['749b']} until={s['15']} x={760} y={CARD.y + CARD.h + 2} text="asked 8:00 · it chose 7:49" rot={-3} fs={38} />
-      <Stamp f={g} at={E.logos15} until={s['16']} x={220} y={CARD.y + CARD.h + 4} text="1 logos" bg={C.ink} fg={C.card} rot={-4} fs={38} />
-      <Stamp f={g} at={E.sam15} until={s['16']} x={530} y={CARD.y + CARD.h + 4} text="2 Sam" bg={C.ink} fg={C.card} rot={3} fs={38} />
-      <Stamp f={g} at={E.refund15} until={s['16']} x={830} y={CARD.y + CARD.h + 4} text="3 refund" bg={C.ink} fg={C.card} rot={-3} fs={38} />
-      <Stamp f={g} at={E.drafts17} until={s['18'] - 4} x={760} y={CARD.y - 10} text="0 sent" bg={C.mint} rot={5} fs={46} />
-      <Stamp f={g} at={E.send17} until={s['18'] - 4} x={300} y={CARD.y + CARD.h + 4} text="you hit send" bg={C.gold} rot={-4} />
+      <Stamp f={g} at={E['749a']} until={E.replies3 - 4} x={820} y={CARD.y - 12} text="7:49 every weekday" rot={4} />
+      <Stamp f={g} at={E.day2} until={E.replies3 - 4} x={790} y={CARD.y + CARD.h + 4} text="top 3 for today" bg={C.ink} fg={C.card} rot={-3} fs={40} />
+      <Stamp f={g} at={E.replies3} until={s['04']} x={300} y={CARD.y + CARD.h + 4} text="replies in your voice" bg={C.mint} rot={-4} fs={40} />
+      <Stamp f={g} at={E.plus5} until={s['06']} x={800} y={CARD.y - 10} text="+ menu → Plugins" rot={5} />
+      <Stamp f={g} at={E.typos7} until={E.instr7} x={800} y={CARD.y - 10} text="typos and all" rot={5} />
+      <Stamp f={g} at={E.instr7} until={s['08']} x={420} y={CARD.y + CARD.h + 4} text="instructions file ✓" bg={C.mint} rot={-3} />
+      <Stamp f={g} at={E.voice8} until={E.inv8 - 8} x={780} y={CARD.y - 10} text="your voice" bg={C.mint} rot={4} />
+      <Stamp f={g} at={E.inv8} until={s['09']} x={540} y={CARD.y + CARD.h + 2} text="13 days overdue: caught it" bg={C.red} fg={C.card} rot={-3} />
+      <Stamp f={g} at={E.brief11} until={s['12']} x={250} y={CARD.y - 10} text="daily brief" rot={-5} fs={36} />
+      <Stamp f={g} at={E.drafts11} until={s['12']} x={540} y={CARD.y - 22} text="draft replies" rot={2} fs={36} />
+      <Stamp f={g} at={E.weekly11} until={s['12']} x={840} y={CARD.y - 6} text="weekly review" rot={-3} fs={36} />
+      <Stamp f={g} at={E.eight11 + 14} until={s['12']} x={760} y={CARD.y + CARD.h + 2} text="asked 8:00 · it chose 7:49" rot={-3} fs={38} />
+      <Stamp f={g} at={E.drafts13} until={s['14'] - 4} x={760} y={CARD.y - 10} text="0 sent" bg={C.mint} rot={5} fs={46} />
+      <Stamp f={g} at={E.decide13} until={s['14'] - 4} x={330} y={CARD.y + CARD.h + 4} text="you decide what's sent" bg={C.gold} rot={-4} fs={40} />
 
-      <Cta f={g} at={s['18']} tt={platform === 'tt'} />
+      <Cta f={g} at={s['14']} tt={platform === 'tt'} />
       <Caption f={f} q={q} />
-      <Sage f={f} T={T} mouth={mouth} poses={[[0, 's-point'], [s['04'], 'sage'], [s['11'], 's-finger'], [s['15'], 's-check'], [s['17'], 'sage'], [s['18'], 's-point']]} />
+      <Sage f={f} T={T} mouth={mouth} poses={[[0, 's-point'], [s['04'], 'sage'], [s['09'], 's-finger'], [s['12'], 's-check'], [s['13'], 'sage'], [s['14'], 's-point']]} />
       <RunTag o={1} />
     </AbsoluteFill>
   );
