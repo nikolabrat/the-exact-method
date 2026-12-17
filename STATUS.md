@@ -35,6 +35,8 @@ On Monday the user asks for it: send these 5 files with SendUserFile and give th
 - **Week of 7 Dec:** (1) a Reel with 2,000+ views; (2) at least 1 paying member in The Exact Lab.
   Tue 8 Dec: connect the funnel to the Lab (bot last-DM line, Gumroad thank-you text, last page in each free PDF); post in Bulgarian AI Facebook groups. Research 7 Dec on how paid communities grow: see the chat (freemium tier, other Skool groups, Discovery = growth speed).
 
+**Engagement rounds moved to ChatGPT (17 Dec, user):** handbook workspace/community/engagement-chatgpt.md (project instructions + round prompts for Instagram, Skool, Lab, Reddit, Facebook). Claude chats no longer run engagement rounds unless asked.
+
 ## Daily routine (every day)
 
 - 20:00 the day's Reel goes out (one-shot publish task). The user uploads the TikTok version by hand
