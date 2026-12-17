@@ -1,0 +1,11 @@
+Morning:
+1. /usage → read the top recommendation row; press f if offered.
+2. Old session from yesterday? /clear (or /clear <name> to keep it).
+Every new task:
+3. New topic → /clear. Same task, long session → /compact with what to keep.
+4. Easy task → /effort lower, or Sonnet. Hard task → Opus, plan mode first.
+5. Noisy job (tests, logs, docs) → send it to the chore-helper subagent.
+Once a week:
+6. /mcp → switch off servers you didn't use. /context → see what's heavy. Trim CLAUDE.md under 200 lines.
+7. /usage → w (7 days) → check the Loops rows and stop what you don't need.
+

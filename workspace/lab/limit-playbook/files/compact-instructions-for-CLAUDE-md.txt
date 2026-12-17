@@ -1,0 +1,5 @@
+Paste this at the bottom of your project's CLAUDE.md:
+
+# Compact instructions
+When you compact, keep: the current goal, decisions made, code changes and test results.
+Drop: exploration that led nowhere, long file contents and full logs.
