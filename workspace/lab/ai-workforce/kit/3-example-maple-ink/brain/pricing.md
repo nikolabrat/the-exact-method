@@ -1,0 +1,6 @@
+# Prices (only what Alex actually quoted or set)
+- 2027 Weekly Planner, printable: $14 (Etsy listing, Dec)
+- Brightside Bakery rebrand: $1,500 total, $750 deposit (one-off, client contract)
+- Tidewater Yoga flyer + class pack: $480 (one-off, invoice #1042)
+- Harbor Coffee menu board redesign: $350 quote (one-off, Fri 11 Dec)
+- Custom printed planners: no set price. Ask Alex. (owner said, setup)

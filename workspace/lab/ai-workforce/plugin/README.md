@@ -1,14 +1,14 @@
-# AI Workforce (The Exact Lab)
+# AI Workforce (The Exact Lab) · v0.2
 
-A small AI team led by your AI chief of staff, inside the Claude desktop app.
+A small AI team led by your AI chief of staff, inside the Claude desktop app, that learns your business.
 
-- **Chief of staff**: the main session. Runs the standup, routes work, applies changes only after you say yes.
-- **Specialists**: inbox-manager, calendar-keeper, money-tracker, lead-chaser, content-writer.
-- **reviewer**: checks every draft before you see it.
-- **ops-coach**: Friday review, proposes up to 3 improvements.
+- **Business brain** (brain/): your voice, FAQ, prices, policies, people and decisions, built from your own sent emails, every line backed by a real example you confirmed.
+- **Learns from your edits**: every draft is logged; each evening the team compares it with what you actually sent and turns each change into a lesson for that agent.
+- **Trust ladder**: every agent starts at Drafts. Promotion to Ask first / Routine only after 2 weeks at 85%+ acceptance with no fact errors. Any fact error drops it a level.
+- **Scorecard**: acceptance per agent and an estimate of hours bought back against your own hours audit.
+- **Playbooks** for services, shops, coaches and local businesses, and a 4-week rollout (one or two hires a week).
 
-Skills: hire-the-team (setup), morning-standup, delegate, evening-wrap, weekly-ops-review.
+Team: chief of staff (main session), inbox-manager, calendar-keeper, money-tracker, lead-chaser, content-writer, reviewer, ops-coach.
+Skills: hire-the-team, build-business-brain, morning-standup, delegate, log-decision, evening-wrap, learn-from-edits, weekly-ops-review.
 
-Everything the team knows lives in your connected folder as plain files (TEAM.md, LEDGER.md, team-memory/, logs/). Nothing leaves your business above the level you set in TEAM.md. The default is drafts only.
-
-Needs: a paid Claude plan, the Claude desktop app, Gmail and Google Calendar connected. Optional: QuickBooks, Stripe, PayPal, HubSpot connectors.
+Needs: a paid Claude plan, the Claude desktop app, Gmail and Google Calendar. Optional: QuickBooks, Stripe, PayPal, HubSpot.
