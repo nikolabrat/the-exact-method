@@ -5,8 +5,8 @@ description: Use at the end of every evening wrap, before the weekly review, or 
 
 # Learn from the owner's edits
 
-1. Take drafts-log.csv rows with status passed that have a gmail_draft_id (and drafts/content files older than a day), max 15 per run, oldest first. Skip any draft id that already appears in a team-memory file or the log (it was already learned).
-2. Find what happened, matching on thread_id only: the first message with the SENT label in that thread, sent after the draft's creation time (same day counts if later). Compare the text only, ignoring the quoted thread below it.
+1. Take drafts-log.csv rows with status passed that have a gmail_draft_id (and drafts/content files older than a day), max 15 per run, oldest first. Status passed means no outcome yet, so every such row is checked; rows already marked accepted, edited, rewritten or dropped are skipped (that's how a crash or re-run never double-counts). Before adding a lesson, skip it if that draft id is already in a team-memory file.
+2. Find what happened (search Gmail for messages in that thread with the SENT label; a draft that's gone from Gmail drafts was usually sent), matching on thread_id only: the first message with the SENT label in that thread, sent after the draft's creation time (same day counts if later). Compare the text only, ignoring the quoted thread below it.
    - Text the same (or only typo / punctuation / a placeholder filled) → accepted.
    - Real changes → edited. Rewritten = more than half of the draft's sentences removed or replaced.
    - Not sent after 3 working days → dropped (count it, don't learn from it). If the gmail_draft_id no longer exists and nothing was sent in the thread → dropped now.
