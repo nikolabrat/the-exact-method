@@ -1,0 +1,9 @@
+Comment LIMIT and I'll send you the full Limit Playbook (free, 8 short lessons + the kit).
+
+Claude Code sends your whole conversation with every message. One session open all day means every one-line question pays for the whole day again.
+
+The fix: type /usage. It splits your usage by skills, subagents and MCP servers, then lists fixes with the share of usage each one touches. Press f and it applies the ones it can. Then /clear every time you switch tasks.
+
+Example row in the video is from Anthropic's own Claude Code docs.
+
+#claudecode #claudeai #aitools
