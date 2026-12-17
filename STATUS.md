@@ -27,7 +27,8 @@ On Monday the user asks for it: send these 5 files with SendUserFile and give th
 - Token-cheap: 1 scheduled run/weekday (standup also learns from edits) + Friday review; evening wrap on demand; <3 items and calendar done without sub-agents; decision replies written only after owner answers; brain files line-capped.
 - 17 Dec: added kit/01-MY-BUSINESS.txt (personalisation fill-in: basics, week, prices, policies, FAQ, people, voice, team prefs, content, money apps) + filled Maple Ink example; hire-the-team and brain build read it first (setup reads 10 emails instead of 20 when it covers prices/policies/FAQ); "Update my business details" prompt.
 - 17 Dec simulated run (20 emails incl. 7 edge cases, 4 phases): 20/20 handled right. Added suggested answers ("ok all"), "Yours to handle" section, first-day handover, clearer answer rules; re-test: brief 299 words, Gmail drafts 1 → 2 after "ok all", no rule broken.
-- Next: real test on a live Gmail, then upload to the Lab paid Classroom (user).
+- 17 Dec LIVE test (desktop app, alexmoore.mapleink Gmail, 12 test emails from theexactmethodhq): setup found no Gmail send tool, lock first, all 3 scams caught, reviewer failed an unsupported fact, 6 drafts in the right threads, decisions with suggestions, Mia scored accepted, Leo edited, "Best, Alex" flagged not learned. Bugs fixed: learn step skipped on re-run; brain build asked about inbox claims; lock step now uses the real tool names. Not tested live: scheduled tasks, weekly review.
+- Next: upload to the Lab paid Classroom (user).
 
 ## Week goals (set every Monday)
 - **Week of 7 Dec:** (1) a Reel with 2,000+ views; (2) at least 1 paying member in The Exact Lab.

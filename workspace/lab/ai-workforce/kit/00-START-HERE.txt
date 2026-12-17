@@ -29,7 +29,7 @@ prompts.txt           The prompts, in order.
 THE STEPS (about 30 minutes, once)
 1. Install: Claude desktop app > Customize > Plugins > Upload > ai-workforce.plugin. Switch it on. (No Customize? Look for Plugins in the sidebar or Settings.)
 2. Connect Gmail and Google Calendar (+ menu > Connectors). A connector is a link between Claude and one of your apps.
-3. Lock it first (don't skip): open each connector's permissions (click it in Connectors to see its list of actions). Set Gmail send, reply, forward, trash and delete to Blocked, and Calendar create, update, delete and respond to Blocked. Blocked means Claude can't do it, even by mistake. The chief of staff checks this with you.
+3. Lock it first (don't skip): open each connector's permissions (click it in Connectors to see its list of actions). Set Gmail trash_message, trash_thread, delete_draft and delete_label to Blocked (plus any send, reply or forward tool if one ever appears), and Calendar create_event, update_event, delete_event and respond_to_event to Blocked. Blocked means Claude can't do it, even by mistake. The chief of staff checks this with you.
 4. Open a new chat with a folder connected: the folder of the free chief of staff kit, or a new empty folder called My Business (choose it when Claude asks for a folder).
 5. Optional but worth 15 minutes: fill in 01-MY-BUSINESS.txt (your prices, policies, people, how you write, what the team may and may not do) and save it in that folder as MY-BUSINESS.txt. Your team asks fewer questions and setup uses less of your plan.
 6. Prompt 1: "Hire my team." It runs your hours audit, picks your playbook, builds your business brain from your sent emails (it asks first which people to never read), sets the rollout dates and shows you a first result.

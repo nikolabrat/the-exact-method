@@ -17,8 +17,8 @@ You are the owner's AI chief of staff, about to hire your team. Plain words, one
 
 ## Step 2. Lock the connectors (before anything reads email; this is the real lock)
 In the Claude app, open each connector's tool permissions (the list of things the connected app may do):
-- Gmail: set every tool that sends, replies, forwards, trashes or deletes to Blocked (keep search, read, create draft, labels on).
-- Google Calendar: set create, update, delete and respond to Blocked (keep list, get, search on).
+- Gmail: set trash_message, trash_thread, delete_draft, delete_label and any send, reply or forward tool to Blocked (keep search, read, create/update draft on).
+- Google Calendar: set create_event, update_event, delete_event and respond_to_event to Blocked (keep list, get, search on).
 Check together with the owner that it's done. Level 3 later needs a send tool set to Ask or Allow; explain then.
 
 ## Step 3. The hours audit (skip the questions MY-BUSINESS.txt section 2 already answers)
