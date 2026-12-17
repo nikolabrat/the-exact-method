@@ -30,6 +30,7 @@ import {F1, F1_TOTAL, F1Cover} from './F1';
 import {COS, COS_TOTAL, COSHQ} from './COS';
 import {COSThumb} from './COSThumb';
 import {LabCOSCover} from './LabCOSCover';
+import {LabLimitCover} from './LabLimitCover';
 import {B1, B1_TOTAL, B1Cover} from './B1';
 import {I1, I1_TOTAL, I1Cover} from './I1';
 import {A1, A1_TOTAL, A1Cover} from './A1';
@@ -206,6 +207,7 @@ const Root: React.FC = () => (
   <Composition id="COSHQ" component={COSHQ} durationInFrames={COS_TOTAL} fps={30} width={2560} height={1440} />
   <Composition id="COSThumb" component={COSThumb} durationInFrames={1} fps={30} width={1280} height={720} />
   <Composition id="LabCOSCover" component={LabCOSCover} durationInFrames={1} fps={30} width={1400} height={720} />
+  <Composition id="LabLimitCover" component={LabLimitCover} durationInFrames={1} fps={30} width={1400} height={720} />
   <Composition id="B1IG" component={B1 as any} durationInFrames={B1_TOTAL.ig} fps={30} width={1080} height={1920} defaultProps={{platform: "ig"}} />
   <Composition id="B1TT" component={B1 as any} durationInFrames={B1_TOTAL.tt} fps={30} width={1080} height={1920} defaultProps={{platform: "tt"}} />
   <Composition id="B1Cover" component={B1Cover} durationInFrames={1} fps={30} width={1080} height={1920} />
