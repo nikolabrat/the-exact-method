@@ -75,3 +75,9 @@ Once a week:
 7. /usage → w (7 days) → check the Loops rows and stop what you don't need.
 
 Download the kit below: the chore-helper subagent file, a compact-instructions block for your CLAUDE.md, and this routine as a one-page checklist.
+
+=== END OF LESSON 8 · Want more like this? ===
+This playbook is free, and so is the weekly vote on what we build next.
+Paid members get the full weekly drops, every week.
+Founding price: $7/month until Sunday 20 December, then $12/month.
+→ Upgrade to paid inside The Exact Lab.
