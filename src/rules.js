@@ -9,10 +9,16 @@ export const GUIDES = {
   METHOD: { name: "The Narrowing Method", link: "https://theexactmethod.gumroad.com/l/bwydhs" },
   PLAIN: { name: "Plain Voice", link: "https://theexactmethod.gumroad.com/l/vxwyul" },
   VIDEO: { name: "The Video Brief", link: "https://theexactmethod.gumroad.com/l/atnqas" },
-  LIMIT: { name: "The Limit Fix", link: "https://theexactmethod.gumroad.com/l/xjvwrn" },
+  LIMIT: { name: "The Limit Playbook", link: "https://www.skool.com/the-exact-lab-8575/about", lab: true, labText: "Here's The Limit Playbook 👇 it's free in The Exact Lab: join for free, then open Classroom → Free: The Limit Playbook. 8 short lessons plus the kit: the chore-helper subagent file, compact instructions for your CLAUDE.md and the 2-minute daily routine." },
   BOT: { name: "Your Own Comment-to-DM Bot: How It Works", link: "https://theexactmethod.gumroad.com/l/qylpo" },
   INSTALL: { name: "The 4 Installs", link: "https://theexactmethod.gumroad.com/l/the-4-installs" },
-  BRIEF: { name: "The AI chief of staff kit", link: "https://www.skool.com/the-exact-lab-8575/about", lab: true },
+  BRIEF: { name: "The AI chief of staff kit", link: "https://www.skool.com/the-exact-lab-8575/about", lab: true, labText: "Here's The AI chief of staff kit 👇 it's free in The Exact Lab: join for free, then open Classroom. You pick how it handles email: drafts only, send after you approve, or send on its own." },
+};
+
+// Older Reels whose setup lives only in a Gumroad PDF keep that PDF (17 Dec: LIMIT moved to the Lab Playbook,
+// but the /advisor and opusplan setups are only in The Limit Fix). Matched against the Reel caption.
+export const LEGACY = {
+  LIMIT: { contains: ["advisor", "opusplan"], guide: { name: "The Limit Fix", link: "https://theexactmethod.gumroad.com/l/xjvwrn" }, what: "the setup from the video, a ready-to-paste Haiku helper file" },
 };
 
 // Pointer line: where in the PDF the thing the Reel promised is. First match wins.
@@ -91,7 +97,7 @@ export const WHAT = {
   PLAIN: "ready-to-paste instructions for ChatGPT, Claude and Gemini",
   VIDEO: "the brief, the prompts and the skills from the video",
   PROMPT: "both prompts from the video, word for word",
-  LIMIT: "the setup from the video, a ready-to-paste Haiku helper file",
+  LIMIT: "8 short lessons on what eats your Claude limit and how to stop it, plus the ready-to-use kit",
   BOT: "how the bot works, what it costs and what broke, in 5 pages",
   INSTALL: "the setup steps for Composio, Claude in Chrome, find-skills and Caveman, plus one prompt that installs three of them",
   BRIEF: "the prompts I typed, the 3 skills (daily brief, draft replies, weekly review) and the ready-made files from the video",
@@ -101,8 +107,9 @@ export const BTN = { send: "Send it 📩", following: "I'm following ✅", follo
 
 export function introText(kw, caption) {
   const ps = kw === "PROMPT" ? promptSet(caption) : null;
-  const name = ps ? ps.name : GUIDES[kw].name;
-  return `Hey 👋 thanks for commenting ${kw}!\n\n${name}: ${ps ? ps.what : WHAT[kw]}. Free.\n\nTap below and I'll send it over.`;
+  const lg = legacyFor(kw, caption);
+  const name = ps ? ps.name : guideFor(kw, caption).name;
+  return `Hey 👋 thanks for commenting ${kw}!\n\n${name}: ${ps ? ps.what : lg ? lg.what : WHAT[kw]}. Free.\n\nTap below and I'll send it over.`;
 }
 
 export const FOLLOW_TEXT = "Before I send it: are you following @theexactmethod?\n\nI post AI workflows like this several times a week, so you won't miss the next one.";
@@ -116,14 +123,21 @@ export const PACK = { name: "20 Zero-Ambiguity Prompts", link: "https://theexact
 export const LAB = { link: "https://www.skool.com/the-exact-lab-8575/about", btn: "Weekly AI setups", line: "Want a new tested setup every week? Join The Exact Lab (free to join)." };
 export function finalMessage(kw, caption) {
   const f = baseFinal(kw, caption);
-  if (GUIDES[kw] && GUIDES[kw].lab) return f;
+  const gg = guideFor(kw, caption);
+  if (gg && gg.lab) return f;
   return { ...f, text: `${f.text}\n\n${LAB.line}`, lab: { url: LAB.link, btn: LAB.btn } };
 }
 function baseFinal(kw, caption) {
   if (kw === "PROMPT") { const ps = promptSet(caption); return { pre: ps.text, text: ps.final, url: PACK.link, btn: BTN.pack }; }
-  const g = GUIDES[kw];
-  if (g.lab) return { text: `Here's ${g.name} 👇 it's free in The Exact Lab: join for free, then open Classroom. You pick how it handles email: drafts only, send after you approve, or send on its own.`, url: g.link, btn: BTN.guide };
+  const g = guideFor(kw, caption);
+  if (g.lab) return { text: g.labText, url: g.link, btn: BTN.guide };
   const cap = (caption || "").toLowerCase();
   const p = POINTERS.find((r) => r.kw === kw && (!r.contains || cap.includes(r.contains)));
   return { text: `Here's ${g.name} 👇 it's free, just enter $0 at checkout.\n\n${p.text}`, url: g.link, btn: BTN.guide };
 }
+
+function legacyFor(kw, caption) {
+  const l = LEGACY[kw], cap = (caption || "").toLowerCase();
+  return l && l.contains.some((c) => cap.includes(c)) ? l : null;
+}
+export function guideFor(kw, caption) { const l = legacyFor(kw, caption); return l ? l.guide : GUIDES[kw]; }
