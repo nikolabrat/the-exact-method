@@ -124,7 +124,7 @@ Gumroad products (id, link):
 | 20 Zero-Ambiguity Prompts (10 until 1 Dec) | $17 | `nblbWh4y16vBspFinn95GQ==` | /l/aoyxea |
 | The Specialist Method | $37 | `wCpn7k4bpOI2plrXtHalgQ==` | /l/wdcsmi |
 | Both Packs bundle | $44 | `krWpfnysUM3aTyhhUELzAQ==` | /l/both-packs |
-| The Limit Fix (free) | $0+ | `ORUI8UYcmd5jj0rLL0g20w==` | /l/xjvwrn (keyword LIMIT) |
+| The Limit Fix (free) | $0+ | `ORUI8UYcmd5jj0rLL0g20w==` | /l/xjvwrn (keyword LIMIT only for advisor/opusplan Reels; LIMIT otherwise → Lab Classroom, Free: The Limit Playbook, since 17 Dec) |
 | Your Own Comment-to-DM Bot: How It Works (free, Lab funnel) | $0+ | `hioB99ZnnQYMXMCfkRsv0A==` | /l/qylpo (keyword BOT) |
 | The 4 Installs (free) | $0+ | `hdZc0a4iQEWWhKf0soxnHA==` | /l/the-4-installs (keyword INSTALL) |
 | The Exact Method | $127 | `GuzVk7IFFHaNE-EJ0n-2Vg==` | /l/zwxqfq |
