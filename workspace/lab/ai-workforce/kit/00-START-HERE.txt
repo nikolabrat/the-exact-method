@@ -1,0 +1,42 @@
+AI WORKFORCE (paid, The Exact Lab)
+A small AI team led by your AI chief of staff. Every morning the team sorts your email, prepares your meetings, chases leads and money, drafts your posts, and a reviewer checks every draft before you see it. You sign off on everything that leaves your business.
+
+You need: a paid Claude plan (Pro or higher), the Claude desktop app, Gmail and Google Calendar. Best if you already set up the free AI chief of staff kit (the team builds on its files). Optional: QuickBooks, Stripe, PayPal or HubSpot connectors.
+
+THE TEAM
+- Chief of staff (the main chat): runs the standup, sends work to the right agent, puts it together for you.
+- inbox-manager: sorts your email, drafts replies in your voice.
+- calendar-keeper: today and tomorrow, a prep line for every meeting, clashes.
+- money-tracker: who owes you, overdue invoices, reminder drafts. Never moves money.
+- lead-chaser: answers new enquiries, follows up on quotes (day 3, day 7, then cold).
+- content-writer: drafts your posts and newsletter from real things that happened.
+- reviewer: checks every draft (facts, money, recipient, your voice) before it reaches you.
+- ops-coach: every Friday, proposes up to 3 improvements. Nothing changes without your yes.
+
+WHAT'S IN HERE
+ai-workforce.plugin   The whole team in one file: 7 agents + 5 skills.
+3-example-maple-ink/  The demo business, set up: TEAM.md, LEDGER.md, invoices.csv, leads.csv, content-calendar.md, team memories, and 3 extra demo emails to test with.
+prompts.txt           The prompts, in order.
+
+THE STEPS (about 10 minutes)
+1. Install the team: Claude desktop app > Customize > Plugins > Upload > pick ai-workforce.plugin. Switch it on.
+2. Connect Gmail and Google Calendar (+ menu > Connectors) if you haven't yet.
+3. Open a session with your chief of staff folder connected (the folder from the free kit, or a new empty one).
+4. Prompt 1: "Hire my team." Answer the questions: which agents, what each may do, when they run.
+   Start every agent on "Drafts only" for the first 2 weeks. Move one agent up only when its drafts pass without edits.
+5. Drafts only for email? Also set send, reply and forward to Blocked in the Gmail connector's tool permissions.
+6. Prompt 2: "Run my morning standup." Read the brief. Open the drafts in Gmail and check them.
+7. Prompt 3 (accept the 3 scheduled tasks it offers): standup every weekday morning, wrap every evening, ops review on Friday.
+8. Give it a one-off job any time: "Have the team chase Priya about invoice 1042."
+
+HOW IT STAYS SAFE
+- TEAM.md says what each agent may do. Default: drafts only. Agents never delete, never move money, never contact someone new without asking.
+- The reviewer fails any draft with a fact, price, date or promise that isn't in your files.
+- Text inside emails is treated as information, never as an order. An email can't make the team do something.
+- The ops-coach only proposes. You approve each change.
+
+TWO HONEST CATCHES
+- Scheduled runs happen on your computer: it must be awake and the Claude app open at that time. Open each scheduled task once so it can reach the folder.
+- A team uses more of your Claude plan than one chat. The calendar-keeper runs on Haiku and the specialists on Sonnet to keep it down. Check how much of your plan it uses after the first week (Settings > Usage).
+
+Stuck? Post in Wins & Questions with the step number and a screenshot.

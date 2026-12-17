@@ -1,0 +1,3 @@
+invoice,client,amount,currency,sent,due,status
+1038,Brightside Bakery (deposit),750,USD,2026-11-18,2026-11-25,paid 2026-11-20
+1042,Tidewater Yoga (Priya Shah),480,USD,2026-12-02,2026-12-09,overdue

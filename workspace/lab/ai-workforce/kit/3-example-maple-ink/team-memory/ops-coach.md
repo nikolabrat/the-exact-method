@@ -1,0 +1,1 @@
+- Hired Thu 17 Dec 2026. Level: see TEAM.md.

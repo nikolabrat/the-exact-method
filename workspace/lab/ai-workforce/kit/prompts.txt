@@ -1,0 +1,16 @@
+PROMPT 1 (setup)
+Hire my team.
+
+PROMPT 2 (first run)
+Run my morning standup.
+
+PROMPT 3 (schedules)
+Set up the schedules: every weekday at 8:00 run my morning standup, every weekday at 17:30 run my evening wrap, every Friday at 16:00 run my weekly ops review.
+
+ONE-OFF JOBS (examples)
+Have the team chase Priya about invoice 1042.
+Get a post ready for Thursday about the new 2027 planner.
+Mia Chen asked about a wedding planner. Have the lead-chaser draft a reply and ask me for the price.
+
+EVERY FRIDAY
+Run my weekly ops review.
