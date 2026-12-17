@@ -6,7 +6,7 @@ You need: a paid Claude plan (Pro or higher), the Claude desktop app, Gmail and 
 WHAT MAKES IT DIFFERENT FROM A PROMPT
 1. A business brain built from YOUR sent emails: how you write, what customers ask and how you answered, your real prices, policies, people and decisions. Every line shows where it came from, and you confirm it.
 2. It learns from your edits. Each morning, before your brief, it compares every draft with what you actually sent and turns each real change into a lesson. A lesson becomes a rule the second time you make the same fix.
-3. One-screen briefs with numbered decisions. Reply "1: Friday 10:00, 2: no" and the team fills in the drafts and remembers your answer.
+3. One-screen briefs with numbered decisions. Where your files support an answer, the brief suggests it and the draft is already written: reply "ok all" or "ok except 3", or answer by number ("1: Friday 10:00, 2: no"). The team finishes the drafts and remembers your answer. It never suggests a price, discount, refund or payment plan you haven't set.
 4. A trust ladder with numbers: Check everything → Skim and send → (optional) Send for me on routine cases you name (only if you later switch a send tool on; the lock in step 3 keeps it off). Up only after 20+ sent drafts in 2 weeks with 85%+ sent unchanged and zero fact errors. Down after any fact you had to fix.
 5. A weekly scorecard: drafts sent unchanged per agent, and an estimate of the hours bought back against your own hours audit.
 6. Playbooks for services, shops, coaches and local businesses, and a 4-week rollout with real start dates.

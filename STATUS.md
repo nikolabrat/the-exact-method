@@ -26,6 +26,7 @@ On Monday the user asks for it: send these 5 files with SendUserFile and give th
 - Stress tested 3 rounds incl. a 25-point edge-case pass 17 Dec: lock before setup, follow-up recipients, re-runs/vacation pause, decisions carry over in LEDGER, ambiguous answers, triage of auto-replies/self/CC/mixed threads, CSV quoting + partial payments + thread_id, Gmail draft format, caps, calendar edge cases, archiving, beginner guide (safety held: fake IBAN, injection, spoofed reply-to caught; reviewer fail→fix→pass). All found gaps fixed + 12-item consistency check fixed.
 - Token-cheap: 1 scheduled run/weekday (standup also learns from edits) + Friday review; evening wrap on demand; <3 items and calendar done without sub-agents; decision replies written only after owner answers; brain files line-capped.
 - 17 Dec: added kit/01-MY-BUSINESS.txt (personalisation fill-in: basics, week, prices, policies, FAQ, people, voice, team prefs, content, money apps) + filled Maple Ink example; hire-the-team and brain build read it first (setup reads 10 emails instead of 20 when it covers prices/policies/FAQ); "Update my business details" prompt.
+- 17 Dec simulated run (20 emails incl. 7 edge cases, 4 phases): 20/20 handled right. Added suggested answers ("ok all"), "Yours to handle" section, first-day handover, clearer answer rules; re-test: brief 299 words, Gmail drafts 1 → 2 after "ok all", no rule broken.
 - Next: real test on a live Gmail, then upload to the Lab paid Classroom (user).
 
 ## Week goals (set every Monday)

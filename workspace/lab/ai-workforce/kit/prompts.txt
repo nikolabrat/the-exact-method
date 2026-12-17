@@ -10,7 +10,9 @@ FIRST RUN
 Run my morning standup.
 
 ANSWERING THE BRIEF (example)
-1: Friday 10:00 works. 2: no discount, keep $350. 3: I'll handle the refund myself.
+ok all   (accept every suggestion)
+ok except 3   (accept all but 3)
+Or by number: 1: Friday 10:00 works. 2: no discount, keep $350. 3: I'll handle the refund myself.
 
 ONE-OFF JOBS (examples)
 Have the team chase Priya about invoice 1042.
