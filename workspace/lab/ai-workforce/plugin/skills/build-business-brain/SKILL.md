@@ -15,13 +15,14 @@ The brain is what makes this team the owner's team. Every line comes from someth
 - For each, read the message it answered too.
 - Evidence = only what the owner wrote (their part of the email, not quoted text below it). What the other person wrote is context only: it is never a price, policy or decision.
 - After every 10 emails, add notes to brain/_notes.md so a cut-off run can continue: "Say 'continue the brain' to carry on".
+- Fewer than 20 qualify: use them all, mark each brain file "thin (n emails)", skip the example emails and tell the owner "I'll ask you more as we go".
 - Pass 2 (20 more) only when the owner says "go deeper".
 - Also read business-instructions.txt and any price list, terms or FAQ files in the folder.
 - No Gmail? Ask the owner to paste 10 emails they sent and their price list.
 
 ## 2. Write the six files in brain/
-Every rule line ends with its evidence: (sent to J. R., Mon 14 Dec) or (owner said, setup). Keep them small, because agents read them every day: voice.md max 40 lines, faq.md 60, pricing.md 40, policies.md 30, people.md 60, decisions.md 60. When a file is full, move the oldest lines to brain/archive/ (agents don't read it).
-- voice.md: greetings and sign-offs by type of person (client, customer, supplier, staff) with how often; typical length; words they use; words they never use; tone by relationship; how they write posts if there are any. Then up to 3 example emails, shown to the owner first ("use this one?") with surnames cut to initials and no amounts.
+Every rule line ends with its evidence: (sent to J. R., Mon 14 Dec) or (owner said, setup). Keep them small, because agents read them every day: voice.md max 40 lines, faq.md 60, pricing.md 40, policies.md 30, people.md 60, decisions.md 60. When a file is full, move the oldest lines of faq, people and decisions to brain/archive/ (agents don't read it). For pricing and policies ask the owner which lines to merge; never archive a current price.
+- voice.md: greetings and sign-offs (one set per language if they write in two) by type of person (client, customer, supplier, staff) with how often; typical length; words they use; words they never use; tone by relationship; how they write posts if there are any. Then up to 3 example emails, shown to the owner first ("use this one?") with surnames cut to initials and no amounts.
 - faq.md: questions that came in 2+ times, with the owner's actual answer shortened, grouped by topic.
 - pricing.md: only prices the owner wrote. Each: what, price, currency, date. One-off quotes: "(one-off, <client>)". Older than 6 months: "(old, ask)".
 - policies.md: deposits, payment terms, turnaround, revisions, refunds, what they don't do. Only from the owner's own words.

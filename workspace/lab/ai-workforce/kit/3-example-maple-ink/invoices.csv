@@ -1,3 +1,3 @@
-invoice,client,email,amount,currency,sent,due,status,promised_date,reminders_sent,last_reminder,notes
-1038,Brightside Bakery (deposit),jordan@brightsidebakery.example,750,USD,2026-11-18,2026-11-25,paid,,0,,deposit; owner confirmed paid Thu 17 Dec
-1042,Tidewater Yoga (Priya Shah),priya@tidewateryoga.example,480,USD,2026-12-02,2026-12-09,overdue,2026-12-18,1,2026-12-15,net 7
+invoice,client,email,amount,currency,sent,due,status,promised_date,reminders_sent,last_reminder,notes,thread_id
+1038,Brightside Bakery (deposit),jordan@brightsidebakery.example,750,USD,2026-11-18,2026-11-25,paid,,0,,deposit; owner confirmed paid Thu 17 Dec,
+1042,Tidewater Yoga (Priya Shah),priya@tidewateryoga.example,480,USD,2026-12-02,2026-12-09,overdue,2026-12-18,1,2026-12-15,net 7,

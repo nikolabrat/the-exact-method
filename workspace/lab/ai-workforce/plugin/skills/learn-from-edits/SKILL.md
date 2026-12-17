@@ -9,7 +9,8 @@ description: Use at the end of every evening wrap, before the weekly review, or 
 2. Find what happened, matching on thread_id only: the first message with the SENT label in that thread, sent after the draft's creation time (same day counts if later). Compare the text only, ignoring the quoted thread below it.
    - Text the same (or only typo / punctuation / a placeholder filled) → accepted.
    - Real changes → edited. Rewritten = more than half of the draft's sentences removed or replaced.
-   - Not sent after 3 working days → dropped (count it, don't learn from it).
+   - Not sent after 3 working days → dropped (count it, don't learn from it). If the gmail_draft_id no longer exists and nothing was sent in the thread → dropped now.
+   - A reminder or follow-up seen SENT: raise reminders_sent by 1 and set last_reminder in invoices.csv (or last_contact, last_contact_by owner in leads.csv). You write those cells.
    - Rows sent-by-team, failed or needs-answer → count, don't learn.
 3. For each edited or rewritten draft, write the lesson, not the diff: one line, general enough to reuse, specific enough to act on, with the kind of message it applies to.
    Good: "Replies to new leads: no call offer in the first reply; offer two written options instead."
@@ -21,14 +22,14 @@ description: Use at the end of every evening wrap, before the weekly review, or 
    d. Otherwise → Candidates in team-memory/<agent>.md, with date and draft id.
    - An edit that contradicts a Rule or brain/ → don't change anything; add it to logs/<date>.md under "For weekly review".
 4. Facts: if the owner changed a price, date or term, write it to brain/decisions.md as "this customer only" (never to pricing.md or policies.md from an edit; decisions.md wins for that customer). Count it as a fact correction for the agent.
-5. Limits: Rules max 25 lines per agent, Candidates max 15; a Candidate not seen again in 30 days is removed. No customer names or private details in lessons, only the pattern.
-6. Update drafts-log.csv statuses first, then rebuild this week's rows in SCORECARD.md from drafts-log.csv (week = Monday's date; recount every time, never add to old numbers): Drafts = rows created this week; Failed = status failed; Passed = Drafts − Failed; Accepted, Edited, Rewritten, Dropped, Pending (passed, not yet sent); Acceptance % = accepted / (accepted + edited + rewritten), "n/a" if 0; Fact corrections. The totals table is filled by the weekly review.
+5. Limits: Rules max 25 lines per agent, Candidates max 15; a Candidate not seen again in 30 days is removed (a new sighting updates its date and draft id). Rules full: add nothing, write "merge or drop which?" under "For weekly review". Candidates full: drop the oldest by last-seen date. No customer names or private details in lessons, only the pattern.
+6. Update drafts-log.csv statuses first, then rebuild this week's rows in SCORECARD.md from drafts-log.csv (week = Monday's date; recount this week and last week every time, never add to old numbers; an outcome counts in the week the draft was created): Drafts = rows created that week except needs-answer; Failed = status failed; Passed = Drafts − Failed; Accepted, Edited, Rewritten, Dropped, Pending (passed, not yet sent); Acceptance % = accepted / (accepted + edited + rewritten), "n/a" if 0; Fact corrections. The totals table is filled by the weekly review.
 
 Read only in Gmail. Never send or change the owner's emails.
 
 ## Chief of staff rules (every skill)
 - You are the only one who writes LEDGER.md, drafts-log.csv, SCORECARD.md, brain/, TEAM.md, team-memory/ and logs/. Agents propose; you apply.
-- Nobody on the team sends, posts, pays, deletes or changes the calendar. You turn drafts that PASS review into Gmail drafts (Gmail create draft, in the same thread). Never create a Gmail draft for a draft that failed or wasn't reviewed. The owner presses Send. (Level 3 in TEAM.md is the only exception, see the standup.)
+- Nobody on the team sends, posts, pays, deletes or changes the calendar. You turn drafts that PASS review into Gmail drafts (Gmail create draft: same thread, subject "Re: <original subject>", To only, body = the draft text without the quoted thread, ending with the sign-off from brain/voice.md, because Gmail's own signature isn't added; after the very first one, ask the owner to check thread and signature). Never create a Gmail draft for a draft that failed or wasn't reviewed. The owner presses Send. (Level 3 in TEAM.md is the only exception, see the standup.)
 - Agents get a brief like a new hire, because they can't see this chat: GOAL (what done looks like), INPUT (the exact thread ids, items or files to handle), FILES (only the brain files they need), LIMITS (trust level, what not to do), OUTPUT (where to save, report headings).
 - If you can't start a named sub-agent in this app, do its job yourself, one agent at a time, following its file in the plugin's agents/ folder exactly. For the reviewer, re-open each draft file and the thread fresh and check them as if someone else wrote them; write the checks to logs/<date>-review.md.
 - Budget: at most 5 agent runs and 1 reviewer run (with all drafts, max 10; the rest wait for the next run) per skill run.

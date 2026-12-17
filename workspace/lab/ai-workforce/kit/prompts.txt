@@ -14,6 +14,12 @@ Get a post ready for Thursday about the new 2027 planner.
 DECISIONS FOR GOOD
 From now on, no rush jobs under 3 working days.
 
+ONE CUSTOMER ONLY (the default if you don't say "always")
+For Mia, it's $12 a guest.
+
+AWAY
+I'm away until Mon 4 Jan.
+
 END OF DAY (optional, the morning standup already learns from your edits)
 Run my evening wrap.
 
@@ -22,3 +28,9 @@ Run my weekly ops review.
 
 GO DEEPER ON THE BRAIN (after week 2)
 Go deeper on the brain.
+
+SETUP STOPPED HALFWAY
+Continue the brain.
+
+CHECK THE EDITS NOW (optional, the standup does it)
+Learn from my edits.

@@ -23,7 +23,7 @@ On Monday the user asks for it: send these 5 files with SendUserFile and give th
 
 ## AI Workforce (paid Lab drop, 17 Dec): v0.3 ready for testing
 - Files: workspace/lab/ai-workforce/ (plugin/ v0.3.0, kit/ with guide, prompts, Maple Ink example). Packages: ai-workforce.plugin + "AI workforce kit.zip".
-- Stress tested 2 rounds (safety held: fake IBAN, injection, spoofed reply-to caught; reviewer fail→fix→pass). All found gaps fixed + 12-item consistency check fixed.
+- Stress tested 3 rounds incl. a 25-point edge-case pass 17 Dec: lock before setup, follow-up recipients, re-runs/vacation pause, decisions carry over in LEDGER, ambiguous answers, triage of auto-replies/self/CC/mixed threads, CSV quoting + partial payments + thread_id, Gmail draft format, caps, calendar edge cases, archiving, beginner guide (safety held: fake IBAN, injection, spoofed reply-to caught; reviewer fail→fix→pass). All found gaps fixed + 12-item consistency check fixed.
 - Token-cheap: 1 scheduled run/weekday (standup also learns from edits) + Friday review; evening wrap on demand; <3 items and calendar done without sub-agents; decision replies written only after owner answers; brain files line-capped.
 - Next: real test on a live Gmail, then upload to the Lab paid Classroom (user).
 

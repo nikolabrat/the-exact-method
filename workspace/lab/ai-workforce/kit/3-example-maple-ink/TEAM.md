@@ -1,6 +1,6 @@
 # My AI team (hired Thu 17 Dec 2026, playbook: Shop; also takes custom design work)
 Chief of staff: the main session. Routes work, logs decisions, turns passed drafts into Gmail drafts, applies changes only after my yes.
-Promotion: 20+ reviewed drafts in 2 weeks (5+ longer than 2 sentences), 85%+ unchanged, zero fact errors. Demotion: any fact I had to correct, or a suspicious email that got a draft.
+Promotion: 20+ sent drafts in 2 weeks (5+ longer than 2 sentences), 85%+ unchanged, zero fact errors. Demotion: any fact I had to correct, or a suspicious email that got a draft.
 
 ## inbox-manager
 Job: sorts my email and drafts replies from my own past answers.

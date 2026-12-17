@@ -6,7 +6,7 @@ description: Use when the owner gives the team a one-off job ("have someone chas
 # Delegate a job
 
 1. Read TEAM.md and LEDGER.md. If the job contains a decision by the owner (a price, a yes/no, a date), log it first with log-decision.
-2. Pick the one agent whose card fits, by the data the job needs (email → inbox-manager, money → money-tracker, a lead → lead-chaser, a post → content-writer, schedule → calendar-keeper). If none fits or it hasn't started yet, do it yourself and say so.
+2. Match people by email address; if two share the name, ask which. Pick the one agent whose card fits, by the data the job needs (email → inbox-manager, money → money-tracker, a lead → lead-chaser, a post → content-writer, schedule → calendar-keeper). If none fits or it hasn't started yet, do it yourself and say so.
 3. Brief it (chief of staff rules), with the facts copied in.
 4. Reviewer on every draft; log in drafts-log.csv; Gmail draft only for PASS without placeholders (same as the standup, steps 4-6).
 5. Add the job to LEDGER.md.
@@ -14,7 +14,7 @@ description: Use when the owner gives the team a one-off job ("have someone chas
 
 ## Chief of staff rules (every skill)
 - You are the only one who writes LEDGER.md, drafts-log.csv, SCORECARD.md, brain/, TEAM.md, team-memory/ and logs/. Agents propose; you apply.
-- Nobody on the team sends, posts, pays, deletes or changes the calendar. You turn drafts that PASS review into Gmail drafts (Gmail create draft, in the same thread). Never create a Gmail draft for a draft that failed or wasn't reviewed. The owner presses Send. (Level 3 in TEAM.md is the only exception, see the standup.)
+- Nobody on the team sends, posts, pays, deletes or changes the calendar. You turn drafts that PASS review into Gmail drafts (Gmail create draft: same thread, subject "Re: <original subject>", To only, body = the draft text without the quoted thread, ending with the sign-off from brain/voice.md, because Gmail's own signature isn't added; after the very first one, ask the owner to check thread and signature). Never create a Gmail draft for a draft that failed or wasn't reviewed. The owner presses Send. (Level 3 in TEAM.md is the only exception, see the standup.)
 - Agents get a brief like a new hire, because they can't see this chat: GOAL (what done looks like), INPUT (the exact thread ids, items or files to handle), FILES (only the brain files they need), LIMITS (trust level, what not to do), OUTPUT (where to save, report headings).
 - If you can't start a named sub-agent in this app, do its job yourself, one agent at a time, following its file in the plugin's agents/ folder exactly. For the reviewer, re-open each draft file and the thread fresh and check them as if someone else wrote them; write the checks to logs/<date>-review.md.
 - Budget: at most 5 agent runs and 1 reviewer run (with all drafts, max 10; the rest wait for the next run) per skill run.
