@@ -95,7 +95,7 @@ FOOTER = ('<div style="width:100%;font-family:\'Liberation Serif\',serif;font-si
           'display:flex;justify-content:space-between"><span style="border-top:0.75pt solid #e3ddd1;padding-top:8pt;width:100%;display:flex;justify-content:space-between">'
           f'<span>{FOOT}</span><span class="pageNumber"></span></span></div>')
 
-JOBS = [('how-it-works', 'How-It-Works', 'how'), ('steps', 'Steps', 'steps'), ('prompts', 'Prompts', 'prompts')]
+JOBS = [('how-it-works', '1 How it works', 'how'), ('steps', '3 Steps', 'steps'), ('prompts', '2 Prompts', 'prompts')]
 
 def build():
     (HERE / 'files').mkdir(exist_ok=True)

@@ -1,10 +1,14 @@
-# Skool post (Mon 21 Dec) — AI Workforce drop
+Classroom module title:
+Week 3 · AI Workforce: an AI team that runs your inbox
 
-Title:
-New paid drop: hire an AI team that runs your inbox (and learns from every edit)
+Classroom module description:
+A small AI team led by your AI chief of staff: it sorts your inbox, follows up on leads and money, preps your meetings and learns from every edit. It writes, you press Send. 10 short lessons, about 30 minutes to set up. Files: 3 PDFs, MY-BUSINESS.txt, install-the-team.zip, example-business.zip, team-files.zip.
 
-Body:
-This week's paid drop is the biggest one yet: the AI Workforce.
+Drops post title:
+Drop 3 is live: an AI team that runs your inbox
+
+Drops post body:
+Drop 3 is the biggest one yet: the AI Workforce.
 
 It's a small AI team led by your AI chief of staff. One chief you talk to, 7 helpers that each do one job, and a reviewer that checks every draft before you see it.
 
@@ -23,7 +27,7 @@ What a prompt can't do:
 
 I tested it live on a demo business inbox with 12 tricky emails (a fake bank change, a phishing "personal email", hidden instructions aimed at an AI, a made-up discount, a German customer, a partial payment). It caught all 3 scams, refused the fake discount, asked instead of guessing when it wasn't sure, and put 6 replies in Gmail ready to send. Setup plus a full day of runs used about 1% of my weekly limit on Pro.
 
-What's inside (Classroom → AI Workforce):
+What's inside (Classroom → Week 3):
 • How It Works PDF
 • Step-by-step build, about 30 minutes from zero
 • Your business file to fill in

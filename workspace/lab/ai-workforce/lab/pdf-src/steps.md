@@ -12,7 +12,7 @@ Open MY-BUSINESS.txt (Lesson 3). Fill in what you can: your prices, policies, th
 Save it as MY-BUSINESS.txt inside your My Business folder.
 
 ## 02 Install the team (2 min)
-Unzip "AI Workforce - install.zip". In the Claude desktop app, open Plugins in the left sidebar and upload ai-workforce.plugin. Switch it on.
+Unzip "install-the-team.zip" (Lesson 4). In the Claude desktop app, open Plugins in the left sidebar and upload ai-workforce.plugin. Switch it on.
 (Can't find Plugins? Look under Customize or Settings. The menus move between app versions.)
 
 ## 03 Connect Gmail and Google Calendar (3 min)

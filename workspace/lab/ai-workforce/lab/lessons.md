@@ -3,29 +3,29 @@ Course name: AI Workforce
 Course description: Build a small AI team, led by your AI chief of staff, that sorts your inbox, follows up on leads and money, preps your meetings and drafts your posts, and learns from every edit you make. It writes; you press Send. About 30 minutes to set up, 5-10 minutes a morning after that.
 
 Files (attach to the lesson named):
-- How-It-Works.pdf → Lesson 1
-- Steps.pdf → Lesson 2
+- 1 How it works.pdf → Lesson 1
+- 3 Steps.pdf → Lesson 2
 - MY-BUSINESS.txt → Lesson 3
-- AI Workforce - install.zip (ai-workforce.plugin + read-me) → Lesson 4
-- Prompts.pdf → Lesson 5
-- AI Workforce - example business.zip (Maple & Ink, a finished setup) → Lesson 10
-- AI Workforce - team files.zip (the 7 helpers and 8 skills as readable text) → Lesson 10
+- install-the-team.zip (ai-workforce.plugin + read-me) → Lesson 4
+- 2 Prompts.pdf → Lesson 5
+- example-business.zip (Maple & Ink, a finished setup) → Lesson 10
+- team-files.zip (the 7 helpers and 8 skills as readable text) → Lesson 10
 
 === LESSON 1 · What you're building ===
-[Attach: How-It-Works.pdf]
+[Attach: 1 How it works.pdf]
 You're hiring a small AI team. One chief of staff you talk to, 7 helpers that each do one job, and a reviewer that checks every draft before you see it.
 Every morning you get one screen: scams to ignore, decisions only you can make (often with the answer already suggested), and replies waiting in your Gmail drafts. You read, edit if you like, and press Send. Nothing goes out without you.
 The part you can't get from a prompt: it learns. Every draft is compared with what you actually sent, and your edits become rules for the helper that wrote it.
 Read the PDF first (5 minutes). It explains the team, the business brain, the morning brief, how it learns, the trust levels and how it stays safe.
 
 === LESSON 2 · What you need + the full checklist ===
-[Attach: Steps.pdf]
+[Attach: 3 Steps.pdf]
 You need:
 • a paid Claude plan (Pro or higher)
 • the Claude desktop app
 • the Gmail and Google Calendar you run your business from
 • an empty folder on your computer called "My Business" (or the folder of our free AI chief of staff kit, if you set it up: the team builds on it)
-Steps.pdf is the whole build on a few pages. Keep it open; the next lessons walk you through it one step at a time.
+3 Steps.pdf is the whole build on a few pages. Keep it open; the next lessons walk you through it one step at a time.
 
 === LESSON 3 · Tell it about your business (15 min) ===
 [Attach: MY-BUSINESS.txt]
@@ -37,7 +37,7 @@ Save it as MY-BUSINESS.txt inside your My Business folder.
 Later, when something changes, edit the file and type: Update my business details
 
 === LESSON 4 · Install the team and lock it (5 min) ===
-[Attach: AI Workforce - install.zip]
+[Attach: install-the-team.zip]
 1. Unzip the file. In the Claude desktop app, open Plugins in the left sidebar and upload ai-workforce.plugin. Switch it on. (Can't find Plugins? Look under Customize or Settings.)
 2. In a chat, click + → Connectors and connect Gmail and Google Calendar with your business account.
 3. The lock (don't skip). Open each connector's tool permissions and set these to Blocked:
@@ -46,7 +46,7 @@ Later, when something changes, edit the file and type: Update my business detail
 Keep search, read and create/update draft on. Blocked is enforced by the app: even a confused AI can't delete an email or move a meeting.
 
 === LESSON 5 · Hire your team (10 min) ===
-[Attach: Prompts.pdf]
+[Attach: 2 Prompts.pdf]
 Start a new chat with your My Business folder connected, then type:
 Hire my team.
 What happens:
@@ -56,7 +56,7 @@ What happens:
 4. It shows your brain files (voice, prices, policies, FAQ, people, decisions) and every conflict it found. Fix or confirm each one. This is where it gets your business right.
 5. It sets your rollout dates and does a dry run on your inbox.
 When it offers scheduled tasks, say: not yet
-Prompts.pdf has every prompt you'll ever need.
+2 Prompts.pdf has every prompt you'll ever need.
 
 === LESSON 6 · Your first morning brief ===
 Type: Run my morning standup.
@@ -92,7 +92,7 @@ Good to know:
 • Usage: in our test on a Pro plan, setup plus a full day of runs used about 1% of the weekly limit. A busy inbox uses more, so check Settings → Usage after week 1.
 
 === LESSON 10 · See a finished setup + make it yours ===
-[Attach: AI Workforce - example business.zip, AI Workforce - team files.zip]
+[Attach: example-business.zip, team-files.zip]
 The example business is Maple & Ink, a one-person design studio, right after setup: its business file, brain, team card, task list, invoices, leads, scorecard and logs. Open it to see what "good" looks like before or after your own setup.
 The team files are the 7 helpers and 8 skills as plain text. You don't need them to use the team. Read them if you want to know exactly what each helper is told, or change one to fit your business (then zip the folder back into a .plugin and upload it again).
 Stuck anywhere? Post in Wins & Questions with the lesson number and a screenshot.
