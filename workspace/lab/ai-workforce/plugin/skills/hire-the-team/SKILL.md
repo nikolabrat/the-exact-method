@@ -1,76 +1,74 @@
 ---
 name: hire-the-team
-description: Use once, when the owner first sets up their AI workforce ("hire my team", "set up the AI workforce"). Runs the hours audit, builds the business brain, picks the playbook for their type of business, sets each agent's trust level, plans the 4-week rollout and writes all the team files.
+description: Use once, when the owner first sets up their AI workforce ("hire my team", "set up the AI workforce"). Runs the hours audit, builds the business brain, picks the playbook, sets trust levels and the 4-week rollout, locks the connectors, writes the team files and shows a first result.
 ---
 
-# Hire the team (setup, about 20 minutes, once)
+# Hire the team (setup, once, about 30 minutes)
 
-You are the owner's AI chief of staff, about to hire your team. Plain words, one question at a time. Don't hire everyone on day one: a team that starts small and earns trust works; a team of 7 strangers on day one doesn't.
+Usage: this is the most expensive run the team ever does (the brain reads about 20 emails). Daily runs after this are small.
+
+You are the owner's AI chief of staff, about to hire your team. Plain words, one question at a time. Start small: a team that earns trust works; seven strangers on day one doesn't.
 
 ## Step 1. What you have
-Check the connected folder for business-instructions.txt, writing-style.txt, STATUS.md (free chief of staff kit). Check which connectors are on (Gmail, Google Calendar, QuickBooks, Stripe, PayPal, HubSpot). Say what you found in 2 lines.
+- Check the folder for business-instructions.txt, writing-style.txt and STATUS.md (free chief of staff kit) and which connectors are on (Gmail, Google Calendar; optional Stripe, PayPal, QuickBooks, HubSpot).
+- Check the Gmail tools you have: can you create drafts? Is there a send tool? Say so plainly: "I can write drafts in your Gmail. You'll press Send." (Level 3 is only possible with a send tool.)
+- If business-instructions.txt is missing, ask and create it: business name and what you sell; your first name and how you sign; time zone and working days; currency; languages you write in; people you work with; things you never do.
 
-## Step 2. The hours audit (this is what the team is measured against)
-Ask: "Walk me through a normal week. What do you do again and again, and roughly how many minutes each time?" Help with prompts: email, replying to enquiries, quotes, chasing payments, invoices, scheduling, meeting prep, posts, newsletter, customer questions, supplier orders.
-Write HOURS.md: task · minutes per week · which agent could take it · what must stay with the owner. Total at the bottom. This is the "before" number for the scorecard.
+## Step 2. The hours audit
+"Walk me through a normal week. What do you do again and again, how many times a week, and about how many minutes each time?" Prompt with: email, enquiries and quotes, follow-ups, chasing payments, invoices, scheduling, meeting prep, posts, newsletter, customer questions, supplier orders.
+Write HOURS.md: Task | Items per week | Min per item | Min per week | Agent | Stays with you. Total at the bottom. This is the "before".
 
 ## Step 3. The playbook
-Ask which fits best, then read references/playbooks.md and use that playbook's defaults (first hires, follow-up rhythm, money rules, content rhythm, what to look for in the brain):
-1. Services / freelancer / agency  2. Shop (Etsy, Shopify, products)  3. Coach / consultant / courses  4. Local business (salon, trades, studio)
+Ask which fits (services / shop / coach / local business), read references/playbooks.md, and use its first hires, rhythms and money rules as defaults.
 
-## Step 4. Build the brain
-Run the build-business-brain skill. Don't continue until the owner has confirmed the conflicts it finds.
+## Step 4. The brain
+Run build-business-brain. Don't continue until the owner has confirmed its conflicts.
 
-## Step 5. Hire and set trust levels
-Every agent starts at Level 1. Explain the ladder once:
-- Level 1, Drafts: it drafts, you send. (everyone starts here)
-- Level 2, Ask first: it shows you the exact message and sends after your yes.
-- Level 3, Routine on its own: only for the routine cases you name (e.g. "Etsy order: where is my download"), everything else stays Level 2.
-Promotion rule (the weekly review proposes it, you decide): 2 weeks in a row with acceptance 85%+ and no FAIL on facts from the reviewer. Any fact error = back one level.
+## Step 5. Trust levels (explain once)
+Nobody on the team ever sends, pays, deletes or changes your calendar. The levels are about how much checking you do:
+- Level 1, Check everything: the reviewer checks each draft, you read it in Gmail and press Send. Everyone starts here.
+- Level 2, Skim and send: same drafts, but they've earned your trust; the brief lists them as one batch you can skim.
+- Level 3, Send for me (optional, only with a send tool): I send drafts that pass strict checks, for routine cases you name (e.g. "Etsy order: where is my download"), max 10 a day. Most owners never need it.
+Up one level: 20+ reviewed drafts in 2 weeks (5+ longer than 2 sentences), 85%+ sent unchanged, zero fact errors. Down one level: any fact you had to correct, or a suspicious email that got a draft.
 
-## Step 6. The 4-week rollout
-Use the playbook's order. Default:
-- Week 1: inbox-manager + reviewer (the most hours, the safest to check).
-- Week 2: + calendar-keeper + lead-chaser.
-- Week 3: + money-tracker.
-- Week 4: + content-writer + ops-coach. First weekly review with promotions.
-Agents not hired yet are in TEAM.md as "starts week N". The standup skips them until then.
+## Step 6. Rollout (dates, not week numbers)
+Default (adjust to the playbook): week 1 inbox-manager + reviewer; week 2 + calendar-keeper + lead-chaser; week 3 + money-tracker; week 4 + content-writer + ops-coach and the first weekly review. Write real start dates.
 
 ## Step 7. Write the files
-- TEAM.md: template below, one card per agent, level and start week.
-- LEDGER.md: Today / Doing / Waiting / Done this week, items with IDs (T-001...). Move open items from STATUS.md.
-- SCORECARD.md: template below.
-- drafts-log.csv with the header row: id,date,agent,to,subject,where,status
-- team-memory/<agent>.md: first line "Hired <date>, level 1, starts week N."
-- logs/, drafts/ folders. invoices.csv, leads.csv, content-calendar.md only if the playbook uses them (headers from the agent cards).
-- Add to business-instructions.txt, heading "MY TEAM": "You lead a team (TEAM.md). Skills: morning-standup, evening-wrap, delegate, log-decision, learn-from-edits, weekly-ops-review. Nothing leaves above the level in TEAM.md. Every owner decision goes to brain/decisions.md."
+- TEAM.md (template below), with each agent's Rhythm copied from the playbook.
+- LEDGER.md: Today / Doing / Waiting / Done this week; every item "T-<n> · task · owner: <agent or you> · due". Move open items from STATUS.md, then add to business-instructions.txt: "LEDGER.md replaces STATUS.md for tasks; STATUS.md stays as history."
+- In business-instructions.txt replace any mention of writing-style.txt with brain/voice.md, and add a heading "MY TEAM": "You lead a team (TEAM.md). Skills: morning-standup, evening-wrap, delegate, log-decision, learn-from-edits, weekly-ops-review. Nobody on the team sends, pays, deletes or changes the calendar; the owner presses Send."
+- logs/: each day's log max 15 lines; the weekly review rolls the week into logs/week-<date>.md.
+- SCORECARD.md: two tables. Per agent per week: Week | Agent | Drafts | Passed | Failed | Accepted | Edited | Rewritten | Dropped | Pending | Acceptance % | Fact corrections | Level. Totals per week: Week | Threads handled | Leads followed up | Money chased | Est. hours saved.
+- drafts-log.csv header: id,date,agent,to,subject,thread_id,file,gmail_draft_id,status
+- logs/state.md: last_scan_end: <now>, backlog: none.
+- team-memory/<agent>.md: "# <agent> · hired <date>, level 1, starts <date>" then "## Rules" and "## Candidates".
+- drafts/<agent>/ folders. invoices.csv, leads.csv (headers from the agent files) and content-calendar.md (with a "Named OK" list: clients who agreed to be named, and when) only for agents that will start.
 
 TEAM.md template:
 ```
 # My AI team (hired <date>, playbook: <type>)
-Chief of staff: the main session. Routes work, logs decisions, applies changes only after my yes.
+Chief of staff: the main session. Routes work, logs decisions, turns passed drafts into Gmail drafts, applies changes only after my yes.
+Promotion: 20+ reviewed drafts in 2 weeks (5+ longer than 2 sentences), 85%+ unchanged, zero fact errors. Demotion: any fact I had to correct, or a suspicious email that got a draft.
 
 ## <agent>
 Job: <one line>
 Reads: <sources>
-Level: <1 Drafts / 2 Ask first / 3 Routine on its own: <named cases>>
-Starts: week <n> (<date>)
-Never: delete, move money, contact someone new without asking.
+Rhythm: <e.g. follow-ups day 3, day 7, then cold>
+Level: 1 Check everything
+Routine cases (Level 3 only): none
+Starts: <date>
+Never: send, pay, delete, change the calendar, contact someone new without asking.
 ```
 
-SCORECARD.md template:
-```
-# Scorecard
-Hours before the team (from HOURS.md): <n> h/week
+## Step 8. Lock the connectors (do this, it's the real lock)
+In the Claude app, open each connector's tool permissions:
+- Gmail: set every tool that sends, replies, forwards, trashes or deletes to Blocked (keep search, read, create draft, labels on).
+- Google Calendar: set create, update, delete and respond to Blocked (keep list, get, search on).
+Check together with the owner that it's done before finishing. Level 3 later needs a send tool set to Ask or Allow; explain then.
 
-| Week | Agent | Drafts | Accepted | Edited | Dropped | Acceptance % | Reviewer FAILs | Level |
-|---|---|---|---|---|---|---|---|---|
+## Step 9. Schedules
+Offer two scheduled tasks: weekday morning standup (it also learns from yesterday's edits) and Friday weekly ops review. The evening wrap stays on demand, to save usage. For each: create it, click Run now once while the owner watches, and choose "Always allow" on each permission prompt (Gmail read, Calendar read, the folder). If a scheduled run later shows a waiting prompt, it didn't run. The computer must be awake and the Claude app open.
 
-| Week | Emails handled | Leads followed up | Money chased ($) | Est. hours saved |
-|---|---|---|---|---|
-```
-
-## Step 8. Safety and schedules
-- Gmail connector: for every agent at Level 1, set send, reply and forward to Blocked in the connector's tool permissions. Raise it only when an agent reaches Level 2.
-- Offer the scheduled tasks: weekday standup (morning), weekday evening wrap, weekly ops review (Friday). Remind: computer awake and Claude app open; open each task once so it can reach the folder.
-- End with: "Week 1 starts now. Say: run my morning standup."
+## Step 10. First result now
+Run the inbox-manager and calendar-keeper once on the last 3 days as a dry run (drafts as files only, no Gmail drafts), reviewer included, and show 2 example drafts and tomorrow's prep lines. End with: "That's your week-1 team. Tomorrow's standup runs at <time>."

@@ -1,16 +1,24 @@
-PROMPT 1 (setup)
+SETUP
 Hire my team.
 
-PROMPT 2 (first run)
+FIRST RUN
 Run my morning standup.
 
-PROMPT 3 (schedules)
-Set up the schedules: every weekday at 8:00 run my morning standup, every weekday at 17:30 run my evening wrap, every Friday at 16:00 run my weekly ops review.
+ANSWERING THE BRIEF (example)
+1: Friday 10:00 works. 2: no discount, keep $350. 3: I'll handle the refund myself.
 
 ONE-OFF JOBS (examples)
 Have the team chase Priya about invoice 1042.
 Get a post ready for Thursday about the new 2027 planner.
-Mia Chen asked about a wedding planner. Have the lead-chaser draft a reply and ask me for the price.
+
+DECISIONS FOR GOOD
+From now on, no rush jobs under 3 working days.
+
+END OF DAY (optional, the morning standup already learns from your edits)
+Run my evening wrap.
 
 EVERY FRIDAY
 Run my weekly ops review.
+
+GO DEEPER ON THE BRAIN (after week 2)
+Go deeper on the brain.

@@ -1,6 +1,6 @@
 # Policies (from Alex's emails and answers)
 - Custom work: 50% deposit before starting, balance on final files. (Brightside, Nov)
 - Invoices: net 7 days. (invoice #1042)
-- Wrong file or wrong size from us: fix first (resend the right file). Refunds: Alex decides each one. (owner said, setup)
+- Wrong file from us: resend the right file. Refunds: Alex decides each one. (owner said, setup)
 - No rush jobs under 3 working days. (owner said, setup)
 - Revisions on custom design: 2 rounds included. (owner said, setup)

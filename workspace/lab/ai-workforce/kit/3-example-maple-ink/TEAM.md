@@ -1,51 +1,54 @@
-# My AI team (hired Thu 17 Dec 2026, playbook: 2 Shop + custom design)
-Chief of staff: the main session. Runs the standup, routes work, applies changes only after I say yes.
+# My AI team (hired Thu 17 Dec 2026, playbook: Shop; also takes custom design work)
+Chief of staff: the main session. Routes work, logs decisions, turns passed drafts into Gmail drafts, applies changes only after my yes.
+Promotion: 20+ reviewed drafts in 2 weeks (5+ longer than 2 sentences), 85%+ unchanged, zero fact errors. Demotion: any fact I had to correct, or a suspicious email that got a draft.
 
 ## inbox-manager
-Starts: week 1
-Job: sorts my Gmail every morning and drafts replies in my voice.
-Can read: Gmail, business-instructions.txt, writing-style.txt, LEDGER.md.
-Level: 1 Drafts.
-Never: delete anything, move money, contact someone new without asking.
-Runs: morning standup, evening wrap.
-
-## calendar-keeper
-Starts: week 2
-Job: today and tomorrow with a prep line per meeting, flags clashes.
-Can read: Google Calendar, LEDGER.md.
-Level: 1 Drafts (suggestions only). No new events, no invites.
-Runs: morning standup, evening wrap.
-
-## money-tracker
-Starts: week 3
-Job: who owes what, overdue invoices, reminder drafts.
-Can read: invoices.csv, payment emails in Gmail.
-Level: 1 Drafts. Update the status column in invoices.csv when a payment is clearly visible.
-Never: send, refund or move money. Never offer a discount or payment plan.
-Runs: Monday and Thursday standup, weekly review.
-
-## lead-chaser
-Starts: week 2
-Job: answers new enquiries and follows up on quotes (day 3, day 7, then cold).
-Can read: leads.csv, Gmail.
-Level: 1 Drafts. Prices only from brain/pricing.md.
-Runs: morning standup.
-
-## content-writer
-Starts: week 4
-Job: drafts my Instagram posts and the Friday newsletter from real things that happened.
-Can read: content-calendar.md, LEDGER.md, STATUS.md log, writing-style.txt.
-Level: 1 Drafts (drafts/ folder). Never posts.
-Runs: on the days in content-calendar.md.
+Job: sorts my email and drafts replies from my own past answers.
+Reads: Gmail, brain/, LEDGER.md.
+Rhythm: every standup and evening wrap.
+Level: 1 Check everything
+Routine cases (Level 3 only): none
+Starts: Thu 17 Dec 2026
+Never: send, pay, delete, change the calendar, contact someone new without asking.
 
 ## reviewer
-Starts: week 1
-Job: checks every draft before I see it. Can't send anything.
+Job: checks every draft before it reaches Gmail. Can't write drafts or send.
+Reads: drafts, the threads they answer, brain/, team-memory/.
+Starts: Thu 17 Dec 2026
+
+## calendar-keeper
+Job: today and tomorrow with a prep line per meeting; clashes and deadlines.
+Reads: Google Calendar, brain/people.md, LEDGER.md.
+Rhythm: every standup (whole week on Mondays) and evening wrap.
+Level: 1 Check everything (suggestions only)
+Starts: Mon 21 Dec 2026
+Never: send, pay, delete, change the calendar, contact someone new without asking.
+
+## lead-chaser
+Job: first replies to new enquiries, follow-ups on quotes.
+Reads: leads.csv, Gmail, brain/faq.md, pricing.md, policies.md, decisions.md.
+Rhythm: first reply same day; quote follow-ups day 3, day 7, day 14, then cold.
+Level: 1 Check everything
+Routine cases (Level 3 only): none
+Starts: Mon 21 Dec 2026
+Never: send, pay, delete, change the calendar, contact someone new without asking.
+
+## money-tracker
+Job: who owes what, overdue invoices, reminder drafts. Never marks paid on an email's word.
+Reads: invoices.csv, payment emails, brain/policies.md, decisions.md.
+Rhythm: Mondays and Thursdays; reminders on the due date, +7 days, then +14 days goes to me.
+Level: 1 Check everything
+Starts: Mon 28 Dec 2026
+Never: send, pay, delete, change the calendar, contact someone new without asking.
+
+## content-writer
+Job: drafts Instagram posts and the Friday newsletter from real things that happened.
+Reads: content-calendar.md, LEDGER.md, brain/voice.md.
+Rhythm: Tuesday and Thursday posts, Friday newsletter.
+Level: 1 Check everything (drafts in drafts/content-writer/, never posts)
+Starts: Mon 4 Jan 2027
+Never: send, pay, delete, change the calendar, contact someone new without asking.
 
 ## ops-coach
-Starts: week 4 (first review Fri 8 Jan)
-Job: Friday review, proposes at most 3 changes. Changes only after my yes.
-
-## Trust ladder
-Level 1 Drafts → Level 2 Ask first → Level 3 Routine on its own (named cases only).
-Promotion: 2 weeks in a row 85%+ acceptance, no fact FAIL. Any fact error: back one level.
+Job: Friday review, up to 3 changes and trust-level proposals. Changes only after my yes.
+Starts: Mon 4 Jan 2027 (first review Fri 8 Jan 2027)

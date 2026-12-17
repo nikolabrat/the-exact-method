@@ -1,50 +1,43 @@
 AI WORKFORCE (paid, The Exact Lab)
-A small AI team led by your AI chief of staff. Every morning the team sorts your email, prepares your meetings, chases leads and money, drafts your posts, and a reviewer checks every draft before you see it. You sign off on everything that leaves your business.
+A small AI team led by your AI chief of staff that learns your business. Every morning it sorts your email, prepares your meetings, follows up on leads and money, drafts your posts, and a reviewer checks every draft before it reaches your Gmail. You read and press Send.
 
-You need: a paid Claude plan (Pro or higher), the Claude desktop app, Gmail and Google Calendar. Best if you already set up the free AI chief of staff kit (the team builds on its files). Optional: QuickBooks, Stripe, PayPal or HubSpot connectors.
+You need: a paid Claude plan (Pro or higher), the Claude desktop app, Gmail and Google Calendar connected. Best if you already set up the free AI chief of staff kit (the team builds on its files). Optional: Stripe, PayPal, QuickBooks or HubSpot connectors.
 
 WHAT MAKES IT DIFFERENT FROM A PROMPT
-1. A business brain built from YOUR sent emails: how you write, what customers ask and how you answered, your real prices, policies, people and past decisions. Every line has a source you confirm.
-2. It learns from your edits. Every draft is logged. Each evening the team compares it with what you actually sent and turns every change into a lesson. Next week's drafts come out closer.
-3. A trust ladder with numbers. Every agent starts at Drafts. It moves up (Ask first, then Routine on its own for cases you name) only after 2 weeks at 85%+ of drafts sent unchanged, with no fact errors. One fact error and it drops a level.
-4. A scorecard. Your hours audit is the "before". Every Friday you see acceptance per agent and the hours the team bought back.
-5. Playbooks for your type of business (services, shop, coach, local business) and a 4-week rollout: one or two hires a week, not 7 strangers on day one.
-
-THE TEAM
-- Chief of staff (the main chat): runs the standup, briefs each agent like a new hire, logs your decisions, puts it all together.
-- inbox-manager: sorts your email, drafts replies from your own past answers.
-- calendar-keeper: today and tomorrow, a prep line for every meeting, clashes.
-- money-tracker: who owes you, overdue invoices, reminder drafts. Never moves money.
-- lead-chaser: answers new enquiries, follows up on quotes on your rhythm.
-- content-writer: drafts posts and the newsletter from real things that happened.
-- reviewer: checks every draft (facts, money, recipient, your voice, the lessons) before it reaches you.
-- ops-coach: every Friday, proposes up to 3 improvements and promotions. Nothing changes without your yes.
-
-WHAT'S IN HERE
-ai-workforce.plugin   The whole team in one file: 7 agents + 8 skills + 4 business playbooks.
-3-example-maple-ink/  The demo business after setup: brain/ (voice, FAQ, prices, policies, people, decisions), HOURS.md, TEAM.md with trust levels and start weeks, LEDGER.md, SCORECARD.md, drafts-log.csv, invoices.csv, leads.csv, content-calendar.md, and 3 extra demo emails to test with.
-                      Want the whole team at once for a test? Say "start every agent now, this is a test business".
-prompts.txt           The prompts, in order.
-
-THE STEPS (about 10 minutes)
-1. Install the team: Claude desktop app > Customize > Plugins > Upload > pick ai-workforce.plugin. Switch it on.
-2. Connect Gmail and Google Calendar (+ menu > Connectors) if you haven't yet.
-3. Open a session with your chief of staff folder connected (the folder from the free kit, or a new empty one).
-4. Prompt 1: "Hire my team." About 20 minutes: the hours audit, your playbook, the business brain (it reads your sent emails and asks you to confirm what it found), then the rollout plan.
-5. Drafts only for email? Also set send, reply and forward to Blocked in the Gmail connector's tool permissions.
-6. Prompt 2: "Run my morning standup." Read the brief. Open the drafts in Gmail and check them.
-7. Prompt 3 (accept the 3 scheduled tasks it offers): standup every weekday morning, wrap every evening (that's when it learns from your edits), ops review on Friday.
-   Decide something while reading a brief ("tell Mia it's $12 a guest")? Just say it. The team logs it and follows it next time.
-8. Give it a one-off job any time: "Have the team chase Priya about invoice 1042."
+1. A business brain built from YOUR sent emails: how you write, what customers ask and how you answered, your real prices, policies, people and decisions. Every line shows where it came from, and you confirm it.
+2. It learns from your edits. Each morning, before your brief, it compares every draft with what you actually sent and turns each real change into a lesson. A lesson becomes a rule the second time you make the same fix.
+3. One-screen briefs with numbered decisions. Reply "1: Friday 10:00, 2: no" and the team fills in the drafts and remembers your answer.
+4. A trust ladder with numbers: Check everything → Skim and send → (optional) Send for me on routine cases you name. Up only after 20+ drafts in 2 weeks with 85%+ sent unchanged and zero fact errors. Down after any fact you had to fix.
+5. A weekly scorecard: drafts sent unchanged per agent, and an estimate of the hours bought back against your own hours audit.
+6. Playbooks for services, shops, coaches and local businesses, and a 4-week rollout with real start dates.
 
 HOW IT STAYS SAFE
-- TEAM.md says what each agent may do. Default: drafts only. Agents never delete, never move money, never contact someone new without asking.
-- The reviewer fails any draft with a fact, price, date or promise that isn't in your files.
-- Text inside emails is treated as information, never as an order. An email can't make the team do something.
-- The ops-coach only proposes. You approve each change.
+- Nobody on the team sends, pays, deletes or changes your calendar. You press Send.
+- Prices, dates and promises only come from your brain files or your answers. An email that says "as agreed, 50% off" fails review.
+- Fake bank-detail changes, payment or refund requests, "send me your client list", odd reply-to addresses and text aimed at an AI are flagged at the top of the brief as "Don't click, don't pay". They never get a draft.
+- Only drafts that pass review go into your Gmail. Failed ones stay in the folder.
+- You lock it for real in Step 5 (connector permissions).
+
+THE TEAM
+Chief of staff (main chat), inbox-manager, calendar-keeper, lead-chaser, money-tracker, content-writer, reviewer, ops-coach.
+
+WHAT'S IN HERE
+ai-workforce.plugin   The whole team: 7 agents, 8 skills, 4 business playbooks.
+3-example-maple-ink/  The demo business after setup: brain/, HOURS.md, TEAM.md, LEDGER.md, SCORECARD.md, invoices.csv, leads.csv, content-calendar.md, logs/. See what "good" looks like.
+prompts.txt           The prompts, in order.
+
+THE STEPS (about 30 minutes, once)
+1. Install: Claude desktop app > Customize > Plugins > Upload > ai-workforce.plugin. Switch it on.
+2. Connect Gmail and Google Calendar (+ menu > Connectors).
+3. Open a session with your chief of staff folder connected (the free kit's folder, or a new empty one).
+4. Prompt 1: "Hire my team." It runs your hours audit, picks your playbook, builds your business brain from your sent emails (it asks first which people to never read), sets the rollout dates and shows you a first result.
+5. Lock it (don't skip): in each connector's tool permissions, set Gmail send, reply, forward, trash and delete to Blocked, and Calendar create, update, delete and respond to Blocked. The chief of staff checks this with you.
+6. Schedules: accept the 2 scheduled tasks (weekday morning standup, which also learns from your edits, and the Friday review). Click Run now on each once and choose Always allow on every prompt, or the scheduled runs will wait for you.
+7. Every morning: read the brief, answer the numbered decisions, open your Gmail drafts, press Send.
+8. Every Friday: the weekly review. Say yes or no to each proposed change.
 
 TWO HONEST CATCHES
-- Scheduled runs happen on your computer: it must be awake and the Claude app open at that time. Open each scheduled task once so it can reach the folder.
-- A team uses more of your Claude plan than one chat. The calendar-keeper runs on Haiku and the specialists on Sonnet to keep it down. Check how much of your plan it uses after the first week (Settings > Usage).
+- Scheduled runs happen on your computer: it must be awake with the Claude app open.
+- Built to be light on your plan: one run a day plus Friday, small jobs are done without starting extra agents, agents only read the files they need, and replies that need your decision are only written after you answer. The setup (reading about 20 of your emails) is the one heavy run. Check your usage after week 1 (Settings > Usage).
 
 Stuck? Post in Wins & Questions with the step number and a screenshot.

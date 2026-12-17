@@ -1,8 +1,8 @@
 # Scorecard
-Hours before the team (from HOURS.md): 7.9 h/week
+Hours before the team (HOURS.md): 7.3 h/week. Hours saved are estimates.
 
-| Week | Agent | Drafts | Accepted | Edited | Dropped | Acceptance % | Reviewer FAILs | Level |
-|---|---|---|---|---|---|---|---|---|
+| Week | Agent | Drafts | Passed | Failed | Accepted | Edited | Rewritten | Dropped | Pending | Acceptance % | Fact corrections | Level |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-| Week | Emails handled | Leads followed up | Money chased ($) | Est. hours saved |
+| Week | Threads handled | Leads followed up | Money chased | Est. hours saved |
 |---|---|---|---|---|

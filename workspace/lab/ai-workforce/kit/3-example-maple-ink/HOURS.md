@@ -1,9 +1,9 @@
-# Hours audit (Alex, Thu 17 Dec)
-| Task | Min/week | Agent | Stays with Alex |
-|---|---|---|---|
-| Sorting email, replying to customers | 180 | inbox-manager | refunds, complaints |
-| Answering enquiries, quotes, follow-ups | 90 | lead-chaser | the price |
-| Meeting prep, juggling the calendar | 45 | calendar-keeper | saying yes to new meetings |
-| Chasing invoices, checking payments | 40 | money-tracker | anything about refunds or plans |
-| Instagram posts + Friday newsletter | 120 | content-writer | final pick, posting |
-| Total | 475 (7.9 h) | | |
+# Hours audit (Alex, Thu 17 Dec 2026)
+| Task | Items per week | Min per item | Min per week | Agent | Stays with you |
+|---|---|---|---|---|---|
+| Customer and client replies | 30 | 5 | 150 | inbox-manager | refunds, complaints |
+| Enquiries, quotes, follow-ups | 6 | 15 | 90 | lead-chaser | the price |
+| Meeting prep, calendar | 5 | 8 | 40 | calendar-keeper | saying yes to meetings |
+| Chasing invoices, checking payments | 4 | 10 | 40 | money-tracker | refunds, plans |
+| Instagram posts + Friday newsletter | 3 | 40 | 120 | content-writer | final pick, posting |
+| Total | | | 440 (7.3 h) | | |

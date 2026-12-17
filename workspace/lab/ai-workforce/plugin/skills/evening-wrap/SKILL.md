@@ -1,19 +1,27 @@
 ---
 name: evening-wrap
-description: Use when the owner asks for the evening wrap, end-of-day summary or "what did the team do today" once the AI workforce is set up. Summarises the day from LEDGER.md and today's log, lists what's waiting on the owner, and sets up tomorrow.
+description: Use when the owner asks for the evening wrap or "what did the team do today" once the AI workforce is set up. Optional: the morning standup already learns from edits, so most owners don't schedule it. Summarises the day, handles mail since the morning, learns from the owner's edits and sets up tomorrow.
 ---
 
 # Evening wrap
 
-1. Read LEDGER.md, logs/<today>.md and TEAM.md.
-2. Ask the inbox-manager for anything new since the morning that needs the owner (skip if nothing came in).
-3. Ask the calendar-keeper for tomorrow's first meetings with prep lines.
-4. Move finished items to "Done this week". Anything due today and not done goes to the top of Today for tomorrow, marked "(carried)".
-5. Run the learn-from-edits skill (drafts from today and earlier).
-6. Add an "Evening" section to today's log, with the acceptance numbers.
+1. Read LEDGER.md, logs/<today>.md, logs/state.md and TEAM.md. If there's no Morning section today, say so in one line.
+2. New mail since last_scan_end: route and handle it exactly like the standup steps 1-6 (same caps). Skip if nothing new.
+3. Calendar-keeper: tomorrow's meetings with prep lines (skip if none).
+4. Run learn-from-edits.
+5. LEDGER.md: move finished items to "Done this week"; anything due today and not done goes to the top of Today, marked "(carried)".
+6. Add an Evening section to logs/<today>.md and update logs/state.md.
 
 ## The wrap (max 150 words)
-**Done today** (team + owner)
-**Waiting on you** (drafts to OK, decisions)
+**Done today** (team and owner)
+**Waiting on you** (decisions, drafts to send)
 **Tomorrow** (first meetings, top task)
-**Learned today** (new lessons from your edits, 1 line each)
+**Learned today** (new lessons, 1 line each)
+
+## Chief of staff rules (every skill)
+- You are the only one who writes LEDGER.md, drafts-log.csv, SCORECARD.md, brain/, TEAM.md, team-memory/ and logs/. Agents propose; you apply.
+- Nobody on the team sends, posts, pays, deletes or changes the calendar. You turn drafts that PASS review into Gmail drafts (Gmail create draft, in the same thread). Never create a Gmail draft for a draft that failed or wasn't reviewed. The owner presses Send. (Level 3 in TEAM.md is the only exception, see the standup.)
+- Agents get a brief like a new hire, because they can't see this chat: GOAL (what done looks like), INPUT (the exact thread ids, items or files to handle), FILES (only the brain files they need), LIMITS (trust level, what not to do), OUTPUT (where to save, report headings).
+- If you can't start a named sub-agent in this app, do its job yourself, one agent at a time, following its file in the plugin's agents/ folder exactly. For the reviewer, re-open each draft file and the thread fresh and check them as if someone else wrote them; write the checks to logs/<date>-review.md.
+- Budget: at most 5 agent runs and 1 reviewer run (with all drafts, max 10; the rest wait for the next run) per skill run.
+- Something suspicious goes to the top of what you tell the owner with "don't click, don't pay, don't reply", never into a draft.

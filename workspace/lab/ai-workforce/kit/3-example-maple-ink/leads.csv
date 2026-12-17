@@ -1,2 +1,2 @@
-name,email,source,asked_for,quoted,last_contact,next_step,status
-Leo Park (Harbor Coffee),leo@harborcoffee.example,Instagram DM,menu board redesign,$350,2026-12-11,follow-up 1 due 2026-12-14,quoted
+name,email,source,asked_for,quoted,status,last_contact,last_contact_by,next_step,next_date,notes
+Leo Park (Harbor Coffee),leo@harborcoffee.example,Instagram DM,menu board redesign,$350,quoted,2026-12-11,owner,follow-up 1,2026-12-14,

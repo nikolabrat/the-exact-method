@@ -1,17 +1,17 @@
 # LEDGER (Maple & Ink) · updated Thu 17 Dec 2026
 
 ## Today
-- [ ] Etsy holiday planner restock, deadline 17:00 · owner: owner
-- [ ] Send Jordan the 3 logo options (overdue since Mon 14 Dec) · owner: owner
-- [ ] Answer Sam: which listing to update first · owner: owner (inbox-manager drafts)
+- T-1 · Etsy holiday planner restock · owner: you · due Thu 17 Dec 17:00
+- T-2 · Send Jordan the 2 logo directions (overdue since Mon 14 Dec) · owner: you · due today
+- T-3 · Answer Sam: which listing to update first · owner: you
 
 ## Doing
-- [ ] Brightside Bakery rebrand, final files → balance $750 · owner: owner
+- T-4 · Brightside Bakery rebrand, final files → balance $750 · owner: you
 
 ## Waiting
-- [ ] Priya Shah: invoice #1042, $480, says she pays Fri 18 Dec · owner: money-tracker
-- [ ] Dana at Pinewood Paper: call Fri 18 Dec 11:00 about the $612 quote · owner: calendar-keeper
-- [ ] Harbor Coffee (Leo Park): menu redesign quote $350 sent Fri 11 Dec, no reply · owner: lead-chaser
+- T-5 · Priya Shah: invoice #1042 ($480), says she pays Fri 18 Dec · owner: you (until money-tracker starts Mon 28 Dec)
+- T-6 · Dana (Pinewood Paper): call Fri 18 Dec 11:00 about the $612 quote · owner: you (until calendar-keeper starts Mon 21 Dec)
+- T-7 · Leo Park (Harbor Coffee): $350 quote sent Fri 11 Dec, no reply · owner: you (until lead-chaser starts Mon 21 Dec)
 
 ## Done this week
-- [x] Pinewood quote received ($612, 300 planners) · Tue 15 Dec
+- T-0 · Pinewood quote received ($612, 300 planners) · Tue 15 Dec

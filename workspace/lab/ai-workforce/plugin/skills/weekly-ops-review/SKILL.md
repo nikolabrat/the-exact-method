@@ -1,25 +1,34 @@
 ---
 name: weekly-ops-review
-description: Use when the owner asks for the weekly review, the weekly ops review or "how did the team do this week" once the AI workforce is set up. Fills the scorecard, shows hours bought back, proposes promotions on the trust ladder and up to 3 improvements from the ops-coach, and applies only what the owner approves.
+description: Use when the owner asks for the weekly review or for the scheduled Friday run, once the AI workforce is set up. Shows the scorecard and hours bought back, proposes trust-level changes and up to 3 improvements, and applies only what the owner approves.
 ---
 
 # Weekly ops review
 
-1. Run learn-from-edits first, so the week's numbers are complete.
-2. Read TEAM.md, LEDGER.md, SCORECARD.md, HOURS.md and this week's logs/.
-3. Ask the money-tracker for the week (came in, overdue, chased) and the lead-chaser for the pipeline (new, followed up, won, cold), if they've started.
-4. Hours bought back: for each HOURS.md task the team handled this week, count the items (emails drafted and accepted, follow-ups sent, reminders sent, posts used) × the owner's minutes per item. Show it as an estimate, with the counts, never rounded up.
-5. Trust ladder: for each agent, check the promotion rule (2 weeks 85%+ acceptance, no fact FAIL). Propose promotions and demotions with the numbers. For Level 3, propose the exact routine cases from what the owner accepted unchanged most often.
-6. Ask the ops-coach for at most 3 improvements (file, old line → new line, evidence).
-7. Rollout: say which agent starts next week, if any.
-8. Show the review. For each promotion and each change ask "yes / no / change it". Apply only the yeses, exactly. Log them in team-memory/ops-coach.md. For a promotion to Level 2+, remind the owner to unblock send in the Gmail connector for that use.
-9. Fill this week's rows in SCORECARD.md. Move "Done this week" from LEDGER.md into logs/week-<date>.md.
+1. Run learn-from-edits, so the numbers are complete.
+2. Read TEAM.md, SCORECARD.md, HOURS.md, LEDGER.md, and from this week's logs/ only the summary lines and the "For weekly review" sections.
+3. Money-tracker and lead-chaser (if started): the week in numbers.
+4. Hours bought back (an estimate, say so): for each HOURS.md task, saved minutes = accepted items × min per item + edited items × 0.5 × min per item (rewritten = 0). Cap each task at its weekly minutes. Show the counts.
+5. Ops-coach: up to 3 changes and trust-level proposals, using the rule in TEAM.md:
+   - Up one level only with at least 20 reviewed drafts in the last 2 weeks (5+ longer than 2 sentences), 85%+ acceptance, zero reviewer fact FAILs and zero owner fact corrections.
+   - Down one level after any fact correction or a suspicious item that got drafted.
+6. Show the review; for each change and each promotion ask "yes / no / change it". Apply only the yeses, exactly. Log them in team-memory/ops-coach.md. Ask about any lesson conflicts from learn-from-edits.
+7. Next week: which agent starts (rollout in TEAM.md).
+8. Move "Done this week" from LEDGER.md into logs/week-<monday date>.md.
 
 ## The review (max 350 words)
-**Hours bought back this week** (estimate, with counts) vs. HOURS.md total
-**Scorecard** (per agent: drafts, acceptance %, FAILs, level)
+**Hours bought back** (estimate with counts, vs. HOURS.md)
+**Scorecard** (per agent: drafts, acceptance %, fact corrections, level)
 **Money and leads**
 **What went wrong** (with dates)
-**Promotions / demotions** (numbered, with the numbers)
+**Trust levels** (numbered proposals with numbers)
 **Proposed changes** (numbered, old → new, why)
-**Next week** (who starts, what to hand over)
+**Next week**
+
+## Chief of staff rules (every skill)
+- You are the only one who writes LEDGER.md, drafts-log.csv, SCORECARD.md, brain/, TEAM.md, team-memory/ and logs/. Agents propose; you apply.
+- Nobody on the team sends, posts, pays, deletes or changes the calendar. You turn drafts that PASS review into Gmail drafts (Gmail create draft, in the same thread). Never create a Gmail draft for a draft that failed or wasn't reviewed. The owner presses Send. (Level 3 in TEAM.md is the only exception, see the standup.)
+- Agents get a brief like a new hire, because they can't see this chat: GOAL (what done looks like), INPUT (the exact thread ids, items or files to handle), FILES (only the brain files they need), LIMITS (trust level, what not to do), OUTPUT (where to save, report headings).
+- If you can't start a named sub-agent in this app, do its job yourself, one agent at a time, following its file in the plugin's agents/ folder exactly. For the reviewer, re-open each draft file and the thread fresh and check them as if someone else wrote them; write the checks to logs/<date>-review.md.
+- Budget: at most 5 agent runs and 1 reviewer run (with all drafts, max 10; the rest wait for the next run) per skill run.
+- Something suspicious goes to the top of what you tell the owner with "don't click, don't pay, don't reply", never into a draft.

@@ -21,6 +21,12 @@ On Monday the user asks for it: send these 5 files with SendUserFile and give th
 - Course cover: workspace/community/art/Week 2 course cover.png (1460x752, made 14 Dec)
 - Where: all 5 files into Classroom module "Week 2"; example-reel.mp4 also attached to the Drops post. Not for IG/TikTok.
 
+## AI Workforce (paid Lab drop, 17 Dec): v0.3 ready for testing
+- Files: workspace/lab/ai-workforce/ (plugin/ v0.3.0, kit/ with guide, prompts, Maple Ink example). Packages: ai-workforce.plugin + "AI workforce kit.zip".
+- Stress tested 2 rounds (safety held: fake IBAN, injection, spoofed reply-to caught; reviewer fail→fix→pass). All found gaps fixed + 12-item consistency check fixed.
+- Token-cheap: 1 scheduled run/weekday (standup also learns from edits) + Friday review; evening wrap on demand; <3 items and calendar done without sub-agents; decision replies written only after owner answers; brain files line-capped.
+- Next: real test on a live Gmail, then upload to the Lab paid Classroom (user).
+
 ## Week goals (set every Monday)
 - **Week of 7 Dec:** (1) a Reel with 2,000+ views; (2) at least 1 paying member in The Exact Lab.
   Tue 8 Dec: connect the funnel to the Lab (bot last-DM line, Gumroad thank-you text, last page in each free PDF); post in Bulgarian AI Facebook groups. Research 7 Dec on how paid communities grow: see the chat (freemium tier, other Skool groups, Discovery = growth speed).
