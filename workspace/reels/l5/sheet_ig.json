@@ -1,5 +1,5 @@
 {
-"duration": 31.044,
+"duration": 31.243,
 "keep_audio": "yes",
 "base_audio": [
 "/home/claude/the-exact-method/workspace/remotion/public/l5v/mix_ig.wav"
@@ -375,7 +375,21 @@
 "gain_db": -10
 },
 {
-"t": 27.1,
+"t": 27.233,
+"label": "keystroke LIMIT",
+"file": "/home/claude/the-exact-method/workspace/reels/m1/keys/key5.wav",
+"role": "foley",
+"gain_db": -8
+},
+{
+"t": 27.333,
+"label": "keystroke LIMIT",
+"file": "/home/claude/the-exact-method/workspace/reels/m1/keys/key3.wav",
+"role": "foley",
+"gain_db": -9
+},
+{
+"t": 27.4,
 "label": "DM card lands",
 "file": "/root/sfx-library/openverse-cc0/notification/notification_ping-ping-wav_aabe1e58.mp3",
 "role": "foley",
@@ -386,49 +400,35 @@
 ]
 },
 {
-"t": 28.133,
-"label": "keystroke LIMIT",
-"file": "/home/claude/the-exact-method/workspace/reels/m1/keys/key5.wav",
-"role": "foley",
-"gain_db": -8
-},
-{
-"t": 28.233,
-"label": "keystroke LIMIT",
-"file": "/home/claude/the-exact-method/workspace/reels/m1/keys/key3.wav",
-"role": "foley",
-"gain_db": -9
-},
-{
-"t": 28.333,
+"t": 27.433,
 "label": "keystroke LIMIT",
 "file": "/home/claude/the-exact-method/workspace/reels/m1/keys/key5.wav",
 "role": "foley",
 "gain_db": -10
 },
 {
-"t": 28.433,
+"t": 27.533,
 "label": "keystroke LIMIT",
 "file": "/home/claude/the-exact-method/workspace/reels/m1/keys/key4.wav",
 "role": "foley",
 "gain_db": -10
 },
 {
-"t": 28.533,
+"t": 27.633,
 "label": "keystroke LIMIT",
 "file": "/home/claude/the-exact-method/workspace/reels/m1/keys/key0.wav",
 "role": "foley",
 "gain_db": -10
 },
 {
-"t": 28.667,
+"t": 27.767,
 "label": "send swoosh",
 "file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/glass/send.mp3",
 "role": "ui",
 "gain_db": -11
 },
 {
-"t": 29.6,
+"t": 29.767,
 "label": "loop fade",
 "file": "/root/.claude/skills/real-sfx/vendor/node_modules/uisfx/sounds/cinematic/swipe.mp3",
 "role": "ui",

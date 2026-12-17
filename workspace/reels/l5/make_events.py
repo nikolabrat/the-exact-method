@@ -13,5 +13,5 @@ for p in ['ig','tt']:
     E['effort3']=w('03','effort'); E['down3']=w('03','down'); E['easy3']=w('03','easy'); E['high3']=w('03','high'); E['hard3']=w('03','hard')
     E['anth4']=w('04','anthropic'); E['billed4']=w('04','billed'); E['tens4']=w('04','tens'); E['req4']=w('04','request')
     E['same5']=w('05','same'); E['more5']=w('05','more'); E['wall5']=w('05','wall')
-    E['lim6']=w('06','limit'); E['keys6']=[E['lim6']+i*3 for i in range(5)]; E['send6']=E['lim6']+16; E['play6']=w('06','playbook')
+    E['lim6']=w('06','limit'); E['keys6']=[E['lim6']+i*3 for i in range(5)]; E['send6']=E['lim6']+16; E['play6']=w('06','guide')
     json.dump(E,open(R+f'l5events_{p}.json','w')); print(p,E['T'],E['LS'],E)

@@ -336,7 +336,7 @@ const S06: React.FC<SP> = ({f, q, platform}) => {
           <div style={{position: 'absolute', left: 22, right: 22, top: 22, background: C.card, border: `3px solid ${C.ink}`, borderRadius: 20, padding: 12, transform: `translateY(${(1 - dm) * 50}px) scale(${lerp(0.85, 1, dm)})`, opacity: r(f, e.play6 - 2, e.play6 + 3), fontFamily: 'Archivo', fontWeight: 800, fontSize: 28, color: C.ink}}>
             <div style={{fontSize: 20, color: C.muted, marginBottom: 6}}>DM {'·'} The Exact Method</div>
             <Img src={staticFile('l4/cover.jpg')} style={{width: '100%', borderRadius: 10, border: `2px solid ${C.ink}`}} />
-            <div style={{marginTop: 8}}>The Limit Playbook {'·'} free in The Exact Lab</div>
+            <div style={{marginTop: 8}}>Full limit guide {'·'} free in The Exact Lab</div>
           </div>
         )}
         <div style={{position: 'absolute', left: 22, right: 22, bottom: 22, height: 84, borderRadius: 99, border: `4px solid ${sent ? C.green : C.ink}`, background: C.card, display: 'flex', alignItems: 'center', padding: '0 12px 0 28px', fontFamily: 'Archivo', fontWeight: 900, fontSize: n ? 44 : 32, whiteSpace: 'nowrap', color: n ? C.ink : C.muted}}>
@@ -383,7 +383,7 @@ export const L5: React.FC<{platform: 'ig' | 'tt'; scan?: boolean; cover?: boolea
     [s['04'] - 3, s['05'] - 3, <S04 {...P} />], [s['05'] - 3, s['06'] - 3, <S05 {...P} />], [s['06'] - 3, LS, <S06 {...P} />],
   ];
   const kw = platform === 'ig' ? 'Comment LIMIT' : 'DM me LIMIT';
-  const hs: [number, string, string][] = [[0, 'Stop paying for', 'thinking'], [s['02'] - 3, 'On by', 'default'], [s['03'] - 3, 'Turn it', 'down'], [s['04'] - 3, 'Tens of', 'thousands'], [s['05'] - 3, 'Same', 'plan'], [s['06'] - 3, 'The', 'playbook'], [LS, 'Stop paying for', 'thinking']];
+  const hs: [number, string, string][] = [[0, 'Stop paying for', 'thinking'], [s['02'] - 3, 'On by', 'default'], [s['03'] - 3, 'Turn it', 'down'], [s['04'] - 3, 'Tens of', 'thousands'], [s['05'] - 3, 'Same', 'plan'], [s['06'] - 3, 'Full limit', 'guide'], [LS, 'Stop paying for', 'thinking']];
   const chip: [number, string, string][] = [[0, 'Limit reached', C.red], [s['02'] - 3, 'Extended thinking', C.gold], [s['03'] - 3, 'The fix: /effort', C.mint], [s['04'] - 3, "Anthropic's docs", C.gold], [s['05'] - 3, 'Same plan, more work', C.mint], [s['06'] - 3, kw, C.mint], [LS, 'Limit reached', C.red]];
   const sPoses: [number, SPose][] = [[0, 's-finger'], [s['02'] - 3, 's-think'], [s['03'] - 3, 's-point'], [s['04'] - 3, 's-check'], [s['05'] - 3, 'sage'], [s['06'] - 3, 's-finger'], [LS, 's-finger']];
   return (

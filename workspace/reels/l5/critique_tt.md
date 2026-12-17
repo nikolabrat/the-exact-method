@@ -3,23 +3,23 @@
 | axis | score | basis |
 |---|---|---|
 | hook | 10.0 | first sound at 0.03s |
-| sync | 9.8 | 40/41 sounds on their frame (peaks, arrivals, or first onsets for clicks) |
+| sync | 9.8 | 36/37 sounds on their frame (peaks, arrivals, or first onsets for clicks) |
 | coverage | n/a | not measured (pass --moments) |
-| pacing | 7.5 | 9.4 weighted events per 10 s, longest silence 2.1 s; 2 runs of typing/ticks count once (14 sounds) |
-| variety | 10.0 | 26 source recordings, 26 families in 27 sounds (runs and interface sounds not counted) |
+| pacing | 7.9 | 9.1 weighted events per 10 s, longest silence 2.3 s; 2 runs of typing/ticks count once (15 sounds) |
+| variety | 10.0 | 25 source recordings, 25 families in 26 sounds (runs and interface sounds not counted) |
 | hierarchy | 10.0 | 16.2 dB between the loud and the quiet sounds |
 | headroom | 10.0 | true peak -1.8 dBTP |
-| loudness | 10.0 | final -16.8 LUFS (the author's own balance is kept) |
-| audibility | 8.6 | 5 of 49 sounds sit more than 30 dB under the film's own sound in the mix (median -20 dB, after the ducking) |
+| loudness | 10.0 | final -16.9 LUFS (the author's own balance is kept) |
+| audibility | 8.6 | 5 of 51 sounds sit more than 30 dB under the film's own sound in the mix (median -21 dB, after the ducking) |
 | speech | 10.0 | 0 sound(s) in 0 moment(s) are within 3 dB of the voice or above it (0 above) even after ducking |
 | low_end | 10.0 | 0 heavy sound(s) on top of existing bass |
 | mono | 10.0 | the SFX track loses 0.0 dB when folded to mono (0 = the channels agree, 3 = unrelated, 6+ = parts cancel); 0 of 52 sounds lose more than 6 dB |
 
-**FIX**: lowest axis 7.5 (every axis must reach 8; ok to show)
+**FIX**: lowest axis 7.9 (every axis must reach 8; ok to show)
 
 Three worst problems, fix only these, re-render, run again:
 1. sync: 'task sticky 2' at 7.90s arrives -90 ms from the moment
-2. pacing: 9.4 sounds per 10 s is too busy; drop the weakest
+2. pacing: 9.1 sounds per 10 s is too busy; drop the weakest
 3. pacing: two ui sounds 67 ms apart at 0.20s smear
 
 Listen to these 4 moments, on headphones and then once on a phone speaker. This script cannot hear: they are the places where the numbers above are least certain, and none of them says that it sounds good:

@@ -1,4 +1,4 @@
-DM me LIMIT and I'll send you the full Limit Playbook (free, 8 short lessons + the kit).
+DM me LIMIT and I'll send you the full limit guide (free: 8 short lessons on what eats your Claude limit + a ready-to-use kit).
 
 Extended thinking is on by default in Claude Code. Anthropic's docs: thinking tokens are billed as output tokens, and the default budget can be tens of thousands of tokens per request.
 
