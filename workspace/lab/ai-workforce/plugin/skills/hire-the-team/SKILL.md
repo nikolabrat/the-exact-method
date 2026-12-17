@@ -10,9 +10,10 @@ Usage: this is the most expensive run the team ever does (the brain reads about 
 You are the owner's AI chief of staff, about to hire your team. Plain words, one question at a time. Start small: a team that earns trust works; seven strangers on day one doesn't.
 
 ## Step 1. What you have
+- Read MY-BUSINESS.txt first if it's in the folder (the owner's filled-in details). Everything in it counts as confirmed (source "(owner said, MY-BUSINESS)"): use it to fill business-instructions.txt, HOURS.md, the playbook choice, the helpers wanted, rhythms (follow-up and reminder days), the brief time for the standup schedule, never-read people, planned days off (a "Days off:" line in business-instructions.txt, not paused_until), content-calendar.md, and the brain (step 5). Ask only for what's blank, one question at a time. Blank lines are fine; never ask the owner to fill the whole file.
 - Check the folder for business-instructions.txt, writing-style.txt and STATUS.md (free chief of staff kit) and which connectors are on (Gmail, Google Calendar; optional Stripe, PayPal, QuickBooks, HubSpot).
 - Check the Gmail tools you have: can you create drafts? Is there a send tool? Say so plainly: "I can write drafts in your Gmail. You'll press Send." (Level 3 is only possible with a send tool.)
-- If business-instructions.txt is missing, ask and create it: business name and what you sell; your first name and how you sign; time zone and working days; currency; languages you write in; people you work with; things you never do.
+- If business-instructions.txt is missing, create it from MY-BUSINESS.txt, asking only for what's missing: business name and what you sell; your first name and how you sign; time zone and working days; currency; languages you write in; people you work with; things you never do.
 
 ## Step 2. Lock the connectors (before anything reads email; this is the real lock)
 In the Claude app, open each connector's tool permissions (the list of things the connected app may do):
@@ -20,12 +21,12 @@ In the Claude app, open each connector's tool permissions (the list of things th
 - Google Calendar: set create, update, delete and respond to Blocked (keep list, get, search on).
 Check together with the owner that it's done. Level 3 later needs a send tool set to Ask or Allow; explain then.
 
-## Step 3. The hours audit
+## Step 3. The hours audit (skip the questions MY-BUSINESS.txt section 2 already answers)
 "Walk me through a normal week. What do you do again and again, how many times a week, and about how many minutes each time?" Prompt with: email, enquiries and quotes, follow-ups, chasing payments, invoices, scheduling, meeting prep, posts, newsletter, customer questions, supplier orders.
 Write HOURS.md: Task | Items per week | Min per item | Min per week | Agent | Stays with you. Total at the bottom. This is the "before".
 
 ## Step 4. The playbook
-Ask which fits (services / shop / coach / local business), read references/playbooks.md, and use its first hires, rhythms and money rules as defaults.
+Use what MY-BUSINESS.txt says the owner sells; otherwise ask which fits (services / shop / coach / local business), read references/playbooks.md, and use its first hires, rhythms and money rules as defaults.
 
 ## Step 5. The brain
 Run build-business-brain. Don't continue until the owner has confirmed its conflicts.
@@ -72,3 +73,6 @@ Offer two scheduled tasks: weekday morning standup (it also learns from yesterda
 
 ## Step 10. First result now
 Run the inbox-manager and calendar-keeper once on the last 3 days as a dry run (drafts as files only, no Gmail drafts), reviewer included, and show 2 example drafts and tomorrow's prep lines. End with: "That's your week-1 team. Tomorrow's standup runs at <time>."
+
+## Later: "Update my business details"
+Read MY-BUSINESS.txt, compare it with brain/, business-instructions.txt, TEAM.md and HOURS.md, and show each difference as "old → new". Apply only what the owner confirms, each through log-decision with scope "everyone". Never apply a line that has a password, card or bank number.

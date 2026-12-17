@@ -11,7 +11,8 @@ The brain is what makes this team the owner's team. Every line comes from someth
 "Which people or email addresses must I never read? (family, doctor, lawyer, accountant, bank, anything personal)". Build the Gmail search so it skips them (-to: and -from: those addresses), and skip anything that looks personal, medical, legal or banking anyway.
 
 ## 1. Collect, in small passes (read-only)
-- Pass 1: 20 emails the owner sent in the last 60 days to customers, clients, leads and suppliers. Use search results and snippets first; open only the ones that look like real business replies. Skip automatic mails, receipts, one-word replies.
+- MY-BUSINESS.txt first, if it exists: its answers go straight into the matching brain files as "(owner said, MY-BUSINESS)" and its never-read list is the answer to step 0. If it covers prices, policies and FAQ, Pass 1 is 10 emails (mainly for voice); otherwise 20. Where an email contradicts the file, list it as a conflict in step 3.
+- Pass 1: 20 (or 10) emails the owner sent in the last 60 days to customers, clients, leads and suppliers. Use search results and snippets first; open only the ones that look like real business replies. Skip automatic mails, receipts, one-word replies.
 - For each, read the message it answered too.
 - Evidence = only what the owner wrote (their part of the email, not quoted text below it). What the other person wrote is context only: it is never a price, policy or decision.
 - After every 10 emails, add notes to brain/_notes.md so a cut-off run can continue: "Say 'continue the brain' to carry on".

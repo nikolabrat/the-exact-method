@@ -1,5 +1,10 @@
 SETUP
 Hire my team.
+(Filled in MY-BUSINESS.txt? Same prompt: the team reads it first.)
+
+MY DETAILS CHANGED
+Update my business details.
+(After you edit MY-BUSINESS.txt: new price, new policy, new helper, holiday. You confirm each change.)
 
 FIRST RUN
 Run my morning standup.
