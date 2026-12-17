@@ -1,0 +1,100 @@
+MY BUSINESS: personalise your AI team (about 15 minutes)
+
+WHAT THIS IS
+Your team builds itself from this file plus your sent emails. What you write here counts as confirmed fact, so your team asks you fewer questions and reads fewer emails at setup (lighter on your plan).
+
+HOW TO USE IT
+1. Fill in what you can. Leave anything blank: the team learns it from your emails or asks you.
+2. Save it as MY-BUSINESS.txt in your My Business folder (Steps.pdf, step 01).
+3. Say "Hire my team." The team reads this file first and only asks about what's missing.
+Changed something later (new price, new policy, holiday)? Edit this file and say "Update my business details." The team shows you each change before it saves it.
+
+NEVER WRITE HERE: passwords, card or bank numbers, ID numbers, health details, home addresses.
+A filled-in example is in the example business (Lesson 10).
+
+======================================================================
+1. THE BASICS
+Business name:
+What you sell (one or two lines):
+Who buys from you (your usual customer):
+Where you sell (website, Etsy, Shopify, in person...):
+Your first name, and how you sign emails:
+Time zone (e.g. Europe/Sofia):
+Working days and hours (e.g. Mon-Fri 9:00-17:00):
+Currency:
+Languages you write emails in:
+People who help you (assistant, partner, freelancer) and what they do:
+Goals for the next 3 months (up to 3):
+
+2. YOUR WEEK (what eats your time)
+For each task you repeat: about how many per week, about how many minutes each.
+Customer / client emails:        ___ per week, ___ min each
+Enquiries and quotes:            ___ per week, ___ min each
+Following up leads:              ___ per week, ___ min each
+Chasing payments, invoices:      ___ per week, ___ min each
+Scheduling, meeting prep:        ___ per week, ___ min each
+Posts, newsletter:               ___ per week, ___ min each
+Other (name it):                 ___ per week, ___ min each
+Tasks you want to keep doing yourself:
+
+3. PRICES (only prices you really charge)
+Product or service | price | notes (deposit, minimum, rush fee):
+-
+-
+-
+Discounts: when do you give one, if ever?
+Things you never quote in the first reply (e.g. custom work):
+
+4. POLICIES
+Payment terms (e.g. 50% deposit, invoices due in 7 days):
+Turnaround / delivery times:
+Revisions included:
+Refunds and returns:
+Cancellations and rescheduling:
+Things you don't do (jobs you turn down):
+
+5. THE QUESTIONS YOU ANSWER AGAIN AND AGAIN (up to 5)
+Question → your usual answer
+-
+-
+-
+
+6. PEOPLE
+Key clients, suppliers, partners: name | email | who they are | anything open
+-
+-
+-
+VIPs (always tell me first, never a routine reply):
+People whose emails the team must NEVER read (doctor, lawyer, family, bank):
+
+7. HOW YOU WRITE
+Formal, friendly or casual?
+How you greet (e.g. "Hi Anna,"), and does it change for suppliers or staff?
+How you sign off:
+Usual email length (one line / 2-5 sentences / longer):
+Emoji or exclamation marks: never / sometimes / often
+Words or phrases you never use:
+Anything else about your tone:
+
+8. HOW YOU WANT THE TEAM TO WORK
+Which helpers do you want? (leave blank and the team picks from your week)
+  [ ] inbox-manager (replies to customer emails)
+  [ ] calendar-keeper (prep for your meetings)
+  [ ] lead-chaser (enquiries and follow-ups)
+  [ ] money-tracker (invoices and payment reminders)
+  [ ] content-writer (posts and newsletter drafts)
+Follow up a quote with no reply after how many days? (default: 3, 7, 14, then stop)
+Payment reminders when? (default: on the due date, +7 days, then +14 days it goes to you)
+What time should your morning brief be ready? (default: 8:30 on working days, before you start)
+Things the team must never do or say (e.g. never mention prices to new leads, never promise dates):
+Emails you always handle yourself (e.g. refunds, complaints, press):
+Days off or holidays already planned:
+
+9. CONTENT (only if you want post and newsletter drafts)
+Channels (Instagram, LinkedIn, newsletter...):
+How often and on which days:
+Topics you post about:
+Clients who agreed to be named in posts:
+
+10. APPS YOU USE FOR MONEY (optional)
+Payments or invoices in (Stripe, PayPal, QuickBooks, none):

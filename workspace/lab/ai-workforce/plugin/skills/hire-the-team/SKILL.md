@@ -1,6 +1,6 @@
 ---
 name: hire-the-team
-description: Use once, when the owner first sets up their AI workforce ("hire my team", "set up the AI workforce"). Runs the hours audit, builds the business brain, picks the playbook, sets trust levels and the 4-week rollout, locks the connectors, writes the team files and shows a first result.
+description: Use once, when the owner first sets up their AI workforce ("hire my team", "set up the AI workforce"), and later for "set up my scheduled tasks" (step 9 only) or "update my business details". Runs the hours audit, builds the business brain, picks the playbook, sets trust levels and the 4-week rollout, locks the connectors, writes the team files and shows a first result.
 ---
 
 # Hire the team (setup, once, about 30 minutes)
@@ -69,10 +69,10 @@ Never: send, pay, delete, change the calendar, contact someone new without askin
 ```
 
 ## Step 9. Schedules
-Offer two scheduled tasks: weekday morning standup (it also learns from yesterday's edits) and Friday weekly ops review. The evening wrap stays on demand, to save usage. For each: create it. Click Run now once on the standup only, while the owner watches, and choose "Always allow" on each permission prompt (Gmail read, Calendar read, the folder); the Friday review asks the same once on its first run. If a scheduled run later shows a waiting prompt, it didn't run. The computer must be awake and the Claude app open.
+If the owner says "not yet", skip this step and tell them to type "Set up my scheduled tasks" after a few good mornings. Offer two scheduled tasks: weekday morning standup (it also learns from yesterday's edits) and Friday weekly ops review. The evening wrap stays on demand, to save usage. For each: create it. Click Run now once on the standup only, while the owner watches, and choose "Always allow" on each permission prompt (Gmail read, Calendar read, the folder); the Friday review asks the same once on its first run. If a scheduled run later shows a waiting prompt, it didn't run. The computer must be awake and the Claude app open.
 
 ## Step 10. First result now
-Run the inbox-manager and calendar-keeper once on the last 3 days as a dry run (drafts as files only, no Gmail drafts), reviewer included, and show 2 example drafts and tomorrow's prep lines. End with: "That's your week-1 team. Tomorrow's standup runs at <time>."
+Run the inbox-manager and calendar-keeper once on the last 3 days as a dry run (drafts as files only, no Gmail drafts), reviewer included, and show 2 example drafts and tomorrow's prep lines. End with: "That's your week-1 team. Type Run my morning standup any time" (and, if scheduled, "Tomorrow's standup runs at <time>.").
 
 ## Later: "Update my business details"
 Read MY-BUSINESS.txt, compare it with brain/, business-instructions.txt, TEAM.md and HOURS.md, and show each difference as "old → new". Apply only what the owner confirms, each through log-decision with scope "everyone". Never apply a line that has a password, card or bank number.

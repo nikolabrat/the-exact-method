@@ -5,12 +5,12 @@ Your team builds itself from this file plus your sent emails. What you write her
 
 HOW TO USE IT
 1. Fill in what you can. Leave anything blank: the team learns it from your emails or asks you.
-2. Save this file as MY-BUSINESS.txt in your business folder (the one you connect in step 4 of 00-START-HERE).
+2. Save it as MY-BUSINESS.txt in your My Business folder (Steps.pdf, step 01).
 3. Say "Hire my team." The team reads this file first and only asks about what's missing.
 Changed something later (new price, new policy, holiday)? Edit this file and say "Update my business details." The team shows you each change before it saves it.
 
 NEVER WRITE HERE: passwords, card or bank numbers, ID numbers, health details, home addresses.
-See 3-example-maple-ink/MY-BUSINESS.txt for a filled-in example.
+A filled-in example is in the example business (Lesson 10).
 
 ======================================================================
 1. THE BASICS
