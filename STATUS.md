@@ -29,6 +29,7 @@ On Monday the user asks for it: send these 5 files with SendUserFile and give th
 - 17 Dec simulated run (20 emails incl. 7 edge cases, 4 phases): 20/20 handled right. Added suggested answers ("ok all"), "Yours to handle" section, first-day handover, clearer answer rules; re-test: brief 299 words, Gmail drafts 1 → 2 after "ok all", no rule broken.
 - 17 Dec LIVE test (desktop app, alexmoore.mapleink Gmail, 12 test emails from theexactmethodhq): setup found no Gmail send tool, lock first, all 3 scams caught, reviewer failed an unsupported fact, 6 drafts in the right threads, decisions with suggestions, Mia scored accepted, Leo edited, "Best, Alex" flagged not learned. Bugs fixed: learn step skipped on re-run; brain build asked about inbox claims; lock step now uses the real tool names. Not tested live: scheduled tasks, weekly review.
 - 18 Dec Lab course ready: workspace/lab/ai-workforce/lab/ = Drop 3 / Week 3 (post.md: module title+description, Drops post; lessons.md: 10 pages; files/: 1 How it works, 2 Prompts, 3 Steps PDFs, MY-BUSINESS.txt, install-the-team.zip, example-business.zip, team-files.zip). User posts Mon 21 Dec; price line says $12/month.
+- 18 Dec Tester Onboarding (workspace/lab/ai-workforce/Tester Onboarding/): access + follow-up messages, tester guide (START HERE), demo script, 8 feedback questions, troubleshooting, tracker.csv, free vs paid, tester files zip. 9 testers contacted by user (names not in repo).
 - Next: upload to the Lab paid Classroom (user).
 
 ## Week goals (set every Monday)
