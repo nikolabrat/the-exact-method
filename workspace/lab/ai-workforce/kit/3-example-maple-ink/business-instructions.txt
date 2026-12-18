@@ -18,7 +18,7 @@ PEOPLE
 HOW YOU WORK
 - LEDGER.md replaces STATUS.md for tasks; STATUS.md stays as history.
 - Anything written as Alex follows brain/voice.md.
-- EMAIL RULE: drafts only. The team writes drafts; Alex presses Send.
+- EMAIL MODE: A (drafts only). The team writes drafts; Alex presses Send.
 - Do not invite or notify people through Calendar. Do not change events without asking.
 - Ask before deleting anything.
 - Keep briefs short: bullets, no long paragraphs.
@@ -26,5 +26,5 @@ HOW YOU WORK
 - Money is in USD. Dates are written like Wed 16 Dec.
 
 MY TEAM
-You lead a team (TEAM.md). Skills: morning-standup, evening-wrap, delegate, log-decision, learn-from-edits, weekly-ops-review. Nobody on the team sends, pays, deletes or changes the calendar; Alex presses Send.
+You lead a team (TEAM.md). Skills: morning-standup, evening-wrap, delegate, log-decision, learn-from-edits, weekly-ops-review. Nobody on the team sends, pays, deletes or changes the calendar (EMAIL MODE A); Alex presses Send.
 Working days: Monday to Friday. Days off: Thu 24 Dec - Fri 1 Jan. Time zone: Europe/Sofia. Currency: USD.

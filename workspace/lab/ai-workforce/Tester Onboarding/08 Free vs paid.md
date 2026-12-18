@@ -11,7 +11,7 @@ PAID (Week 3 drop, Monday 21 Dec): AI Workforce
 - A reviewer checks every draft before you see it.
 - Learns from your edits (compares drafts with what you sent), scorecard, trust levels, Friday review.
 - Suggested answers to decisions ("ok all"), invoice and lead lists, 4-week rollout.
-- Drafts only with Claude's Gmail connector (it has no send tool). The optional "Send for me" level is only for routine cases you name, and only with a connector that can send.
+- 3 email modes, you pick: A drafts only (default), B send after I approve, C send routine replies on its own. Claude's own Gmail connector has no send tool, so B and C need Composio added as a connector (optional, check Composio's current free plan).
 
 ONE-LINE VERSION
 Free: one AI assistant that writes your daily brief and drafts replies. Paid: a whole team of 8 that also chases leads and invoices, preps meetings, checks its own work and learns from your edits.
@@ -19,4 +19,4 @@ Free: one AI assistant that writes your daily brief and drafts replies. Paid: a 
 NEEDS YOUR DECISION
 1. Is the free kit actually posted in the free-tier Classroom? (STATUS 16 Dec says "user posts kit in free-tier Classroom".) Check before telling testers.
 2. Wording (decided 18 Dec): "a simpler free version".
-3. "Can it send emails?" Free kit: yes, if the member picks that email rule. AI Workforce: drafts only with Claude's Gmail connector; there's no "My Context" setting that turns sending on.
+3. "Can it send emails?" Free kit: yes, if the member picks that email rule. AI Workforce: drafts only by default; B and C (sending) need Composio added as a connector. There's no "My Context" setting that turns sending on.

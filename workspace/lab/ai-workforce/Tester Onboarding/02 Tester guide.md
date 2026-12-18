@@ -9,7 +9,7 @@ A small AI team inside the Claude desktop app. You talk to one chief of staff. I
 - content-writer: drafts posts and newsletters (never posts)
 - reviewer: checks every draft for wrong facts and made-up promises before you see it
 - ops-coach: every Friday, suggests up to 3 improvements
-Every morning you get one screen: scams to ignore, decisions only you can make, and replies waiting in your Gmail drafts. It writes drafts only. You read them and press Send. It never pays, deletes anything or changes your calendar.
+Every morning you get one screen: scams to ignore, decisions only you can make, and replies waiting in your Gmail drafts. By default it writes drafts only: you read them and press Send. If you want, you can choose to let it send replies you approve (needs Composio, optional). It never pays, deletes anything or changes your calendar.
 
 WHAT YOU NEED
 - A paid Claude plan (Pro or higher)
@@ -29,7 +29,7 @@ WHAT'S IN THE FILES
 THE ORDER
 1. Read "1 How it works.pdf".
 2. Make an empty folder on your computer called "My Business".
-3. Fill in MY-BUSINESS.txt (15 min, blanks are fine) and save it in that folder. Never write passwords or card or bank numbers in it.
+3. Fill in MY-BUSINESS.txt (15 min, blanks are fine; in section 8 leave email sending at A, drafts only) and save it in that folder. Never write passwords or card or bank numbers in it.
 4. Follow "3 Steps.pdf" from step 02: install the plugin, connect Gmail and Google Calendar, then LOCK them (step 04, don't skip).
 5. Open a new chat with your My Business folder connected and type: Hire my team.
    When it offers scheduled tasks, say "not yet".
@@ -40,5 +40,6 @@ THE ORDER
 
 GOOD TO KNOW
 - Use your real business account, but test on a quiet day first if you're nervous. Nothing is sent without you.
+- Sending is optional and untested: please test with mode A (drafts only) first.
 - The helpers join over 4 weeks (2 on day one). That's on purpose.
 - Stuck? Reply to my email with a screenshot and the step number.

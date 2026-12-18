@@ -66,6 +66,7 @@ Payment reminders when? default
 What time should your morning brief be ready? 8:30
 Things the team must never do or say: never give a price for custom work, never promise a date
 Emails you always handle yourself: refunds, complaints
+Email sending: A (drafts only)
 Days off or holidays already planned: Thu 24 Dec - Fri 1 Jan
 
 9. CONTENT

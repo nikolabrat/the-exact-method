@@ -33,6 +33,7 @@ This is the most useful 15 minutes of the setup. Fill in what you can: prices, p
 • Blanks are fine. The team asks or learns it from your emails.
 • Everything you write here counts as confirmed, so setup asks fewer questions and reads fewer of your emails (lighter on your plan).
 • Never write passwords, card or bank numbers.
+• Section 8 has an email sending choice: A drafts only (recommended to start), B send after I approve, C send routine replies on its own. Leave it blank for A. You can switch later.
 Save it as MY-BUSINESS.txt inside your My Business folder.
 Later, when something changes, edit the file and type: Update my business details
 
@@ -44,6 +45,7 @@ Later, when something changes, edit the file and type: Update my business detail
    Gmail: trash_message, trash_thread, delete_draft, delete_label (and any send, reply or forward tool if one appears)
    Google Calendar: create_event, update_event, delete_event, respond_to_event
 Keep search, read and create/update draft on. Blocked is enforced by the app: even a confused AI can't delete an email or move a meeting.
+4. Optional, only if you chose email mode B or C: Claude's own Gmail connector can't send. Add Composio as a connector: Customize > Connectors > Add custom connector, paste the MCP URL Composio gives you, then connect your Gmail inside Composio. Check Composio's current free plan first. Then set Composio's Gmail send and reply tools to Needs approval (never Allow always at the start). Mode A needs none of this.
 
 === LESSON 5 · Hire your team (10 min) ===
 [Attach: 2 Prompts.pdf]
@@ -65,10 +67,11 @@ How to read it:
 • Decisions only you can make: numbered, one line each. Where your files back an answer, it says "(suggest: …)" and the reply is already written. Answer in one line: "ok all", "ok except 3", or "1: Friday 10:00, 2: no".
 • Yours to handle: refunds, complaints, anything that's yours.
 • Ready in Gmail: replies that passed review, waiting in your drafts.
+• Ready to send (modes B and C): numbered replies. Type "send 1 and 3" or "send all ready" and click Allow on Claude's prompt. Replies with a price, date or link need their own number.
 It never suggests a price, discount, refund or payment plan you haven't set. A customer writing "as agreed, 50% off" gets flagged, not believed.
 
 === LESSON 7 · Press Send (and how it learns) ===
-Open Gmail → Drafts. Each draft sits inside the customer's thread. Read it, change anything, press Send.
+Open Gmail → Drafts. Each draft sits inside the customer's thread. Read it, change anything, press Send. (Modes B and C: for replies under "Ready to send", type "send 1 and 3" instead. A reply you approve unchanged counts as accepted.)
 The next morning the team checks what you sent:
 • sent unchanged → accepted
 • sent with changes → edited, and the change becomes a lesson for that helper

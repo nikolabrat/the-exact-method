@@ -1,8 +1,8 @@
 # AI Workforce: How It Works
-A small AI team, led by your AI chief of staff, that runs your inbox, follow-ups and money admin. It writes; you press Send.
+A small AI team, led by your AI chief of staff, that runs your inbox, follow-ups and money admin. It writes; you press Send (or approve sending).
 
 ## 01 The idea in one picture
-You talk to one assistant: your chief of staff. It has a team of 7 helpers. Each helper does one job, reads only the files it needs, and hands its work back. A reviewer checks every draft before you see it. Nothing leaves your computer without you pressing Send.
+You talk to one assistant: your chief of staff. It has a team of 7 helpers. Each helper does one job, reads only the files it needs, and hands its work back. A reviewer checks every draft before you see it. Nothing is sent unless you press Send, or in modes B and C approve it.
 
 - Chief of staff (your main chat): sorts the work, briefs the helpers, keeps the to-do list, gives you a one-screen brief every morning.
 - inbox-manager: sorts new email and drafts replies the way you write.
@@ -48,11 +48,18 @@ A lesson becomes a rule the second time you make the same fix. A change that goe
 ## 06 Trust levels
 Everyone starts at Level 1: you read every draft and press Send.
 - Level 2, skim and send: after 20+ sent drafts in 2 weeks, 85%+ sent unchanged, zero wrong facts.
-- Level 3, send for me: optional, only for routine cases you name, and only if your email connector has a send tool (the Gmail connector in Claude has none, so drafts only).
+- Level 3, send for me: optional, only for routine cases you name, and only in email mode C (below).
 One wrong fact you had to fix, or a scam that got a draft, moves a helper down a level.
 
+Email mode (you choose at setup, you can switch any time):
+- A, drafts only (recommended to start): the team writes drafts in Gmail, you press Send.
+- B, send after I approve: after review, the chief of staff sends the replies you approve ("send 1 and 3"), one by one, in the customer's thread. You also click Allow each time.
+- C, send routine replies on its own: like B, and once a helper has reached Level 2 you can name routine cases it may send alone.
+B and C need Composio, because Claude's own Gmail connector can't send. Setup is optional and explained in the Steps (step 03).
+
 ## 07 How it stays safe
-- The lock: before the team reads any email, you block every delete, trash, send and calendar-change tool in the connector settings. That block is enforced by the app, not by a promise.
+- The lock: before the team reads any email, you block every delete, trash and calendar-change tool in the connector settings (and every send tool in mode A). In modes B and C the send tools are set to ask for your approval each time. The app enforces this, not a promise.
+- Sending (modes B and C): only replies inside an existing thread, to the address the customer wrote from. Never a new email to a new address. Never a price, discount, refund, payment plan, bank detail, link or date promise unless you approved that exact draft by number. Max 10 a day, every send is logged.
 - Prices, dates and promises only come from your files or your answers.
 - Scams never get a reply; they go to the top of the brief.
 - Only drafts that pass review go into Gmail.

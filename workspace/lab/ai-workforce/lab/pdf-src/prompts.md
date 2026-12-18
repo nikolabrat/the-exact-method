@@ -17,6 +17,13 @@ ok except 3
 1: Friday 10:00 works. 2: no discount, keep $350. 3: I'll handle the refund myself.
 - Answer by number. "I'll handle it" means no draft.
 
+send 1 and 3
+- Modes B and C only. Sends those numbered replies from "Ready to send", one by one, in the customer's thread. Click Allow on each Claude prompt.
+send all ready
+- Sends every reply in "Ready to send" except any with a price, discount, refund, date or link. Those need their own number.
+Switch my email mode to B
+- Changes how sending works (A, B or C). The team redoes the lock check with you.
+
 ## 04 Decisions
 From now on, no rush jobs under 3 working days.
 - "From now on" or "always" makes it a rule for everyone.

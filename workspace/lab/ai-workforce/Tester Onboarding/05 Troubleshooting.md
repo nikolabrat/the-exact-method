@@ -18,7 +18,8 @@ Marked [TESTED] = happened in our live test and the fix worked. [NEEDS TESTING] 
    Open the connector's tool permissions. Block: trash_message, trash_thread, delete_draft, delete_label (Gmail); create_event, update_event, delete_event, respond_to_event (Calendar). If names differ in your app version, block anything that sends, deletes, trashes or changes events.
 
 5. "Your Gmail has no send tool" [TESTED]
-   Normal. Claude's Gmail connector can create drafts but can't send. The team works in drafts; you press Send. The optional "Send for me" level isn't available with this connector.
+   Normal. Claude's own Gmail connector is drafts only (checked live on 17 Dec). The team works in drafts; you press Send.
+   To let the team send (email mode B or C) [needs testing]: add Composio as a connector in Claude (Customize > Connectors > Add custom connector, paste the MCP URL Composio gives you), then connect your Gmail inside Composio. Set its Gmail send and reply tools to Needs approval. Check Composio's current free plan first.
 
 6. Setup asks about things from incoming emails (a customer's claimed discount) [TESTED, fixed in the current version]
    Older copies of the plugin did this. Make sure you uploaded the latest ai-workforce.plugin. If it still asks, just answer; it does no harm.
@@ -55,5 +56,5 @@ Marked [TESTED] = happened in our live test and the fix worked. [NEEDS TESTING] 
 
 ## Not supported (say so honestly)
 - Outlook / Microsoft 365 email (only Gmail + Google Calendar in the files)
-- Sending emails automatically with Claude's Gmail connector
+- Sending emails with Claude's own Gmail connector (drafts only; sending needs Composio, see 5)
 - Phone-only use (setup needs the desktop app)

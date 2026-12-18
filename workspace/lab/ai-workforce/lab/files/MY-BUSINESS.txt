@@ -88,6 +88,10 @@ Payment reminders when? (default: on the due date, +7 days, then +14 days it goe
 What time should your morning brief be ready? (default: 8:30 on working days, before you start)
 Things the team must never do or say (e.g. never mention prices to new leads, never promise dates):
 Emails you always handle yourself (e.g. refunds, complaints, press):
+Email sending: A drafts only / B send after I approve / C send routine replies on its own (default A)
+  A = the team writes drafts in Gmail and you press Send. Recommended to start.
+  B = after the team's review, it sends the replies you approve, one by one ("send 1 and 3"). Needs Composio (Lesson 4).
+  C = like B, and once a helper has earned Level 2 you can name routine cases it may send alone. Needs Composio.
 Days off or holidays already planned:
 
 9. CONTENT (only if you want post and newsletter drafts)
