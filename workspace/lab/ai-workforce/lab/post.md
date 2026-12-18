@@ -17,7 +17,7 @@ Every morning you get one screen:
 • the decisions only you can make, often with the answer already suggested ("ok all" and you're done)
 • replies waiting in your Gmail drafts, in the right thread, in your voice
 
-You read, edit if you like, press Send. Nothing goes out without you, and the lock you set in lesson 4 makes sure of it.
+You read, edit if you like, press Send. By default nothing goes out without you, and the lock you set in lesson 4 makes sure of it. Want it to send? You can let it send replies after you approve them ("send 1 and 3"), or later send routine ones on its own.
 
 What a prompt can't do:
 1. It learns your business from YOUR sent emails and a 15-minute business file: your prices, policies, the questions you answer every week, how you write.
