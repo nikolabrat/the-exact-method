@@ -18,5 +18,5 @@ Free: one AI assistant that writes your daily brief and drafts replies. Paid: a 
 
 NEEDS YOUR DECISION
 1. Is the free kit actually posted in the free-tier Classroom? (STATUS 16 Dec says "user posts kit in free-tier Classroom".) Check before telling testers.
-2. Your outreach says "the smaller version available for free". The free kit is a separate, simpler setup, not a cut-down AI Workforce. Say "a simpler free version" to stay accurate.
+2. Wording (decided 18 Dec): "a simpler free version".
 3. "Can it send emails?" Free kit: yes, if the member picks that email rule. AI Workforce: drafts only with Claude's Gmail connector; there's no "My Context" setting that turns sending on.
